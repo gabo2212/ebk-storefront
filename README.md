@@ -41,6 +41,8 @@ Open the URL Vite prints (typically `http://localhost:5173`). Use `npm run previ
 │   ├── adapters/           # Memory/Postgres repos, fake/Stripe payments, HTTP bridge
 │   └── composition/        # bootstrap() / bootstrapFromEnv()
 ├── web/                    # React storefront, catalog, routes, presentation deck
+├── docs/                   # Architecture Mermaid sources + [docs/architecture.md](./docs/architecture.md)
+├── public/docs/            # SVG diagram exports for slides (`/presentation`)
 ├── public/products/        # Product images (.webp), mapped via web/product-image-map.json
 ├── tests/                  # Specs (e.g. catalog search)
 └── scripts/                # Asset kit tooling (optional)

@@ -2109,6 +2109,27 @@ body.deck-mode .store-footer {
   margin-top: 0.5rem;
 }
 
+.deck-figure {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  max-height: min(38vh, 320px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
+  background: color-mix(in srgb, var(--paper) 92%, white);
+}
+
+.deck-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(38vh, 320px);
+  object-fit: contain;
+}
+
 .deck-spine {
   list-style: none;
   padding: 0;

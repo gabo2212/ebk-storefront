@@ -1,0 +1,40 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'actorBkg': '#e8f0ec', 'actorBorder': '#2d4a3e', 'actorTextColor': '#1a1a1a', 'signalColor': '#2d4a3e', 'noteBkgColor': '#fff8ef'}}}%%
+sequenceDiagram
+  autonumber
+  participant Client as Client<br/>(checkout / API)
+  participant Pay as payOrder
+  participant Dom as domain/order
+  participant Repo as OrderRepository
+  participant PayGW as PaymentGateway
+
+  Client->>Pay: PayOrderInput<br/>ORD-1042 · 8990 ¢ · idempotencyKey
+
+  Pay->>Repo: get(ORD-1042)
+  Repo-->>Pay: Order CREATED
+
+  alt même clé · déjà payé
+    Pay-->>Client: ok(existing) idempotent
+  else montant / statut invalide
+    Pay->>Dom: assertPayable
+    Dom-->>Pay: DomainError
+    Pay-->>Client: fail NOT_FOUND / …
+  end
+
+  Pay->>Dom: assertPayable(order, 8990, key)
+  Dom-->>Pay: OK
+
+  Pay->>PayGW: charge(ORD-1042, 8990, key)
+  PayGW-->>Pay: ChargeReceipt providerRef
+
+  Pay->>Dom: markPaid(order, payment)
+  Dom-->>Pay: Order PAID
+
+  Pay->>Repo: save(paid)
+  alt save OK
+    Repo-->>Pay: void
+    Pay-->>Client: ok(PAID)
+  else save échoue
+    Repo-->>Pay: throw
+    Pay->>PayGW: refund(ORD-1042, key)
+    Pay-->>Client: fail PERSISTENCE_FAILED<br/>reste CREATED si refund OK
+  end

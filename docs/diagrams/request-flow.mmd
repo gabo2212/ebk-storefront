@@ -1,0 +1,48 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#f4f0e8', 'lineColor': '#2d4a3e'}}}%%
+flowchart LR
+  subgraph storefront["Vitrine — web/"]
+    CHK["CheckoutPage"]
+    ORD["OrdersPage · OrderDetailPage"]
+    SP["StoreProvider"]
+    CHK --> SP
+    ORD --> SP
+    SP --> CLIENT["getStoreApp()<br/>bootstrap()"]
+  end
+
+  subgraph bootstrap["composition/bootstrap.ts"]
+    FN["create · get · list · pay · cancel"]
+    CLIENT --> FN
+  end
+
+  subgraph usecases["Cas d'usage"]
+    C["createOrder"]
+    G["getOrder"]
+    L["listOrders"]
+    P["payOrder"]
+    X["cancelOrder"]
+    FN --> C & G & L & P & X
+  end
+
+  subgraph ports["ports.ts"]
+    OR["OrderRepository"]
+    PGW["PaymentGateway"]
+    OID["OrderIds"]
+  end
+
+  C --> OID & OR
+  G & L & X --> OR
+  P --> OR & PGW
+
+  subgraph impl["Implémentations (au choix)"]
+    direction TB
+    MEM["MemoryOrderRepository"]
+    POST["PostgresOrderRepository"]
+    FAKE["FakePaymentGateway"]
+    STR["StripePaymentGateway"]
+  end
+
+  OR --> MEM & POST
+  PGW --> FAKE & STR
+
+  NOTE["Démo navigateur : mémoire + fake · Env : postgres / stripe"]
+  impl -.-> NOTE

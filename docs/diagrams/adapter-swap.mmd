@@ -1,0 +1,36 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#f4f0e8', 'lineColor': '#2d4a3e'}}}%%
+flowchart TB
+  ENV["Variables d'environnement<br/>ORDER_REPOSITORY · PAYMENT_GATEWAY<br/>DATABASE_URL · STRIPE_SECRET_KEY"]
+
+  ENV --> BFE["bootstrapFromEnv(env)"]
+
+  subgraph choice_repo["OrderRepository"]
+    R1["(défaut) memory"]
+    R2["postgres → PostgresOrderRepository"]
+  end
+
+  subgraph choice_pay["PaymentGateway"]
+    P1["(défaut) fake → FakePaymentGateway"]
+    P2["stripe → StripePaymentGateway"]
+  end
+
+  BFE --> choice_repo
+  BFE --> choice_pay
+  choice_repo --> BOOT["bootstrap({ repository, payments })"]
+  choice_pay --> BOOT
+
+  subgraph stable["Inchangé"]
+    PORTS["ports.ts — interfaces"]
+    UC["create · pay · cancel · …"]
+    DOM["domain/order.ts"]
+  end
+
+  BOOT --> UC
+  UC --> PORTS
+  UC --> DOM
+
+  NOTE["Tests : behavior.spec.ts<br/>même contrats · autres constructeurs"]
+
+  style stable fill:#e8f0ec,stroke:#2d4a3e,stroke-width:2px
+  style ENV fill:#fff8ef,stroke:#8b6914
+  style NOTE fill:#fde8e8,stroke:#7c3d3d

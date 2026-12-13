@@ -18,6 +18,23 @@ function Bullets({ items }: { items: string[] }) {
   );
 }
 
+function DeckFigure({ src, alt }: { src: string; alt: string }) {
+  return (
+    <figure className="deck-figure">
+      <img src={src} alt={alt} loading="lazy" decoding="async" />
+    </figure>
+  );
+}
+
+function SlideBody({ bullets, figure }: { bullets: string[]; figure?: { src: string; alt: string } }) {
+  return (
+  <>
+      <Bullets items={bullets} />
+      {figure ? <DeckFigure src={figure.src} alt={figure.alt} /> : null}
+    </>
+  );
+}
+
 export const slides: DeckSlide[] = [
   {
     kicker: "Bienvenue",
@@ -56,15 +73,18 @@ export const slides: DeckSlide[] = [
     title: "Le dessin du système",
     lede: "Requête ↓ · dépendances → règles.",
     body: (
-      <Bullets
-        items={[
+      <SlideBody
+        bullets={[
           "Client — « payer » → id, centimes, clé anti-doublon.",
           "Cas d’usage — lire, vérifier, débiter, sauver.",
           "Domaine — statut et montant OK ? (pas que dans le HTML).",
           "Contrats — stockage + paiement, pas Postgres/Stripe nommés.",
           "Adaptateurs — mémoire + faux paiement en démo.",
-          "Bootstrap — choix concrets · si save échoue → refund + message.",
         ]}
+        figure={{
+          src: "/docs/hexagonal-overview.svg",
+          alt: "Vue hexagonale : vitrine, cas d’usage, domaine, adaptateurs, bootstrap",
+        }}
       />
     ),
   },
@@ -73,15 +93,17 @@ export const slides: DeckSlide[] = [
     title: "Payer ORD-1042, 89,90 $",
     lede: "Scénario PDF — 89,90 $ = 8 990 centimes.",
     body: (
-      <Bullets
-        items={[
-          "Entrée — checkout ou API : ORD-1042, 89,90 $.",
-          "Transform — montant en centimes + clé idempotence.",
-          "Cas « payer » — coordonne (pas la page seule).",
-          "Ports — lire/sauver commande · débiter.",
-          "Domaine — CREATED + montant exact.",
-          "Sortie — PAID ou erreur claire ; panne paiement/save gérée.",
+      <SlideBody
+        bullets={[
+          "Entrée — checkout ou API : ORD-1042, 89,90 $ (8 990 ¢).",
+          "Cas payOrder — get → assertPayable → charge → markPaid → save.",
+          "Ports — OrderRepository · PaymentGateway (pas Stripe dans l’app).",
+          "Sortie — PAID ou Result d’erreur ; refund si save échoue.",
         ]}
+        figure={{
+          src: "/docs/pay-order-sequence.svg",
+          alt: "Séquence payer ORD-1042 : payOrder, domaine, repository, gateway",
+        }}
       />
     ),
   },
@@ -122,14 +144,17 @@ export const slides: DeckSlide[] = [
     title: "De la boutique au module",
     lede: "Même moteur que les tests.",
     body: (
-      <Bullets
-        items={[
+      <SlideBody
+        bullets={[
           "Checkout — crée la commande depuis le panier.",
           "Payer — montant + clé anti-doublon.",
-          "Annuler — tant que les règles l’autorisent.",
           "Mes commandes — lister / détail par statut.",
           "Catalogue & recherche — vitrine seule (hors module).",
         ]}
+        figure={{
+          src: "/docs/request-flow.svg",
+          alt: "Flux vitrine React vers bootstrap et adaptateurs mémoire ou Postgres",
+        }}
       />
     ),
   },
@@ -155,14 +180,17 @@ export const slides: DeckSlide[] = [
     title: "Changer sans tout casser",
     lede: "Mémoire → Postgres · faux → vrai paiement.",
     body: (
-      <Bullets
-        items={[
-          "On change surtout bootstrap / variables d’env.",
+      <SlideBody
+        bullets={[
+          "bootstrapFromEnv — ORDER_REPOSITORY · PAYMENT_GATEWAY.",
           "Contrats identiques — signatures inchangées.",
-          "Domaine intact — il ne connaît pas la marque du stockage.",
-          "Garder behavior.spec (+ tests contrat DB / sandbox en prod).",
-          "Anti double débit — clé idempotence + enregistrement du paiement.",
+          "Domaine intact — pas de marque Postgres/Stripe.",
+          "behavior.spec inchangé — nouveaux constructeurs seulement.",
         ]}
+        figure={{
+          src: "/docs/adapter-swap.svg",
+          alt: "Changement d’adaptateur via variables d’environnement et bootstrap",
+        }}
       />
     ),
   },
