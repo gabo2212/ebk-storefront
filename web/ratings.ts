@@ -33,10 +33,10 @@ export function computeWChewsRating(
 ): number {
   const span = Math.max(1, catalogSize - 1);
   const jitter = (unitFromId(product.id) - 0.5) * 0.32;
-  const spread = 2.1 + (catalogIndex / span) * 2.9 + jitter;
+  const spread = 2.05 + (catalogIndex / span) * 2.95 + jitter;
 
-  let traitAnchor = 3.35;
-  if (product.condition === "Possessed") traitAnchor = 2.55;
+  let traitAnchor = 3.4;
+  if (product.condition === "Possessed") traitAnchor = 2.35;
   else if (product.condition === "Used") traitAnchor = 3.0;
 
   if (product.ebkCertified && product.inRotation) traitAnchor = 4.88;
@@ -56,7 +56,7 @@ export function computeWChewsRating(
 
   traitAnchor += (unitFromId(`${product.id}:trait`) - 0.5) * 0.55;
 
-  const score = spread * 0.32 + traitAnchor * 0.68;
+  const score = spread * 0.26 + traitAnchor * 0.74;
 
   return Math.round(Math.min(5, Math.max(2.1, score)) * 10) / 10;
 }
