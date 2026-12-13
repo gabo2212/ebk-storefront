@@ -1,0 +1,770 @@
+{
+  "kit_dir": "scripts/meme-store-assets",
+  "manifest_csv": "/home/gablegoob/Downloads/image-manifest.csv",
+  "applied_count": 126,
+  "supplemented_refs": [
+    "tempura",
+    "mad"
+  ],
+  "applied": [
+    {
+      "catalog_id": "chester-hot-fries-possessed-edition",
+      "source": "scripts/meme-store-assets/references/chester.webp",
+      "source_kind": "reference:chester",
+      "dest": "public/products/chester-hot-fries-possessed-edition.webp"
+    },
+    {
+      "catalog_id": "extra-cheese-extra-please-burger",
+      "source": "scripts/meme-store-assets/references/extra-cheese.webp",
+      "source_kind": "reference:extra-cheese",
+      "dest": "public/products/extra-cheese-extra-please-burger.webp"
+    },
+    {
+      "catalog_id": "stalin-mbapp-dictator-wrap",
+      "source": "scripts/meme-store-assets/references/mbappe.webp",
+      "source_kind": "reference:mbappe",
+      "dest": "public/products/stalin-mbapp-dictator-wrap.webp"
+    },
+    {
+      "catalog_id": "vice-city-butcher-special",
+      "source": "scripts/meme-store-assets/references/butcher.webp",
+      "source_kind": "reference:butcher",
+      "dest": "public/products/vice-city-butcher-special.webp"
+    },
+    {
+      "catalog_id": "slut-truck-meal",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/slut-truck-meal.webp"
+    },
+    {
+      "catalog_id": "ebk-everybody-plate",
+      "source": "scripts/meme-store-assets/references/ebk.webp",
+      "source_kind": "reference:ebk",
+      "dest": "public/products/ebk-everybody-plate.webp"
+    },
+    {
+      "catalog_id": "carti-red-cup-wings",
+      "source": "scripts/meme-store-assets/references/carti.webp",
+      "source_kind": "reference:carti",
+      "dest": "public/products/carti-red-cup-wings.webp"
+    },
+    {
+      "catalog_id": "huss-huss-huss-locked-in-nuggets",
+      "source": "scripts/meme-store-assets/references/huss.webp",
+      "source_kind": "reference:huss",
+      "dest": "public/products/huss-huss-huss-locked-in-nuggets.webp"
+    },
+    {
+      "catalog_id": "third-option-pord-sandwich",
+      "source": "scripts/meme-store-assets/references/pord.webp",
+      "source_kind": "reference:pord",
+      "dest": "public/products/third-option-pord-sandwich.webp"
+    },
+    {
+      "catalog_id": "sicnorp-button-tenders",
+      "source": "scripts/meme-store-assets/references/sicnorp.webp",
+      "source_kind": "reference:sicnorp",
+      "dest": "public/products/sicnorp-button-tenders.webp"
+    },
+    {
+      "catalog_id": "pleccative-number-fries",
+      "source": "scripts/meme-store-assets/references/pleccative.webp",
+      "source_kind": "reference:pleccative",
+      "dest": "public/products/pleccative-number-fries.webp"
+    },
+    {
+      "catalog_id": "mini-producer-w-chews",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/mini-producer-w-chews.webp"
+    },
+    {
+      "catalog_id": "l-nibbles",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/l-nibbles.webp"
+    },
+    {
+      "catalog_id": "frutiger-aero-yams",
+      "source": "scripts/meme-store-assets/references/yams.webp",
+      "source_kind": "reference:yams",
+      "dest": "public/products/frutiger-aero-yams.webp"
+    },
+    {
+      "catalog_id": "2slimey-side-profile-sub",
+      "source": "scripts/meme-store-assets/references/2slimey.webp",
+      "source_kind": "reference:2slimey",
+      "dest": "public/products/2slimey-side-profile-sub.webp"
+    },
+    {
+      "catalog_id": "yanito932-deep-fried-808s",
+      "source": "scripts/meme-store-assets/references/yanito.webp",
+      "source_kind": "reference:yanito",
+      "dest": "public/products/yanito932-deep-fried-808s.webp"
+    },
+    {
+      "catalog_id": "blow-your-shit-smoove-off-fiber-plate",
+      "source": "scripts/meme-store-assets/references/smoove.webp",
+      "source_kind": "reference:smoove",
+      "dest": "public/products/blow-your-shit-smoove-off-fiber-plate.webp"
+    },
+    {
+      "catalog_id": "jason-duvals-two-apples",
+      "source": "scripts/meme-store-assets/references/jason.webp",
+      "source_kind": "reference:jason",
+      "dest": "public/products/jason-duvals-two-apples.webp"
+    },
+    {
+      "catalog_id": "lucia-will-appreciate-these-groceries",
+      "source": "scripts/meme-store-assets/references/lucia.webp",
+      "source_kind": "reference:lucia",
+      "dest": "public/products/lucia-will-appreciate-these-groceries.webp"
+    },
+    {
+      "catalog_id": "about-to-lose-my-tempura-shrimp",
+      "source": "scripts/meme-store-assets/references/tempura.webp",
+      "source_kind": "reference:tempura",
+      "dest": "public/products/about-to-lose-my-tempura-shrimp.webp"
+    },
+    {
+      "catalog_id": "talking-john-dog-mystery-meat",
+      "source": "scripts/meme-store-assets/references/john-dog.webp",
+      "source_kind": "reference:john-dog",
+      "dest": "public/products/talking-john-dog-mystery-meat.webp"
+    },
+    {
+      "catalog_id": "trian-breakfast-sandwich",
+      "source": "scripts/meme-store-assets/references/trian.webp",
+      "source_kind": "reference:trian",
+      "dest": "public/products/trian-breakfast-sandwich.webp"
+    },
+    {
+      "catalog_id": "chud-fatigue-microwave-dinner",
+      "source": "scripts/meme-store-assets/references/chud.webp",
+      "source_kind": "reference:chud",
+      "dest": "public/products/chud-fatigue-microwave-dinner.webp"
+    },
+    {
+      "catalog_id": "o-algo-key-shaped-nuggets",
+      "source": "scripts/meme-store-assets/references/o-algo.webp",
+      "source_kind": "reference:o-algo",
+      "dest": "public/products/o-algo-key-shaped-nuggets.webp"
+    },
+    {
+      "catalog_id": "odyssey-9-emergency-rations",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/odyssey-9-emergency-rations.webp"
+    },
+    {
+      "catalog_id": "code-rot-yams",
+      "source": "scripts/meme-store-assets/references/yams.webp",
+      "source_kind": "reference:yams",
+      "dest": "public/products/code-rot-yams.webp"
+    },
+    {
+      "catalog_id": "polar-bear-expired-potato-chips",
+      "source": "scripts/meme-store-assets/references/polar-bear.webp",
+      "source_kind": "reference:polar-bear",
+      "dest": "public/products/polar-bear-expired-potato-chips.webp"
+    },
+    {
+      "catalog_id": "i-got-so-mad-toothpaste-oreos",
+      "source": "scripts/meme-store-assets/references/mad.webp",
+      "source_kind": "reference:mad",
+      "dest": "public/products/i-got-so-mad-toothpaste-oreos.webp"
+    },
+    {
+      "catalog_id": "nickeh30-family-friendly-butcher-plate",
+      "source": "scripts/meme-store-assets/references/butcher.webp",
+      "source_kind": "reference:butcher",
+      "dest": "public/products/nickeh30-family-friendly-butcher-plate.webp"
+    },
+    {
+      "catalog_id": "osamason-gucci-man-meal",
+      "source": "scripts/meme-store-assets/references/osamason.webp",
+      "source_kind": "reference:osamason",
+      "dest": "public/products/osamason-gucci-man-meal.webp"
+    },
+    {
+      "catalog_id": "slut-truck-fountain-drink",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/slut-truck-fountain-drink.webp"
+    },
+    {
+      "catalog_id": "carti-red-cup",
+      "source": "scripts/meme-store-assets/references/carti.webp",
+      "source_kind": "reference:carti",
+      "dest": "public/products/carti-red-cup.webp"
+    },
+    {
+      "catalog_id": "huss-huss-huss-energy",
+      "source": "scripts/meme-store-assets/references/huss.webp",
+      "source_kind": "reference:huss",
+      "dest": "public/products/huss-huss-huss-energy.webp"
+    },
+    {
+      "catalog_id": "pord-temperature-water",
+      "source": "scripts/meme-store-assets/references/pord.webp",
+      "source_kind": "reference:pord",
+      "dest": "public/products/pord-temperature-water.webp"
+    },
+    {
+      "catalog_id": "its-fucking-over-smoothie-theo-von",
+      "source": "scripts/meme-store-assets/references/theo.webp",
+      "source_kind": "reference:theo",
+      "dest": "public/products/its-fucking-over-smoothie-theo-von.webp"
+    },
+    {
+      "catalog_id": "ebk-elite-ball-knowledge-juice",
+      "source": "scripts/meme-store-assets/references/ebk.webp",
+      "source_kind": "reference:ebk",
+      "dest": "public/products/ebk-elite-ball-knowledge-juice.webp"
+    },
+    {
+      "catalog_id": "ice-cold-cola-extra-please",
+      "source": "scripts/meme-store-assets/references/extra-cheese.webp",
+      "source_kind": "reference:extra-cheese",
+      "dest": "public/products/ice-cold-cola-extra-please.webp"
+    },
+    {
+      "catalog_id": "early-life-crisis-lean",
+      "source": "scripts/meme-store-assets/references/early-life.webp",
+      "source_kind": "reference:early-life",
+      "dest": "public/products/early-life-crisis-lean.webp"
+    },
+    {
+      "catalog_id": "washington-water",
+      "source": "scripts/meme-store-assets/references/washington.webp",
+      "source_kind": "reference:washington",
+      "dest": "public/products/washington-water.webp"
+    },
+    {
+      "catalog_id": "mini-producer-w-juice",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/mini-producer-w-juice.webp"
+    },
+    {
+      "catalog_id": "yanito932-distorted-baja-blast",
+      "source": "scripts/meme-store-assets/references/yanito.webp",
+      "source_kind": "reference:yanito",
+      "dest": "public/products/yanito932-distorted-baja-blast.webp"
+    },
+    {
+      "catalog_id": "frutiger-aero-aquarium-water",
+      "source": "scripts/meme-store-assets/references/yams.webp",
+      "source_kind": "reference:yams",
+      "dest": "public/products/frutiger-aero-aquarium-water.webp"
+    },
+    {
+      "catalog_id": "2slimey-slush",
+      "source": "scripts/meme-store-assets/references/2slimey.webp",
+      "source_kind": "reference:2slimey",
+      "dest": "public/products/2slimey-slush.webp"
+    },
+    {
+      "catalog_id": "trian-afternoon-coffee",
+      "source": "scripts/meme-store-assets/references/trian.webp",
+      "source_kind": "reference:trian",
+      "dest": "public/products/trian-afternoon-coffee.webp"
+    },
+    {
+      "catalog_id": "chud-fatigue-relief-drink",
+      "source": "scripts/meme-store-assets/references/chud.webp",
+      "source_kind": "reference:chud",
+      "dest": "public/products/chud-fatigue-relief-drink.webp"
+    },
+    {
+      "catalog_id": "o-algo-mystery-fanta",
+      "source": "scripts/meme-store-assets/references/o-algo.webp",
+      "source_kind": "reference:o-algo",
+      "dest": "public/products/o-algo-mystery-fanta.webp"
+    },
+    {
+      "catalog_id": "europa-moon-water",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/europa-moon-water.webp"
+    },
+    {
+      "catalog_id": "general-grant-room-temperature-cola",
+      "source": "scripts/meme-store-assets/references/grant.webp",
+      "source_kind": "reference:grant",
+      "dest": "public/products/general-grant-room-temperature-cola.webp"
+    },
+    {
+      "catalog_id": "osamason-nocturnal-energy",
+      "source": "scripts/meme-store-assets/references/osamason.webp",
+      "source_kind": "reference:osamason",
+      "dest": "public/products/osamason-nocturnal-energy.webp"
+    },
+    {
+      "catalog_id": "all-red-gatorade",
+      "source": "scripts/meme-store-assets/references/carti.webp",
+      "source_kind": "reference:carti",
+      "dest": "public/products/all-red-gatorade.webp"
+    },
+    {
+      "catalog_id": "full-possession-pack-chester-hot-fries-slut-truck-fountain-drink",
+      "source": "scripts/meme-store-assets/references/chester.webp",
+      "source_kind": "reference:chester",
+      "dest": "public/products/full-possession-pack-chester-hot-fries-slut-truck-fountain-drink.webp"
+    },
+    {
+      "catalog_id": "vice-city-irredeemable-bundle",
+      "source": "scripts/meme-store-assets/references/butcher.webp",
+      "source_kind": "reference:butcher",
+      "dest": "public/products/vice-city-irredeemable-bundle.webp"
+    },
+    {
+      "catalog_id": "dictator-red-cup-combo",
+      "source": "scripts/meme-store-assets/references/mbappe.webp",
+      "source_kind": "reference:mbappe",
+      "dest": "public/products/dictator-red-cup-combo.webp"
+    },
+    {
+      "catalog_id": "locked-in-huss-pack",
+      "source": "scripts/meme-store-assets/references/huss.webp",
+      "source_kind": "reference:huss",
+      "dest": "public/products/locked-in-huss-pack.webp"
+    },
+    {
+      "catalog_id": "third-option-special-pord-drink-sicnorp-tenders-chester-fries",
+      "source": "scripts/meme-store-assets/references/pord.webp",
+      "source_kind": "reference:pord",
+      "dest": "public/products/third-option-special-pord-drink-sicnorp-tenders-chester-fries.webp"
+    },
+    {
+      "catalog_id": "shamone-extra-cheese-extra-please-meal",
+      "source": "scripts/meme-store-assets/references/shamone.webp",
+      "source_kind": "reference:shamone",
+      "dest": "public/products/shamone-extra-cheese-extra-please-meal.webp"
+    },
+    {
+      "catalog_id": "w-chews-l-nibbles-meal",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/w-chews-l-nibbles-meal.webp"
+    },
+    {
+      "catalog_id": "blow-your-shit-smoove-off-special",
+      "source": "scripts/meme-store-assets/references/smoove.webp",
+      "source_kind": "reference:smoove",
+      "dest": "public/products/blow-your-shit-smoove-off-special.webp"
+    },
+    {
+      "catalog_id": "jupiter-incident-last-supper",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/jupiter-incident-last-supper.webp"
+    },
+    {
+      "catalog_id": "frutiger-aero-yams-aquarium-water",
+      "source": "scripts/meme-store-assets/references/yams.webp",
+      "source_kind": "reference:yams",
+      "dest": "public/products/frutiger-aero-yams-aquarium-water.webp"
+    },
+    {
+      "catalog_id": "lucia-will-appreciate-this-combo",
+      "source": "scripts/meme-store-assets/references/lucia.webp",
+      "source_kind": "reference:lucia",
+      "dest": "public/products/lucia-will-appreciate-this-combo.webp"
+    },
+    {
+      "catalog_id": "nxo-double-cup-bundle",
+      "source": "scripts/meme-store-assets/references/nxo.webp",
+      "source_kind": "reference:nxo",
+      "dest": "public/products/nxo-double-cup-bundle.webp"
+    },
+    {
+      "catalog_id": "general-grant-pord-temperature-meal",
+      "source": "scripts/meme-store-assets/references/grant.webp",
+      "source_kind": "reference:grant",
+      "dest": "public/products/general-grant-pord-temperature-meal.webp"
+    },
+    {
+      "catalog_id": "keis-number-of-nuggets",
+      "source": "scripts/meme-store-assets/references/o-algo.webp",
+      "source_kind": "reference:o-algo",
+      "dest": "public/products/keis-number-of-nuggets.webp"
+    },
+    {
+      "catalog_id": "i-got-so-mad-i-ordered-everything",
+      "source": "scripts/meme-store-assets/references/mad.webp",
+      "source_kind": "reference:mad",
+      "dest": "public/products/i-got-so-mad-i-ordered-everything.webp"
+    },
+    {
+      "catalog_id": "slut-truck-special",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/slut-truck-special.webp"
+    },
+    {
+      "catalog_id": "ebk-stockton-family-meal",
+      "source": "scripts/meme-store-assets/references/ebk.webp",
+      "source_kind": "reference:ebk",
+      "dest": "public/products/ebk-stockton-family-meal.webp"
+    },
+    {
+      "catalog_id": "nettspend-slut-truck-signature-cup",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/nettspend-slut-truck-signature-cup.webp"
+    },
+    {
+      "catalog_id": "carti-all-red-cup",
+      "source": "scripts/meme-store-assets/references/carti.webp",
+      "source_kind": "reference:carti",
+      "dest": "public/products/carti-all-red-cup.webp"
+    },
+    {
+      "catalog_id": "theo-von-its-fucking-over-meal",
+      "source": "scripts/meme-store-assets/references/theo.webp",
+      "source_kind": "reference:theo",
+      "dest": "public/products/theo-von-its-fucking-over-meal.webp"
+    },
+    {
+      "catalog_id": "december-3rd-huss-meal",
+      "source": "scripts/meme-store-assets/references/huss.webp",
+      "source_kind": "reference:huss",
+      "dest": "public/products/december-3rd-huss-meal.webp"
+    },
+    {
+      "catalog_id": "pleccative-number-mystery-box",
+      "source": "scripts/meme-store-assets/references/pleccative.webp",
+      "source_kind": "reference:pleccative",
+      "dest": "public/products/pleccative-number-mystery-box.webp"
+    },
+    {
+      "catalog_id": "mini-producer-certified-w-chews",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/mini-producer-certified-w-chews.webp"
+    },
+    {
+      "catalog_id": "yanito932-808-distortion-special",
+      "source": "scripts/meme-store-assets/references/yanito.webp",
+      "source_kind": "reference:yanito",
+      "dest": "public/products/yanito932-808-distortion-special.webp"
+    },
+    {
+      "catalog_id": "fortnite-pirate-shop-token-1-in-137-600",
+      "source": "scripts/meme-store-assets/references/pirate.webp",
+      "source_kind": "reference:pirate",
+      "dest": "public/products/fortnite-pirate-shop-token-1-in-137-600.webp"
+    },
+    {
+      "catalog_id": "november-2026-polar-bear-collectors-edition",
+      "source": "scripts/meme-store-assets/references/polar-bear.webp",
+      "source_kind": "reference:polar-bear",
+      "dest": "public/products/november-2026-polar-bear-collectors-edition.webp"
+    },
+    {
+      "catalog_id": "odyssey-9-recovered-black-box-lunch",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/odyssey-9-recovered-black-box-lunch.webp"
+    },
+    {
+      "catalog_id": "case-baker-survivor-meal-last-one-left",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/case-baker-survivor-meal-last-one-left.webp"
+    },
+    {
+      "catalog_id": "talking-john-dog-virus-edition",
+      "source": "scripts/meme-store-assets/references/john-dog.webp",
+      "source_kind": "reference:john-dog",
+      "dest": "public/products/talking-john-dog-virus-edition.webp"
+    },
+    {
+      "catalog_id": "trian-exclusive-breakfast-box",
+      "source": "scripts/meme-store-assets/references/trian.webp",
+      "source_kind": "reference:trian",
+      "dest": "public/products/trian-exclusive-breakfast-box.webp"
+    },
+    {
+      "catalog_id": "chester-hot-fries-unpossessed-edition",
+      "source": "scripts/meme-store-assets/references/chester.webp",
+      "source_kind": "reference:chester",
+      "dest": "public/products/chester-hot-fries-unpossessed-edition.webp"
+    },
+    {
+      "catalog_id": "sicnorp-third-option-mystery-box",
+      "source": "scripts/meme-store-assets/references/sicnorp.webp",
+      "source_kind": "reference:sicnorp",
+      "dest": "public/products/sicnorp-third-option-mystery-box.webp"
+    },
+    {
+      "catalog_id": "sicnorp-emergency-button",
+      "source": "scripts/meme-store-assets/references/sicnorp.webp",
+      "source_kind": "reference:sicnorp",
+      "dest": "public/products/sicnorp-emergency-button.webp"
+    },
+    {
+      "catalog_id": "pord-thermometer-hot-cold-pord",
+      "source": "scripts/meme-store-assets/references/pord.webp",
+      "source_kind": "reference:pord",
+      "dest": "public/products/pord-thermometer-hot-cold-pord.webp"
+    },
+    {
+      "catalog_id": "general-grant-smart-thermostat",
+      "source": "scripts/meme-store-assets/references/grant.webp",
+      "source_kind": "reference:grant",
+      "dest": "public/products/general-grant-smart-thermostat.webp"
+    },
+    {
+      "catalog_id": "yanito932-bass-boosted-headphones",
+      "source": "scripts/meme-store-assets/references/yanito.webp",
+      "source_kind": "reference:yanito",
+      "dest": "public/products/yanito932-bass-boosted-headphones.webp"
+    },
+    {
+      "catalog_id": "talking-john-dog-usb-drive",
+      "source": "scripts/meme-store-assets/references/john-dog.webp",
+      "source_kind": "reference:john-dog",
+      "dest": "public/products/talking-john-dog-usb-drive.webp"
+    },
+    {
+      "catalog_id": "pleccative-number-scientific-calculator",
+      "source": "scripts/meme-store-assets/references/pleccative.webp",
+      "source_kind": "reference:pleccative",
+      "dest": "public/products/pleccative-number-scientific-calculator.webp"
+    },
+    {
+      "catalog_id": "frutiger-aero-gaming-mouse",
+      "source": "scripts/meme-store-assets/references/yams.webp",
+      "source_kind": "reference:yams",
+      "dest": "public/products/frutiger-aero-gaming-mouse.webp"
+    },
+    {
+      "catalog_id": "o-algo-haunted-keychain",
+      "source": "scripts/meme-store-assets/references/o-algo.webp",
+      "source_kind": "reference:o-algo",
+      "dest": "public/products/o-algo-haunted-keychain.webp"
+    },
+    {
+      "catalog_id": "odyssey-9-flight-recorder-recovered",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/odyssey-9-flight-recorder-recovered.webp"
+    },
+    {
+      "catalog_id": "o-algo-containment-box",
+      "source": "scripts/meme-store-assets/references/o-algo.webp",
+      "source_kind": "reference:o-algo",
+      "dest": "public/products/o-algo-containment-box.webp"
+    },
+    {
+      "catalog_id": "huss-huss-huss-training-basketball",
+      "source": "scripts/meme-store-assets/references/huss.webp",
+      "source_kind": "reference:huss",
+      "dest": "public/products/huss-huss-huss-training-basketball.webp"
+    },
+    {
+      "catalog_id": "2slimey-side-profile-cardboard-cutout",
+      "source": "scripts/meme-store-assets/references/2slimey.webp",
+      "source_kind": "reference:2slimey",
+      "dest": "public/products/2slimey-side-profile-cardboard-cutout.webp"
+    },
+    {
+      "catalog_id": "mini-producer-w-chews-figurine",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/mini-producer-w-chews-figurine.webp"
+    },
+    {
+      "catalog_id": "jason-duval-two-apple-display-stand",
+      "source": "scripts/meme-store-assets/references/jason.webp",
+      "source_kind": "reference:jason",
+      "dest": "public/products/jason-duval-two-apple-display-stand.webp"
+    },
+    {
+      "catalog_id": "slut-truck-diecast-1-64",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/slut-truck-diecast-1-64.webp"
+    },
+    {
+      "catalog_id": "ebk-certified-ball-knowledge-test",
+      "source": "scripts/meme-store-assets/references/ebk.webp",
+      "source_kind": "reference:ebk",
+      "dest": "public/products/ebk-certified-ball-knowledge-test.webp"
+    },
+    {
+      "catalog_id": "chud-fatigue-alarm-clock",
+      "source": "scripts/meme-store-assets/references/chud.webp",
+      "source_kind": "reference:chud",
+      "dest": "public/products/chud-fatigue-alarm-clock.webp"
+    },
+    {
+      "catalog_id": "vice-city-butcher-vhs-tape",
+      "source": "scripts/meme-store-assets/references/butcher.webp",
+      "source_kind": "reference:butcher",
+      "dest": "public/products/vice-city-butcher-vhs-tape.webp"
+    },
+    {
+      "catalog_id": "washington-comment-section-bot",
+      "source": "scripts/meme-store-assets/references/washington.webp",
+      "source_kind": "reference:washington",
+      "dest": "public/products/washington-comment-section-bot.webp"
+    },
+    {
+      "catalog_id": "stalin-mbapp-campaign-poster",
+      "source": "scripts/meme-store-assets/references/mbappe.webp",
+      "source_kind": "reference:mbappe",
+      "dest": "public/products/stalin-mbapp-campaign-poster.webp"
+    },
+    {
+      "catalog_id": "slut-truck-trucker-hat",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/slut-truck-trucker-hat.webp"
+    },
+    {
+      "catalog_id": "december-3rd-huss-sweater",
+      "source": "scripts/meme-store-assets/references/huss.webp",
+      "source_kind": "reference:huss",
+      "dest": "public/products/december-3rd-huss-sweater.webp"
+    },
+    {
+      "catalog_id": "ebk-everybody-hoodie",
+      "source": "scripts/meme-store-assets/references/ebk.webp",
+      "source_kind": "reference:ebk",
+      "dest": "public/products/ebk-everybody-hoodie.webp"
+    },
+    {
+      "catalog_id": "pord-temperature-reactive-t-shirt",
+      "source": "scripts/meme-store-assets/references/pord.webp",
+      "source_kind": "reference:pord",
+      "dest": "public/products/pord-temperature-reactive-t-shirt.webp"
+    },
+    {
+      "catalog_id": "sicnorp-third-option-tee",
+      "source": "scripts/meme-store-assets/references/sicnorp.webp",
+      "source_kind": "reference:sicnorp",
+      "dest": "public/products/sicnorp-third-option-tee.webp"
+    },
+    {
+      "catalog_id": "frutiger-aero-yams-jersey",
+      "source": "scripts/meme-store-assets/references/yams.webp",
+      "source_kind": "reference:yams",
+      "dest": "public/products/frutiger-aero-yams-jersey.webp"
+    },
+    {
+      "catalog_id": "extra-cheese-extra-please-apron",
+      "source": "scripts/meme-store-assets/references/extra-cheese.webp",
+      "source_kind": "reference:extra-cheese",
+      "dest": "public/products/extra-cheese-extra-please-apron.webp"
+    },
+    {
+      "catalog_id": "2slimey-side-profile-balaclava",
+      "source": "scripts/meme-store-assets/references/2slimey.webp",
+      "source_kind": "reference:2slimey",
+      "dest": "public/products/2slimey-side-profile-balaclava.webp"
+    },
+    {
+      "catalog_id": "odyssey-9-crew-uniform-recovered",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/odyssey-9-crew-uniform-recovered.webp"
+    },
+    {
+      "catalog_id": "its-fucking-over-compression-shirt",
+      "source": "scripts/meme-store-assets/references/theo.webp",
+      "source_kind": "reference:theo",
+      "dest": "public/products/its-fucking-over-compression-shirt.webp"
+    },
+    {
+      "catalog_id": "w-chews-racing-jacket",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/w-chews-racing-jacket.webp"
+    },
+    {
+      "catalog_id": "l-nibbles-boxer-shorts",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/l-nibbles-boxer-shorts.webp"
+    },
+    {
+      "catalog_id": "ebk-elite-ball-knowledge-mystery-box",
+      "source": "scripts/meme-store-assets/references/ebk.webp",
+      "source_kind": "reference:ebk",
+      "dest": "public/products/ebk-elite-ball-knowledge-mystery-box.webp"
+    },
+    {
+      "catalog_id": "underground-rotation-starter-pack",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/underground-rotation-starter-pack.webp"
+    },
+    {
+      "catalog_id": "third-option-mystery-box",
+      "source": "scripts/meme-store-assets/references/pord.webp",
+      "source_kind": "reference:pord",
+      "dest": "public/products/third-option-mystery-box.webp"
+    },
+    {
+      "catalog_id": "possessed-amazon-return-pallet",
+      "source": "scripts/meme-store-assets/references/chester.webp",
+      "source_kind": "reference:chester",
+      "dest": "public/products/possessed-amazon-return-pallet.webp"
+    },
+    {
+      "catalog_id": "w-chews-or-l-nibbles-50-50",
+      "source": "scripts/meme-store-assets/references/w-chews.webp",
+      "source_kind": "reference:w-chews",
+      "dest": "public/products/w-chews-or-l-nibbles-50-50.webp"
+    },
+    {
+      "catalog_id": "unclaimed-odyssey-9-luggage",
+      "source": "scripts/meme-store-assets/references/jupiter.webp",
+      "source_kind": "reference:jupiter",
+      "dest": "public/products/unclaimed-odyssey-9-luggage.webp"
+    },
+    {
+      "catalog_id": "vice-city-evidence-box",
+      "source": "scripts/meme-store-assets/references/butcher.webp",
+      "source_kind": "reference:butcher",
+      "dest": "public/products/vice-city-evidence-box.webp"
+    },
+    {
+      "catalog_id": "pleccative-number-blind-bag",
+      "source": "scripts/meme-store-assets/references/pleccative.webp",
+      "source_kind": "reference:pleccative",
+      "dest": "public/products/pleccative-number-blind-bag.webp"
+    },
+    {
+      "catalog_id": "slut-truck-glovebox-contents",
+      "source": "scripts/meme-store-assets/references/slut-truck.webp",
+      "source_kind": "reference:slut-truck",
+      "dest": "public/products/slut-truck-glovebox-contents.webp"
+    },
+    {
+      "catalog_id": "frutiger-aero-lost-media-bundle",
+      "source": "scripts/meme-store-assets/references/yams.webp",
+      "source_kind": "reference:yams",
+      "dest": "public/products/frutiger-aero-lost-media-bundle.webp"
+    },
+    {
+      "catalog_id": "sicnorp-unmarked-package",
+      "source": "scripts/meme-store-assets/references/sicnorp.webp",
+      "source_kind": "reference:sicnorp",
+      "dest": "public/products/sicnorp-unmarked-package.webp"
+    },
+    {
+      "catalog_id": "irredeemable-purchase-bundle",
+      "source": "scripts/meme-store-assets/references/butcher.webp",
+      "source_kind": "reference:butcher",
+      "dest": "public/products/irredeemable-purchase-bundle.webp"
+    }
+  ],
+  "catalog_skus_missing_image": [],
+  "manifest_rows_without_catalog_match": [],
+  "unmatched_kit_files": []
+}

@@ -1,0 +1,166 @@
+{
+  "success": [
+    {
+      "id": "shamone-extra-cheese-extra-please-meal",
+      "query": "Extra cheese extra please shamone burger meme",
+      "path": "public/products/shamone-extra-cheese-extra-please-meal.jpg"
+    },
+    {
+      "id": "blow-your-shit-smoove-off-special",
+      "query": "Blow your shit smoove off fiber / move smooth meme energy",
+      "path": "public/products/blow-your-shit-smoove-off-special.jpg"
+    },
+    {
+      "id": "lucia-will-appreciate-this-combo",
+      "query": "Jason With Two Apples / GTA VI Lucia groceries meme",
+      "path": "public/products/lucia-will-appreciate-this-combo.jpg"
+    },
+    {
+      "id": "nxo-double-cup-bundle",
+      "query": "NXO / purple double-cup lean rap aesthetic",
+      "path": "public/products/nxo-double-cup-bundle.jpg"
+    },
+    {
+      "id": "keis-number-of-nuggets",
+      "query": "Pleccative Numbers / Kei's number of nuggets meme math",
+      "path": "public/products/keis-number-of-nuggets.jpg"
+    },
+    {
+      "id": "slut-truck-special",
+      "query": "Nettspend slut truck era meal",
+      "path": "public/products/slut-truck-special.jpg"
+    },
+    {
+      "id": "ebk-stockton-family-meal",
+      "query": "EBK elite ball knowledge Stockton family spread",
+      "path": "public/products/ebk-stockton-family-meal.jpg"
+    },
+    {
+      "id": "nettspend-slut-truck-signature-cup",
+      "query": "Nettspend holding a drink / slut truck era signature cup",
+      "path": "public/products/nettspend-slut-truck-signature-cup.jpg"
+    },
+    {
+      "id": "carti-all-red-cup",
+      "query": "Playboi Carti ALL RED single cover / all-red cup",
+      "path": "public/products/carti-all-red-cup.jpg"
+    },
+    {
+      "id": "theo-von-its-fucking-over-meal",
+      "query": "Theo Von nigga it's fucking over meme meal",
+      "path": "public/products/theo-von-its-fucking-over-meal.jpg"
+    },
+    {
+      "id": "december-3rd-huss-meal",
+      "query": "December 3rd Huss locked in meal",
+      "path": "public/products/december-3rd-huss-meal.jpg"
+    },
+    {
+      "id": "pleccative-number-mystery-box",
+      "query": "Pleccative Numbers third type of number mystery box",
+      "path": "public/products/pleccative-number-mystery-box.jpg"
+    },
+    {
+      "id": "mini-producer-certified-w-chews",
+      "query": "Mini Producer W / elite ball certified chews",
+      "path": "public/products/mini-producer-certified-w-chews.jpg"
+    },
+    {
+      "id": "yanito932-808-distortion-special",
+      "query": "Yanito932 bass-boosted distorted 808 producer meme",
+      "path": "public/products/yanito932-808-distortion-special.jpg"
+    },
+    {
+      "id": "odyssey-9-recovered-black-box-lunch",
+      "query": "Jupiter Incident Odyssey 9 recovered black box",
+      "path": "public/products/odyssey-9-recovered-black-box-lunch.jpg"
+    },
+    {
+      "id": "talking-john-dog-virus-edition",
+      "query": "Talking John Dog virus possessed edition",
+      "path": "public/products/talking-john-dog-virus-edition.jpg"
+    },
+    {
+      "id": "trian-exclusive-breakfast-box",
+      "query": "Trian breakfast sandwich lore \u00b7 morning box",
+      "path": "public/products/trian-exclusive-breakfast-box.jpg"
+    },
+    {
+      "id": "chester-hot-fries-unpossessed-edition",
+      "query": "Chester Cheetah Hot Fries (exorcised / unpossessed bag)",
+      "path": "public/products/chester-hot-fries-unpossessed-edition.jpg"
+    },
+    {
+      "id": "sicnorp-third-option-mystery-box",
+      "query": "Sicnorp third option mystery box",
+      "path": "public/products/sicnorp-third-option-mystery-box.jpg"
+    }
+  ],
+  "failures": [
+    {
+      "id": "full-possession-pack-chester-hot-fries-slut-truck-fountain-drink",
+      "query": "Chester Hot Fries possessed + Nettspend slut truck drink",
+      "error": "COMPOSITE:possession_slut_truck: empty/small"
+    },
+    {
+      "id": "vice-city-irredeemable-bundle",
+      "query": "GTA Vice City + irredeemable / it's over doom",
+      "error": "COMPOSITE:vice_irredeemable: empty/small"
+    },
+    {
+      "id": "dictator-red-cup-combo",
+      "query": "Dictator Mbapp\u00e9 propaganda + Playboi Carti red cup era",
+      "error": "COMPOSITE:dictator_red_cup: empty/small"
+    },
+    {
+      "id": "locked-in-huss-pack",
+      "query": "Huss Huss Huss locked in December 3rd + nuggets meal",
+      "error": "COMPOSITE:huss_nuggets: empty/small"
+    },
+    {
+      "id": "third-option-special-pord-drink-sicnorp-tenders-chester-fries",
+      "query": "Sicnorp third option + Pord temperature + Chester fries",
+      "error": "COMPOSITE:third_option_special: empty/small"
+    },
+    {
+      "id": "w-chews-l-nibbles-meal",
+      "query": "W Chews win vs L Nibbles loss (chat slang split)",
+      "error": "COMPOSITE:w_l_meal: empty/small"
+    },
+    {
+      "id": "jupiter-incident-last-supper",
+      "query": "Jupiter Incident 2011 \u00d7 Last Supper meme tableau",
+      "error": "COMPOSITE:jupiter_last_supper: empty/small"
+    },
+    {
+      "id": "frutiger-aero-yams-aquarium-water",
+      "query": "Frutiger Aero aesthetic + yams lost-media wave",
+      "error": "COMPOSITE:frutiger_yams_aqua: empty/small"
+    },
+    {
+      "id": "general-grant-pord-temperature-meal",
+      "query": "General Grant thermostat + Pord third temperature meal",
+      "error": "COMPOSITE:grant_pord_meal: empty/small"
+    },
+    {
+      "id": "i-got-so-mad-i-ordered-everything",
+      "query": "I got so mad \u00b7 toothpaste Oreo rage order everything",
+      "error": "COMPOSITE:mad_everything: empty/small"
+    },
+    {
+      "id": "fortnite-pirate-shop-token-1-in-137-600",
+      "query": "Fortnite Item Shop 1-in-137,600 pirate/rare token joke",
+      "error": "COMPOSITE:fortnite_rare: HTTP Error 400: Use thumbnail sizes listed on https://w.wiki/GHai"
+    },
+    {
+      "id": "november-2026-polar-bear-collectors-edition",
+      "query": "Polar bear on expired chips collector meme",
+      "error": "COMPOSITE:polar_chips: HTTP Error 404: Not Found"
+    },
+    {
+      "id": "case-baker-survivor-meal-last-one-left",
+      "query": "Survivor MRE last-one-left meal (Case Baker bit)",
+      "error": "WIKI:MRE_package.jpg: empty/small"
+    }
+  ]
+}

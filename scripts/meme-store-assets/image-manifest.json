@@ -1,0 +1,1966 @@
+{
+  "note": "No final image files included. Source links are leads, not rights clearance.",
+  "products": [
+    {
+      "product_name": "Chester Hot Fries (Possessed Edition)",
+      "category": "Food",
+      "filename": "chester-hot-fries-possessed-edition.webp",
+      "target_path": "products/chester-hot-fries-possessed-edition.webp",
+      "reference_ids": [
+        "chester"
+      ],
+      "method": "composite",
+      "art_direction": "Real yellow Chester bag with the actual possession meme frame printed as a warning; no random monster.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Extra Cheese Extra Please Burger",
+      "category": "Food",
+      "filename": "extra-cheese-extra-please-burger.webp",
+      "target_path": "products/extra-cheese-extra-please-burger.webp",
+      "reference_ids": [
+        "extra-cheese"
+      ],
+      "method": "composite",
+      "art_direction": "Cheeseburger in branded wrapper; original extra cheese extra please frame or wording.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Stalin Mbappé Dictator Wrap",
+      "category": "Food",
+      "filename": "stalin-mbappe-dictator-wrap.webp",
+      "target_path": "products/stalin-mbappe-dictator-wrap.webp",
+      "reference_ids": [
+        "mbappe"
+      ],
+      "method": "composite",
+      "art_direction": "Wrapped kebab with the documented satirical Stalin-Mbappé meme on the wrapper.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Vice City Butcher Special",
+      "category": "Food",
+      "filename": "vice-city-butcher-special.webp",
+      "target_path": "products/vice-city-butcher-special.webp",
+      "reference_ids": [
+        "butcher"
+      ],
+      "method": "composite",
+      "art_direction": "Sealed fictional Vice City butcher-shop tray; exact meme reference on label; no gore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Slut Truck Meal",
+      "category": "Food",
+      "filename": "slut-truck-meal.webp",
+      "target_path": "products/slut-truck-meal.webp",
+      "reference_ids": [
+        "slut-truck"
+      ],
+      "method": "composite",
+      "art_direction": "Takeout box matching the actual bright blue SLUTTRUCK van and dot-matrix lettering.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "EBK Everybody Plate",
+      "category": "Food",
+      "filename": "ebk-everybody-plate.webp",
+      "target_path": "products/ebk-everybody-plate.webp",
+      "reference_ids": [
+        "ebk"
+      ],
+      "method": "composite",
+      "art_direction": "Takeout plate with EBK Everybody branding grounded in the intended reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Carti Red Cup Wings",
+      "category": "Food",
+      "filename": "carti-red-cup-wings.webp",
+      "target_path": "products/carti-red-cup-wings.webp",
+      "reference_ids": [
+        "carti"
+      ],
+      "method": "composite",
+      "art_direction": "Chicken wing tray with a red cup and relevant Carti-era visual reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Huss Huss Huss Locked-In Nuggets",
+      "category": "Food",
+      "filename": "huss-huss-huss-locked-in-nuggets.webp",
+      "target_path": "products/huss-huss-huss-locked-in-nuggets.webp",
+      "reference_ids": [
+        "huss"
+      ],
+      "method": "composite",
+      "art_direction": "Nugget carton with the actual basketball-dribbling Huss character frame.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Third Option Pord Sandwich",
+      "category": "Food",
+      "filename": "third-option-pord-sandwich.webp",
+      "target_path": "products/third-option-pord-sandwich.webp",
+      "reference_ids": [
+        "pord"
+      ],
+      "method": "composite",
+      "art_direction": "Sandwich wrapper with red HOT, blue COLD, and green PORD diagram copied from meme.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Sicnorp Button Tenders",
+      "category": "Food",
+      "filename": "sicnorp-button-tenders.webp",
+      "target_path": "products/sicnorp-button-tenders.webp",
+      "reference_ids": [
+        "sicnorp"
+      ],
+      "method": "composite",
+      "art_direction": "Three tenders in a call-screen-shaped carton with original accept/decline/sicnorp layout.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Pleccative Number Fries",
+      "category": "Food",
+      "filename": "pleccative-number-fries.webp",
+      "target_path": "products/pleccative-number-fries.webp",
+      "reference_ids": [
+        "pleccative"
+      ],
+      "method": "composite",
+      "art_direction": "Fries sleeve printed with exact pleccative mathematical symbols from original post.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Mini Producer W Chews",
+      "category": "Food",
+      "filename": "mini-producer-w-chews.webp",
+      "target_path": "products/mini-producer-w-chews.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "composite",
+      "art_direction": "Snack bag featuring a recognizable Mini Producer W Chews frame and approval mark.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "L Nibbles",
+      "category": "Food",
+      "filename": "l-nibbles.webp",
+      "target_path": "products/l-nibbles.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "composite",
+      "art_direction": "Competing snack bag with the actual disapproving L Nibbles reaction; visually related to W Chews.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Frutiger Aero Yams",
+      "category": "Food",
+      "filename": "frutiger-aero-yams.webp",
+      "target_path": "products/frutiger-aero-yams.webp",
+      "reference_ids": [
+        "yams"
+      ],
+      "method": "composite",
+      "art_direction": "Yam packaging with glossy aqua design and original CallMeCarson yams-to-your-right reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "2Slimey Side Profile Sub",
+      "category": "Food",
+      "filename": "2slimey-side-profile-sub.webp",
+      "target_path": "products/2slimey-side-profile-sub.webp",
+      "reference_ids": [
+        "2slimey"
+      ],
+      "method": "generate",
+      "art_direction": "Sub sandwich silhouette matching the actual microphone side-profile photograph, use image conditioning.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Yanito932 Deep Fried 808s",
+      "category": "Food",
+      "filename": "yanito932-deep-fried-808s.webp",
+      "target_path": "products/yanito932-deep-fried-808s.webp",
+      "reference_ids": [
+        "yanito"
+      ],
+      "method": "composite",
+      "art_direction": "Takeout carton of crispy stylized waveform-shaped snacks, original Yanito visual identity.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Blow Your Shit Smoove Off Fiber Plate",
+      "category": "Food",
+      "filename": "blow-your-shit-smoove-off-fiber-plate.webp",
+      "target_path": "products/blow-your-shit-smoove-off-fiber-plate.webp",
+      "reference_ids": [
+        "smoove"
+      ],
+      "method": "composite",
+      "art_direction": "Fiber-heavy meal box styled after the exact Theo Von Smoove Off meme.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Jason Duval's Two Apples",
+      "category": "Food",
+      "filename": "jason-duvals-two-apples.webp",
+      "target_path": "products/jason-duvals-two-apples.webp",
+      "reference_ids": [
+        "jason"
+      ],
+      "method": "original",
+      "art_direction": "Actual frame of Jason holding two apples, not unrelated GTA art; use crop if permission allows.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Lucia Will Appreciate These Groceries",
+      "category": "Food",
+      "filename": "lucia-will-appreciate-these-groceries.webp",
+      "target_path": "products/lucia-will-appreciate-these-groceries.webp",
+      "reference_ids": [
+        "lucia",
+        "jason"
+      ],
+      "method": "composite",
+      "art_direction": "Grocery bag with apples and the actual Lucia reference or verified game frame.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "About to Lose My Tempura Shrimp",
+      "category": "Food",
+      "filename": "about-to-lose-my-tempura-shrimp.webp",
+      "target_path": "products/about-to-lose-my-tempura-shrimp.webp",
+      "reference_ids": [
+        "tempura"
+      ],
+      "method": "composite",
+      "art_direction": "Tempura shrimp tray with original meme caption; no random reaction face.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Talking John Dog Mystery Meat",
+      "category": "Food",
+      "filename": "talking-john-dog-mystery-meat.webp",
+      "target_path": "products/talking-john-dog-mystery-meat.webp",
+      "reference_ids": [
+        "john-dog"
+      ],
+      "method": "composite",
+      "art_direction": "Sealed parody mystery meat tray featuring the exact Talking John Dog visual, no graphic imagery.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Trian Breakfast Sandwich",
+      "category": "Food",
+      "filename": "trian-breakfast-sandwich.webp",
+      "target_path": "products/trian-breakfast-sandwich.webp",
+      "reference_ids": [
+        "trian"
+      ],
+      "method": "composite",
+      "art_direction": "Breakfast sandwich in green time-of-day-themed Trian packaging, based on original diagram.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Chud Fatigue Microwave Dinner",
+      "category": "Food",
+      "filename": "chud-fatigue-microwave-dinner.webp",
+      "target_path": "products/chud-fatigue-microwave-dinner.webp",
+      "reference_ids": [
+        "chud"
+      ],
+      "method": "composite",
+      "art_direction": "Microwave dinner carton with the actual Chud Fatigue meme visual.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "O Algo Key-Shaped Nuggets",
+      "category": "Food",
+      "filename": "o-algo-key-shaped-nuggets.webp",
+      "target_path": "products/o-algo-key-shaped-nuggets.webp",
+      "reference_ids": [
+        "o-algo"
+      ],
+      "method": "generate",
+      "art_direction": "Golden nuggets shaped like the actual alien keys in O Algo meme, with reference-conditioned generation.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Odyssey 9 Emergency Rations",
+      "category": "Food",
+      "filename": "odyssey-9-emergency-rations.webp",
+      "target_path": "products/odyssey-9-emergency-rations.webp",
+      "reference_ids": [
+        "jupiter"
+      ],
+      "method": "composite",
+      "art_direction": "Silver space ration pack with Odyssey 9 markings matching existing project lore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Code Rot Yams",
+      "category": "Food",
+      "filename": "code-rot-yams.webp",
+      "target_path": "products/code-rot-yams.webp",
+      "reference_ids": [
+        "code-rot",
+        "yams"
+      ],
+      "method": "composite",
+      "art_direction": "Yam carton with corrupted code graphics, exact code rot reference if verified.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Polar Bear Expired Potato Chips",
+      "category": "Food",
+      "filename": "polar-bear-expired-potato-chips.webp",
+      "target_path": "products/polar-bear-expired-potato-chips.webp",
+      "reference_ids": [
+        "polar-bear"
+      ],
+      "method": "composite",
+      "art_direction": "Chip bag with the original eerie November 2026 polar bear image and expiry date joke.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "I Got So Mad Toothpaste Oreos",
+      "category": "Food",
+      "filename": "i-got-so-mad-toothpaste-oreos.webp",
+      "target_path": "products/i-got-so-mad-toothpaste-oreos.webp",
+      "reference_ids": [
+        "mad"
+      ],
+      "method": "composite",
+      "art_direction": "Parody cookie package with toothpaste filling and original reaction meme reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "NickEh30 Family Friendly Butcher Plate",
+      "category": "Food",
+      "filename": "nickeh30-family-friendly-butcher-plate.webp",
+      "target_path": "products/nickeh30-family-friendly-butcher-plate.webp",
+      "reference_ids": [
+        "nickeh",
+        "butcher"
+      ],
+      "method": "composite",
+      "art_direction": "Family-friendly labeled fictional butcher-shop tray with recognizable NickEh30 reference; no gore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "OsamaSon Gucci Man Meal",
+      "category": "Food",
+      "filename": "osamason-gucci-man-meal.webp",
+      "target_path": "products/osamason-gucci-man-meal.webp",
+      "reference_ids": [
+        "osamason"
+      ],
+      "method": "composite",
+      "art_direction": "Takeout meal packaging using the exact Gucci Man reference, not arbitrary portrait.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Slut Truck Fountain Drink",
+      "category": "Drinks",
+      "filename": "slut-truck-fountain-drink.webp",
+      "target_path": "products/slut-truck-fountain-drink.webp",
+      "reference_ids": [
+        "slut-truck"
+      ],
+      "method": "composite",
+      "art_direction": "Blue fountain cup, white dot-matrix SLUTTRUCK and badassfuckingkid lettering matching actual van.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Carti Red Cup",
+      "category": "Drinks",
+      "filename": "carti-red-cup.webp",
+      "target_path": "products/carti-red-cup.webp",
+      "reference_ids": [
+        "carti"
+      ],
+      "method": "composite",
+      "art_direction": "Single red party cup, accurate visual reference to Carti meme; no claim of real contents.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Huss Huss Huss Energy",
+      "category": "Drinks",
+      "filename": "huss-huss-huss-energy.webp",
+      "target_path": "products/huss-huss-huss-energy.webp",
+      "reference_ids": [
+        "huss"
+      ],
+      "method": "composite",
+      "art_direction": "Energy can with the original Huss basketball character and repeated HUSS lettering.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Pord Temperature Water",
+      "category": "Drinks",
+      "filename": "pord-temperature-water.webp",
+      "target_path": "products/pord-temperature-water.webp",
+      "reference_ids": [
+        "pord"
+      ],
+      "method": "composite",
+      "art_direction": "Water bottle label with original red-blue-green Pord diagram.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "It's Fucking Over Smoothie (Theo Von)",
+      "category": "Drinks",
+      "filename": "its-fucking-over-smoothie-theo-von.webp",
+      "target_path": "products/its-fucking-over-smoothie-theo-von.webp",
+      "reference_ids": [
+        "theo"
+      ],
+      "method": "composite",
+      "art_direction": "Smoothie cup with actual Theo Von reaction frame and exact phrase.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "EBK Elite Ball Knowledge Juice",
+      "category": "Drinks",
+      "filename": "ebk-elite-ball-knowledge-juice.webp",
+      "target_path": "products/ebk-elite-ball-knowledge-juice.webp",
+      "reference_ids": [
+        "ebk"
+      ],
+      "method": "composite",
+      "art_direction": "Juice carton with EBK Certified ball knowledge design based on intended meme.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Ice Cold Cola Extra Please",
+      "category": "Drinks",
+      "filename": "ice-cold-cola-extra-please.webp",
+      "target_path": "products/ice-cold-cola-extra-please.webp",
+      "reference_ids": [
+        "extra-cheese"
+      ],
+      "method": "composite",
+      "art_direction": "Cola cup with exact extra please reference and ice.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Early Life Crisis Lean",
+      "category": "Drinks",
+      "filename": "early-life-crisis-lean.webp",
+      "target_path": "products/early-life-crisis-lean.webp",
+      "reference_ids": [
+        "early-life"
+      ],
+      "method": "composite",
+      "art_direction": "Fictional purple soft drink cup with original early life crisis meme; no real drug product.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Washington Water",
+      "category": "Drinks",
+      "filename": "washington-water.webp",
+      "target_path": "products/washington-water.webp",
+      "reference_ids": [
+        "washington"
+      ],
+      "method": "composite",
+      "art_direction": "Water bottle with actual Washington spam meme, not unrelated Washington portrait.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Mini Producer W Juice",
+      "category": "Drinks",
+      "filename": "mini-producer-w-juice.webp",
+      "target_path": "products/mini-producer-w-juice.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "composite",
+      "art_direction": "Juice box matching W Chews snack label and recognizable Mini Producer reaction.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Yanito932 Distorted Baja Blast",
+      "category": "Drinks",
+      "filename": "yanito932-distorted-baja-blast.webp",
+      "target_path": "products/yanito932-distorted-baja-blast.webp",
+      "reference_ids": [
+        "yanito"
+      ],
+      "method": "composite",
+      "art_direction": "Turquoise soft drink cup featuring clipped waveform graphics and verified Yanito reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Frutiger Aero Aquarium Water",
+      "category": "Drinks",
+      "filename": "frutiger-aero-aquarium-water.webp",
+      "target_path": "products/frutiger-aero-aquarium-water.webp",
+      "reference_ids": [
+        "yams"
+      ],
+      "method": "generate",
+      "art_direction": "Glossy translucent aqua bottle with bubbles and small illustrated fish, original yams reference on label.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "2Slimey Slush",
+      "category": "Drinks",
+      "filename": "2slimey-slush.webp",
+      "target_path": "products/2slimey-slush.webp",
+      "reference_ids": [
+        "2slimey"
+      ],
+      "method": "composite",
+      "art_direction": "Slush cup label using exact side-profile silhouette.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Trian Afternoon Coffee",
+      "category": "Drinks",
+      "filename": "trian-afternoon-coffee.webp",
+      "target_path": "products/trian-afternoon-coffee.webp",
+      "reference_ids": [
+        "trian"
+      ],
+      "method": "composite",
+      "art_direction": "Coffee cup printed with original green Trian time diagram.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Chud Fatigue Relief Drink",
+      "category": "Drinks",
+      "filename": "chud-fatigue-relief-drink.webp",
+      "target_path": "products/chud-fatigue-relief-drink.webp",
+      "reference_ids": [
+        "chud"
+      ],
+      "method": "composite",
+      "art_direction": "Parody energy drink with original Chud Fatigue visual; no medical claims.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "O Algo Mystery Fanta",
+      "category": "Drinks",
+      "filename": "o-algo-mystery-fanta.webp",
+      "target_path": "products/o-algo-mystery-fanta.webp",
+      "reference_ids": [
+        "o-algo"
+      ],
+      "method": "composite",
+      "art_direction": "Fictional orange soda bottle with exact alien key imagery.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Europa Moon Water",
+      "category": "Drinks",
+      "filename": "europa-moon-water.webp",
+      "target_path": "products/europa-moon-water.webp",
+      "reference_ids": [
+        "jupiter"
+      ],
+      "method": "generate",
+      "art_direction": "Space mission water pouch with Europa moon motif, use established Odyssey 9 design language.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "General Grant Room Temperature Cola",
+      "category": "Drinks",
+      "filename": "general-grant-room-temperature-cola.webp",
+      "target_path": "products/general-grant-room-temperature-cola.webp",
+      "reference_ids": [
+        "grant",
+        "pord"
+      ],
+      "method": "composite",
+      "art_direction": "Cola can with actual Grant thermostat scene on label; green Pord accent optional.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "OsamaSon Nocturnal Energy",
+      "category": "Drinks",
+      "filename": "osamason-nocturnal-energy.webp",
+      "target_path": "products/osamason-nocturnal-energy.webp",
+      "reference_ids": [
+        "osamason"
+      ],
+      "method": "composite",
+      "art_direction": "Dark energy can with exact verified Nocturnal visual reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "All Red Gatorade",
+      "category": "Drinks",
+      "filename": "all-red-gatorade.webp",
+      "target_path": "products/all-red-gatorade.webp",
+      "reference_ids": [
+        "carti"
+      ],
+      "method": "composite",
+      "art_direction": "Red sports drink with ALL RED-inspired typography; parody product.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Full Possession Pack (Chester Hot Fries + Slut Truck Fountain Drink)",
+      "category": "Combos / Chaos",
+      "filename": "full-possession-pack-chester-hot-fries-slut-truck-fountain-drink.webp",
+      "target_path": "products/full-possession-pack-chester-hot-fries-slut-truck-fountain-drink.webp",
+      "reference_ids": [
+        "chester",
+        "slut-truck"
+      ],
+      "method": "bundle",
+      "art_direction": "Combine the completed possessed Chester bag and blue fountain cup assets on white.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Vice City Irredeemable Bundle",
+      "category": "Combos / Chaos",
+      "filename": "vice-city-irredeemable-bundle.webp",
+      "target_path": "products/vice-city-irredeemable-bundle.webp",
+      "reference_ids": [
+        "butcher"
+      ],
+      "method": "bundle",
+      "art_direction": "Combine existing Vice City fictional butcher and evidence assets, no gore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Dictator + Red Cup Combo",
+      "category": "Combos / Chaos",
+      "filename": "dictator-red-cup-combo.webp",
+      "target_path": "products/dictator-red-cup-combo.webp",
+      "reference_ids": [
+        "mbappe",
+        "carti"
+      ],
+      "method": "bundle",
+      "art_direction": "Place completed Dictator Wrap and Red Cup side by side.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Locked-In Huss Pack",
+      "category": "Combos / Chaos",
+      "filename": "locked-in-huss-pack.webp",
+      "target_path": "products/locked-in-huss-pack.webp",
+      "reference_ids": [
+        "huss"
+      ],
+      "method": "bundle",
+      "art_direction": "Combine completed Huss nuggets and energy drink, include basketball if available.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Third Option Special (Pord Drink + Sicnorp Tenders + Chester Fries)",
+      "category": "Combos / Chaos",
+      "filename": "third-option-special-pord-drink-sicnorp-tenders-chester-fries.webp",
+      "target_path": "products/third-option-special-pord-drink-sicnorp-tenders-chester-fries.webp",
+      "reference_ids": [
+        "pord",
+        "sicnorp",
+        "chester"
+      ],
+      "method": "bundle",
+      "art_direction": "Use completed water, tenders and Chester bag assets.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Shamone Extra Cheese Extra Please Meal",
+      "category": "Combos / Chaos",
+      "filename": "shamone-extra-cheese-extra-please-meal.webp",
+      "target_path": "products/shamone-extra-cheese-extra-please-meal.webp",
+      "reference_ids": [
+        "shamone",
+        "extra-cheese"
+      ],
+      "method": "bundle",
+      "art_direction": "Burger and cola with exact Shamone meme frame on a tray liner.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "W Chews & L Nibbles Meal",
+      "category": "Combos / Chaos",
+      "filename": "w-chews-l-nibbles-meal.webp",
+      "target_path": "products/w-chews-l-nibbles-meal.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "bundle",
+      "art_direction": "Place finished W Chews and L Nibbles packs together.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Blow Your Shit Smoove Off Special",
+      "category": "Combos / Chaos",
+      "filename": "blow-your-shit-smoove-off-special.webp",
+      "target_path": "products/blow-your-shit-smoove-off-special.webp",
+      "reference_ids": [
+        "smoove"
+      ],
+      "method": "bundle",
+      "art_direction": "Finished fiber plate plus matching snack packet, actual meme on label.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Jupiter Incident Last Supper",
+      "category": "Combos / Chaos",
+      "filename": "jupiter-incident-last-supper.webp",
+      "target_path": "products/jupiter-incident-last-supper.webp",
+      "reference_ids": [
+        "jupiter",
+        "o-algo"
+      ],
+      "method": "bundle",
+      "art_direction": "Odyssey 9 ration tray and key nuggets with mission document.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Frutiger Aero Yams & Aquarium Water",
+      "category": "Combos / Chaos",
+      "filename": "frutiger-aero-yams-aquarium-water.webp",
+      "target_path": "products/frutiger-aero-yams-aquarium-water.webp",
+      "reference_ids": [
+        "yams"
+      ],
+      "method": "bundle",
+      "art_direction": "Place completed yam packaging and aquarium bottle together.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Lucia Will Appreciate This Combo",
+      "category": "Combos / Chaos",
+      "filename": "lucia-will-appreciate-this-combo.webp",
+      "target_path": "products/lucia-will-appreciate-this-combo.webp",
+      "reference_ids": [
+        "lucia",
+        "jason"
+      ],
+      "method": "bundle",
+      "art_direction": "Groceries and two apples; use actual GTA reference imagery.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "NXO Double Cup Bundle",
+      "category": "Combos / Chaos",
+      "filename": "nxo-double-cup-bundle.webp",
+      "target_path": "products/nxo-double-cup-bundle.webp",
+      "reference_ids": [
+        "nxo"
+      ],
+      "method": "bundle",
+      "art_direction": "Two stacked cups with verified NXO graphic; no invented logo.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "General Grant Pord Temperature Meal",
+      "category": "Combos / Chaos",
+      "filename": "general-grant-pord-temperature-meal.webp",
+      "target_path": "products/general-grant-pord-temperature-meal.webp",
+      "reference_ids": [
+        "grant",
+        "pord"
+      ],
+      "method": "bundle",
+      "art_direction": "Grant cola and Pord sandwich together with thermostat joke on box.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Keis Number of Nuggets",
+      "category": "Combos / Chaos",
+      "filename": "keis-number-of-nuggets.webp",
+      "target_path": "products/keis-number-of-nuggets.webp",
+      "reference_ids": [
+        "o-algo",
+        "jupiter"
+      ],
+      "method": "composite",
+      "art_direction": "Nugget box printed KEIS; use original alien key art and project lore rather than invented count.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "I Got So Mad I Ordered Everything",
+      "category": "Combos / Chaos",
+      "filename": "i-got-so-mad-i-ordered-everything.webp",
+      "target_path": "products/i-got-so-mad-i-ordered-everything.webp",
+      "reference_ids": [
+        "mad"
+      ],
+      "method": "bundle",
+      "art_direction": "Finished cookies and assorted products; original reaction meme on tray liner.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Slut Truck Special",
+      "category": "Combos / Chaos",
+      "filename": "slut-truck-special.webp",
+      "target_path": "products/slut-truck-special.webp",
+      "reference_ids": [
+        "slut-truck"
+      ],
+      "method": "bundle",
+      "art_direction": "Blue Slut Truck meal and cup, actual white dot-matrix van branding.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "EBK Stockton Family Meal",
+      "category": "Combos / Chaos",
+      "filename": "ebk-stockton-family-meal.webp",
+      "target_path": "products/ebk-stockton-family-meal.webp",
+      "reference_ids": [
+        "ebk"
+      ],
+      "method": "bundle",
+      "art_direction": "Family-size fictional takeout carton with exact Stockton/EBK reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Nettspend Slut Truck Signature Cup",
+      "category": "Limited / Collector's Edition",
+      "filename": "nettspend-slut-truck-signature-cup.webp",
+      "target_path": "products/nettspend-slut-truck-signature-cup.webp",
+      "reference_ids": [
+        "slut-truck"
+      ],
+      "method": "composite",
+      "art_direction": "Collectible blue reusable cup with white dot-matrix lettering matching original truck.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Carti All Red Cup",
+      "category": "Limited / Collector's Edition",
+      "filename": "carti-all-red-cup.webp",
+      "target_path": "products/carti-all-red-cup.webp",
+      "reference_ids": [
+        "carti"
+      ],
+      "method": "composite",
+      "art_direction": "Red collector cup with ALL RED visual identity from verified source.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Theo Von It's Fucking Over Meal",
+      "category": "Limited / Collector's Edition",
+      "filename": "theo-von-its-fucking-over-meal.webp",
+      "target_path": "products/theo-von-its-fucking-over-meal.webp",
+      "reference_ids": [
+        "theo"
+      ],
+      "method": "composite",
+      "art_direction": "Takeout box printed with exact reaction still and quote.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "December 3rd Huss Meal",
+      "category": "Limited / Collector's Edition",
+      "filename": "december-3rd-huss-meal.webp",
+      "target_path": "products/december-3rd-huss-meal.webp",
+      "reference_ids": [
+        "huss",
+        "huss-dec3"
+      ],
+      "method": "composite",
+      "art_direction": "Huss box with December 3 date and original date-specific Huss meme if verified.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Pleccative Number Mystery Box",
+      "category": "Limited / Collector's Edition",
+      "filename": "pleccative-number-mystery-box.webp",
+      "target_path": "products/pleccative-number-mystery-box.webp",
+      "reference_ids": [
+        "pleccative"
+      ],
+      "method": "composite",
+      "art_direction": "Mystery box covered in verified third-number notation, not invented symbols.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Mini Producer Certified W Chews",
+      "category": "Limited / Collector's Edition",
+      "filename": "mini-producer-certified-w-chews.webp",
+      "target_path": "products/mini-producer-certified-w-chews.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "composite",
+      "art_direction": "Premium W Chews pack with exact Mini Producer approval frame.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Yanito932 808 Distortion Special",
+      "category": "Limited / Collector's Edition",
+      "filename": "yanito932-808-distortion-special.webp",
+      "target_path": "products/yanito932-808-distortion-special.webp",
+      "reference_ids": [
+        "yanito"
+      ],
+      "method": "composite",
+      "art_direction": "Limited snack bag with audio clipping graphic and actual Yanito visual reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Fortnite Pirate Shop Token (1 in 137,600)",
+      "category": "Limited / Collector's Edition",
+      "filename": "fortnite-pirate-shop-token-1-in-137-600.webp",
+      "target_path": "products/fortnite-pirate-shop-token-1-in-137-600.webp",
+      "reference_ids": [
+        "pirate"
+      ],
+      "method": "original",
+      "art_direction": "Actual in-game pirate shop token image, crop to coin where permitted; odds are catalog joke unless verified.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "November 2026 Polar Bear Collector's Edition",
+      "category": "Limited / Collector's Edition",
+      "filename": "november-2026-polar-bear-collectors-edition.webp",
+      "target_path": "products/november-2026-polar-bear-collectors-edition.webp",
+      "reference_ids": [
+        "polar-bear"
+      ],
+      "method": "composite",
+      "art_direction": "Collector box with original creepy polar bear image and November 2026 date.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Odyssey 9 Recovered Black Box Lunch",
+      "category": "Limited / Collector's Edition",
+      "filename": "odyssey-9-recovered-black-box-lunch.webp",
+      "target_path": "products/odyssey-9-recovered-black-box-lunch.webp",
+      "reference_ids": [
+        "jupiter"
+      ],
+      "method": "generate",
+      "art_direction": "Lunchbox designed like a recovered orange flight recorder; match project lore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Case Baker Survivor Meal (Last One Left)",
+      "category": "Limited / Collector's Edition",
+      "filename": "case-baker-survivor-meal-last-one-left.webp",
+      "target_path": "products/case-baker-survivor-meal-last-one-left.webp",
+      "reference_ids": [
+        "jupiter"
+      ],
+      "method": "composite",
+      "art_direction": "Single sealed ration pack marked CASE BAKER, fictional survivor roll from existing project.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Talking John Dog Virus Edition",
+      "category": "Limited / Collector's Edition",
+      "filename": "talking-john-dog-virus-edition.webp",
+      "target_path": "products/talking-john-dog-virus-edition.webp",
+      "reference_ids": [
+        "john-dog"
+      ],
+      "method": "composite",
+      "art_direction": "Collector mystery box with verified Talking John Dog face and fictional warning sticker.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Trian Exclusive Breakfast Box",
+      "category": "Limited / Collector's Edition",
+      "filename": "trian-exclusive-breakfast-box.webp",
+      "target_path": "products/trian-exclusive-breakfast-box.webp",
+      "reference_ids": [
+        "trian"
+      ],
+      "method": "composite",
+      "art_direction": "Green-tinted breakfast carton with original three-time diagram.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Chester Hot Fries (Unpossessed Edition)",
+      "category": "Limited / Collector's Edition",
+      "filename": "chester-hot-fries-unpossessed-edition.webp",
+      "target_path": "products/chester-hot-fries-unpossessed-edition.webp",
+      "reference_ids": [
+        "chester"
+      ],
+      "method": "composite",
+      "art_direction": "Real Chester bag design with clearly fictional UNPOSSESSED sticker and comparison to possessed edition.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Sicnorp Third Option Mystery Box",
+      "category": "Limited / Collector's Edition",
+      "filename": "sicnorp-third-option-mystery-box.webp",
+      "target_path": "products/sicnorp-third-option-mystery-box.webp",
+      "reference_ids": [
+        "sicnorp"
+      ],
+      "method": "composite",
+      "art_direction": "Box with exact third-option call-screen graphic.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Sicnorp Emergency Button",
+      "category": "Electronics & Accessories",
+      "filename": "sicnorp-emergency-button.webp",
+      "target_path": "products/sicnorp-emergency-button.webp",
+      "reference_ids": [
+        "sicnorp"
+      ],
+      "method": "generate",
+      "art_direction": "Physical emergency button matching original third option icon/color and SICNORP label, render lettering afterward.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Pord Thermometer (Hot / Cold / Pord)",
+      "category": "Electronics & Accessories",
+      "filename": "pord-thermometer-hot-cold-pord.webp",
+      "target_path": "products/pord-thermometer-hot-cold-pord.webp",
+      "reference_ids": [
+        "pord"
+      ],
+      "method": "generate",
+      "art_direction": "Realistic three-way thermometer preserving original red HOT, blue COLD, green PORD branches.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "General Grant Smart Thermostat",
+      "category": "Electronics & Accessories",
+      "filename": "general-grant-smart-thermostat.webp",
+      "target_path": "products/general-grant-smart-thermostat.webp",
+      "reference_ids": [
+        "grant"
+      ],
+      "method": "generate",
+      "art_direction": "Thermostat with exact Grant film scene as reference; small Grant figure on top.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Yanito932 Bass Boosted Headphones",
+      "category": "Electronics & Accessories",
+      "filename": "yanito932-bass-boosted-headphones.webp",
+      "target_path": "products/yanito932-bass-boosted-headphones.webp",
+      "reference_ids": [
+        "yanito"
+      ],
+      "method": "generate",
+      "art_direction": "Studio headphones with fictional verified Yanito-themed packaging and clipping meter.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Talking John Dog USB Drive",
+      "category": "Electronics & Accessories",
+      "filename": "talking-john-dog-usb-drive.webp",
+      "target_path": "products/talking-john-dog-usb-drive.webp",
+      "reference_ids": [
+        "john-dog"
+      ],
+      "method": "generate",
+      "art_direction": "USB stick shaped like exact Talking John Dog character, condition on verified reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Pleccative Number Scientific Calculator",
+      "category": "Electronics & Accessories",
+      "filename": "pleccative-number-scientific-calculator.webp",
+      "target_path": "products/pleccative-number-scientific-calculator.webp",
+      "reference_ids": [
+        "pleccative"
+      ],
+      "method": "generate",
+      "art_direction": "Calculator with extra key displaying exact pleccative sign from original meme.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Frutiger Aero Gaming Mouse",
+      "category": "Electronics & Accessories",
+      "filename": "frutiger-aero-gaming-mouse.webp",
+      "target_path": "products/frutiger-aero-gaming-mouse.webp",
+      "reference_ids": [
+        "yams"
+      ],
+      "method": "generate",
+      "art_direction": "Glossy transparent aqua-green mouse with bubbles, yams meme reference on box.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "O Algo Haunted Keychain",
+      "category": "Electronics & Accessories",
+      "filename": "o-algo-haunted-keychain.webp",
+      "target_path": "products/o-algo-haunted-keychain.webp",
+      "reference_ids": [
+        "o-algo"
+      ],
+      "method": "generate",
+      "art_direction": "Keychain shaped like exact alien keys from original meme; no invented silhouette.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Odyssey 9 Flight Recorder (Recovered)",
+      "category": "Electronics & Accessories",
+      "filename": "odyssey-9-flight-recorder-recovered.webp",
+      "target_path": "products/odyssey-9-flight-recorder-recovered.webp",
+      "reference_ids": [
+        "jupiter"
+      ],
+      "method": "generate",
+      "art_direction": "Recovered orange recorder labeled Odyssey 9, consistent with existing project lore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "O Algo Containment Box",
+      "category": "Electronics & Accessories",
+      "filename": "o-algo-containment-box.webp",
+      "target_path": "products/o-algo-containment-box.webp",
+      "reference_ids": [
+        "o-algo",
+        "jupiter"
+      ],
+      "method": "generate",
+      "art_direction": "Sealed fictional containment case with key-shaped specimen and project lore labels.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Huss Huss Huss Training Basketball",
+      "category": "Electronics & Accessories",
+      "filename": "huss-huss-huss-training-basketball.webp",
+      "target_path": "products/huss-huss-huss-training-basketball.webp",
+      "reference_ids": [
+        "huss"
+      ],
+      "method": "composite",
+      "art_direction": "Basketball with HUSS typography and original basketball character printed on packaging.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "2Slimey Side Profile Cardboard Cutout",
+      "category": "Electronics & Accessories",
+      "filename": "2slimey-side-profile-cardboard-cutout.webp",
+      "target_path": "products/2slimey-side-profile-cardboard-cutout.webp",
+      "reference_ids": [
+        "2slimey"
+      ],
+      "method": "composite",
+      "art_direction": "Exact side-profile silhouette cut out on a small cardboard stand; respect photo rights.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Mini Producer W Chews Figurine",
+      "category": "Electronics & Accessories",
+      "filename": "mini-producer-w-chews-figurine.webp",
+      "target_path": "products/mini-producer-w-chews-figurine.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "generate",
+      "art_direction": "Collectible based on exact Mini Producer meme frame, with W CHEWS on box.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Jason Duval Two Apple Display Stand",
+      "category": "Electronics & Accessories",
+      "filename": "jason-duval-two-apple-display-stand.webp",
+      "target_path": "products/jason-duval-two-apple-display-stand.webp",
+      "reference_ids": [
+        "jason"
+      ],
+      "method": "generate",
+      "art_direction": "Acrylic stand holding two apples, actual meme reference printed on insert.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Slut Truck Diecast 1:64",
+      "category": "Electronics & Accessories",
+      "filename": "slut-truck-diecast-1-64.webp",
+      "target_path": "products/slut-truck-diecast-1-64.webp",
+      "reference_ids": [
+        "slut-truck"
+      ],
+      "method": "generate",
+      "art_direction": "Miniature of the real bright blue step van, exact body shape and white dot-matrix SLUTTRUCK graphics.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "EBK Certified Ball Knowledge Test",
+      "category": "Electronics & Accessories",
+      "filename": "ebk-certified-ball-knowledge-test.webp",
+      "target_path": "products/ebk-certified-ball-knowledge-test.webp",
+      "reference_ids": [
+        "ebk"
+      ],
+      "method": "composite",
+      "art_direction": "Fictional test booklet with verified EBK reference and exam typography.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Chud Fatigue Alarm Clock",
+      "category": "Electronics & Accessories",
+      "filename": "chud-fatigue-alarm-clock.webp",
+      "target_path": "products/chud-fatigue-alarm-clock.webp",
+      "reference_ids": [
+        "chud"
+      ],
+      "method": "generate",
+      "art_direction": "Alarm clock displaying verified Chud Fatigue reaction on screen or box.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Vice City Butcher VHS Tape",
+      "category": "Electronics & Accessories",
+      "filename": "vice-city-butcher-vhs-tape.webp",
+      "target_path": "products/vice-city-butcher-vhs-tape.webp",
+      "reference_ids": [
+        "butcher"
+      ],
+      "method": "composite",
+      "art_direction": "Fictional VHS package with exact Vice City reference; no real-world harm imagery.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Washington Comment Section Bot",
+      "category": "Electronics & Accessories",
+      "filename": "washington-comment-section-bot.webp",
+      "target_path": "products/washington-comment-section-bot.webp",
+      "reference_ids": [
+        "washington"
+      ],
+      "method": "composite",
+      "art_direction": "Fictional software package with original comment-spam screenshot on cover.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Stalin Mbappé Campaign Poster",
+      "category": "Electronics & Accessories",
+      "filename": "stalin-mbappe-campaign-poster.webp",
+      "target_path": "products/stalin-mbappe-campaign-poster.webp",
+      "reference_ids": [
+        "mbappe"
+      ],
+      "method": "original",
+      "art_direction": "Exact documented satirical Stalin-Mbappé edit where permitted, not unrelated dictator imagery.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Slut Truck Trucker Hat",
+      "category": "Clothing",
+      "filename": "slut-truck-trucker-hat.webp",
+      "target_path": "products/slut-truck-trucker-hat.webp",
+      "reference_ids": [
+        "slut-truck"
+      ],
+      "method": "composite",
+      "art_direction": "Blue trucker hat with white pixel-style SLUTTRUCK embroidery matching actual van.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "December 3rd Huss Sweater",
+      "category": "Clothing",
+      "filename": "december-3rd-huss-sweater.webp",
+      "target_path": "products/december-3rd-huss-sweater.webp",
+      "reference_ids": [
+        "huss",
+        "huss-dec3"
+      ],
+      "method": "composite",
+      "art_direction": "Sweater with verified December 3 Huss graphic.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "EBK Everybody Hoodie",
+      "category": "Clothing",
+      "filename": "ebk-everybody-hoodie.webp",
+      "target_path": "products/ebk-everybody-hoodie.webp",
+      "reference_ids": [
+        "ebk"
+      ],
+      "method": "composite",
+      "art_direction": "Hoodie with exact intended EBK Everybody graphic.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Pord Temperature Reactive T-Shirt",
+      "category": "Clothing",
+      "filename": "pord-temperature-reactive-t-shirt.webp",
+      "target_path": "products/pord-temperature-reactive-t-shirt.webp",
+      "reference_ids": [
+        "pord"
+      ],
+      "method": "composite",
+      "art_direction": "Shirt printed with original three-temperature diagram, no claim of actual reactive material.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Sicnorp Third Option Tee",
+      "category": "Clothing",
+      "filename": "sicnorp-third-option-tee.webp",
+      "target_path": "products/sicnorp-third-option-tee.webp",
+      "reference_ids": [
+        "sicnorp"
+      ],
+      "method": "composite",
+      "art_direction": "Tee with exact three-button incoming-call interface from original post.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Frutiger Aero Yams Jersey",
+      "category": "Clothing",
+      "filename": "frutiger-aero-yams-jersey.webp",
+      "target_path": "products/frutiger-aero-yams-jersey.webp",
+      "reference_ids": [
+        "yams"
+      ],
+      "method": "composite",
+      "art_direction": "Glossy aqua sports jersey with original yams-to-your-right graphic.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Extra Cheese Extra Please Apron",
+      "category": "Clothing",
+      "filename": "extra-cheese-extra-please-apron.webp",
+      "target_path": "products/extra-cheese-extra-please-apron.webp",
+      "reference_ids": [
+        "extra-cheese"
+      ],
+      "method": "composite",
+      "art_direction": "Apron with exact catchphrase and verified meme visual.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "2Slimey Side Profile Balaclava",
+      "category": "Clothing",
+      "filename": "2slimey-side-profile-balaclava.webp",
+      "target_path": "products/2slimey-side-profile-balaclava.webp",
+      "reference_ids": [
+        "2slimey"
+      ],
+      "method": "composite",
+      "art_direction": "Balaclava packaging printed with original profile silhouette, not arbitrary portrait.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Odyssey 9 Crew Uniform (Recovered)",
+      "category": "Clothing",
+      "filename": "odyssey-9-crew-uniform-recovered.webp",
+      "target_path": "products/odyssey-9-crew-uniform-recovered.webp",
+      "reference_ids": [
+        "jupiter"
+      ],
+      "method": "generate",
+      "art_direction": "Fictional mission uniform, Odyssey 9 patch and wear consistent with project.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "It's Fucking Over Compression Shirt",
+      "category": "Clothing",
+      "filename": "its-fucking-over-compression-shirt.webp",
+      "target_path": "products/its-fucking-over-compression-shirt.webp",
+      "reference_ids": [
+        "theo"
+      ],
+      "method": "composite",
+      "art_direction": "Compression shirt with exact phrase and verified Theo Von reaction.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "W Chews Racing Jacket",
+      "category": "Clothing",
+      "filename": "w-chews-racing-jacket.webp",
+      "target_path": "products/w-chews-racing-jacket.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "composite",
+      "art_direction": "Racing jacket with W Chews branding and small original Mini Producer patch.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "L Nibbles Boxer Shorts",
+      "category": "Clothing",
+      "filename": "l-nibbles-boxer-shorts.webp",
+      "target_path": "products/l-nibbles-boxer-shorts.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "composite",
+      "art_direction": "Boxer shorts with repeating L Nibbles typography and small verified meme icon.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "EBK Elite Ball Knowledge Mystery Box",
+      "category": "Mystery Boxes",
+      "filename": "ebk-elite-ball-knowledge-mystery-box.webp",
+      "target_path": "products/ebk-elite-ball-knowledge-mystery-box.webp",
+      "reference_ids": [
+        "ebk"
+      ],
+      "method": "composite",
+      "art_direction": "Box with EBK certified seal and exact intended visual reference.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Underground Rotation Starter Pack",
+      "category": "Mystery Boxes",
+      "filename": "underground-rotation-starter-pack.webp",
+      "target_path": "products/underground-rotation-starter-pack.webp",
+      "reference_ids": [
+        "slut-truck",
+        "carti",
+        "2slimey",
+        "yanito",
+        "osamason"
+      ],
+      "method": "bundle",
+      "art_direction": "Assortment of previously completed underground products; no invented group affiliations.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Third Option Mystery Box",
+      "category": "Mystery Boxes",
+      "filename": "third-option-mystery-box.webp",
+      "target_path": "products/third-option-mystery-box.webp",
+      "reference_ids": [
+        "pord",
+        "sicnorp",
+        "pleccative",
+        "trian"
+      ],
+      "method": "composite",
+      "art_direction": "Box decorated with all four verified third-option formats.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Possessed Amazon Return Pallet",
+      "category": "Mystery Boxes",
+      "filename": "possessed-amazon-return-pallet.webp",
+      "target_path": "products/possessed-amazon-return-pallet.webp",
+      "reference_ids": [
+        "chester"
+      ],
+      "method": "generate",
+      "art_direction": "Shipping pallet with fictional warning labels and recognizable possessed Chester box, no fake endorsement.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "W Chews or L Nibbles (50/50)",
+      "category": "Mystery Boxes",
+      "filename": "w-chews-or-l-nibbles-50-50.webp",
+      "target_path": "products/w-chews-or-l-nibbles-50-50.webp",
+      "reference_ids": [
+        "w-chews"
+      ],
+      "method": "composite",
+      "art_direction": "Two-tone blind box with verified W/L reaction frames on opposite sides.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Unclaimed Odyssey 9 Luggage",
+      "category": "Mystery Boxes",
+      "filename": "unclaimed-odyssey-9-luggage.webp",
+      "target_path": "products/unclaimed-odyssey-9-luggage.webp",
+      "reference_ids": [
+        "jupiter"
+      ],
+      "method": "generate",
+      "art_direction": "Scuffed mission luggage with Odyssey 9 tag based on project lore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Vice City Evidence Box",
+      "category": "Mystery Boxes",
+      "filename": "vice-city-evidence-box.webp",
+      "target_path": "products/vice-city-evidence-box.webp",
+      "reference_ids": [
+        "butcher"
+      ],
+      "method": "composite",
+      "art_direction": "Fictional evidence carton with verified GTA meme imagery, no gore.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Pleccative Number Blind Bag",
+      "category": "Mystery Boxes",
+      "filename": "pleccative-number-blind-bag.webp",
+      "target_path": "products/pleccative-number-blind-bag.webp",
+      "reference_ids": [
+        "pleccative"
+      ],
+      "method": "composite",
+      "art_direction": "Foil blind bag printed with exact third-number symbols.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Slut Truck Glovebox Contents",
+      "category": "Mystery Boxes",
+      "filename": "slut-truck-glovebox-contents.webp",
+      "target_path": "products/slut-truck-glovebox-contents.webp",
+      "reference_ids": [
+        "slut-truck"
+      ],
+      "method": "generate",
+      "art_direction": "Fictional blue collector box resembling the truck glovebox, include blue van reference, no claims about real contents.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Frutiger Aero Lost Media Bundle",
+      "category": "Mystery Boxes",
+      "filename": "frutiger-aero-lost-media-bundle.webp",
+      "target_path": "products/frutiger-aero-lost-media-bundle.webp",
+      "reference_ids": [
+        "yams"
+      ],
+      "method": "bundle",
+      "art_direction": "Combine glossy aero items and original yams-themed insert.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Sicnorp Unmarked Package",
+      "category": "Mystery Boxes",
+      "filename": "sicnorp-unmarked-package.webp",
+      "target_path": "products/sicnorp-unmarked-package.webp",
+      "reference_ids": [
+        "sicnorp"
+      ],
+      "method": "composite",
+      "art_direction": "Plain shipping box with exact third-option icon as single marking.",
+      "status": "missing_final_image",
+      "review_required": true
+    },
+    {
+      "product_name": "Irredeemable Purchase Bundle",
+      "category": "Mystery Boxes",
+      "filename": "irredeemable-purchase-bundle.webp",
+      "target_path": "products/irredeemable-purchase-bundle.webp",
+      "reference_ids": [
+        "butcher",
+        "chester",
+        "slut-truck"
+      ],
+      "method": "bundle",
+      "art_direction": "Assortment of finished fictional chaotic items in a carton, no gore.",
+      "status": "missing_final_image",
+      "review_required": true
+    }
+  ],
+  "references": {
+    "slut-truck": {
+      "reference_id": "slut-truck",
+      "search_query": "Nettspend SLUTTRUCK blue van",
+      "source_page": "https://x.com/nettcentral/status/1965582506394354156",
+      "direct_image_url": "https://pbs.twimg.com/media/G0cm3eMakAAJg4J.jpg",
+      "source_status": "specific visual found",
+      "license_status": "not cleared; check before public use"
+    },
+    "chester": {
+      "reference_id": "chester",
+      "search_query": "Chester Hot Fries possession meme original Reel",
+      "source_page": "https://cerealizatepricmx.com/products/chester-fries-flamin-hot",
+      "direct_image_url": "https://cerealizatepricmx.com/cdn/shop/products/image_bd517bd6-02dd-4d30-9492-b34a60810af7_828x.jpg?v=1580692071",
+      "source_status": "packaging only; possession meme unresolved",
+      "license_status": "not cleared; check before public use"
+    },
+    "jason": {
+      "reference_id": "jason",
+      "search_query": "Jason Duval two apples GTA VI original video gakidx",
+      "source_page": "https://knowyourmeme.com/memes/jason-with-two-apples-2apples",
+      "direct_image_url": null,
+      "source_status": "meme documented; select actual video frame",
+      "license_status": "not cleared; check before public use"
+    },
+    "2slimey": {
+      "reference_id": "2slimey",
+      "search_query": "2Slimey side profile photo Yahdel Aran microphone",
+      "source_page": "https://knowyourmeme.com/photos/3341604-2slimey-side-profile",
+      "direct_image_url": null,
+      "source_status": "specific photo page found",
+      "license_status": "not cleared; check before public use"
+    },
+    "yams": {
+      "reference_id": "yams",
+      "search_query": "Frutiger Aero yams to your right CallMeCarson",
+      "source_page": "https://knowyourmeme.com/photos/3340656-frutiger-aero-yams",
+      "direct_image_url": null,
+      "source_status": "specific photo page found",
+      "license_status": "not cleared; check before public use"
+    },
+    "w-chews": {
+      "reference_id": "w-chews",
+      "search_query": "Mini Producer Jay Thomas Manuel W Chews L Nibbles",
+      "source_page": "https://knowyourmeme.com/memes/w-chews-l-nibbles",
+      "direct_image_url": null,
+      "source_status": "meme documented; select reaction frames",
+      "license_status": "not cleared; check before public use"
+    },
+    "huss": {
+      "reference_id": "huss",
+      "search_query": "Huss Huss Huss in this town everybody goes out partying except me basketball original",
+      "source_page": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me",
+      "direct_image_url": null,
+      "source_status": "meme documented; select basketball frame",
+      "license_status": "not cleared; check before public use"
+    },
+    "pord": {
+      "reference_id": "pord",
+      "search_query": "slinkybox X original green pord hot cold diagram",
+      "source_page": "https://gagbase.com/memes/pord-inclusive-thermometer/",
+      "direct_image_url": null,
+      "source_status": "specific diagram page found; verify original",
+      "license_status": "not cleared; check before public use"
+    },
+    "sicnorp": {
+      "reference_id": "sicnorp",
+      "search_query": "6M0TI X November 27 2026 sicnorp third option call original",
+      "source_page": "https://memestand.com/meme/sicnorp/",
+      "direct_image_url": null,
+      "source_status": "meme documented; select original screenshot",
+      "license_status": "not cleared; check before public use"
+    },
+    "pleccative": {
+      "reference_id": "pleccative",
+      "search_query": "pleccative numbers original third option sign X",
+      "source_page": "https://pleccativenumbers.top/",
+      "direct_image_url": null,
+      "source_status": "reference lead; verify original notation",
+      "license_status": "not cleared; check before public use"
+    },
+    "trian": {
+      "reference_id": "trian",
+      "search_query": "trian day night green third time original X",
+      "source_page": "https://vorpish.com/learn/third-option-memes",
+      "direct_image_url": null,
+      "source_status": "meme documented; select exact diagram",
+      "license_status": "not cleared; check before public use"
+    },
+    "grant": {
+      "reference_id": "grant",
+      "search_query": "what was general grant doing on the thermostat Rodrick Rules scene",
+      "source_page": "https://knowyourmeme.com/memes/what-was-general-grant-doing-on-the-thermostat",
+      "direct_image_url": null,
+      "source_status": "meme documented; select film frame",
+      "license_status": "not cleared; check before public use"
+    },
+    "yanito": {
+      "reference_id": "yanito",
+      "search_query": "Yanito932 distorted producer 808s meme",
+      "source_page": "https://knowyourmeme.com/memes/people/yanito932",
+      "direct_image_url": null,
+      "source_status": "creator documented; select original visual",
+      "license_status": "not cleared; check before public use"
+    },
+    "smoove": {
+      "reference_id": "smoove",
+      "search_query": "Theo Von blow your shit smoove off meme fiber plate",
+      "source_page": "https://knowyourmeme.com/photos/3349698-smoove-off-ai-song-blow-your-shit-smooth-off-theo-von-memes",
+      "direct_image_url": null,
+      "source_status": "specific meme photo page found; fiber plate needs separate confirmation",
+      "license_status": "not cleared; check before public use"
+    },
+    "jupiter": {
+      "reference_id": "jupiter",
+      "search_query": "Jupiter Incident 2011 Odyssey 9 Case Baker meme",
+      "source_page": "https://knowyourmeme.com/memes/jupiter-incident-2011",
+      "direct_image_url": null,
+      "source_status": "meme documented; project-specific lore/design still needs local project files",
+      "license_status": "not cleared; check before public use"
+    },
+    "o-algo": {
+      "reference_id": "o-algo",
+      "search_query": "O Algo alien keys original meme",
+      "source_page": "https://knowyourmeme.com/memes/o-algo-keys",
+      "direct_image_url": null,
+      "source_status": "meme documented; select key image",
+      "license_status": "not cleared; check before public use"
+    },
+    "polar-bear": {
+      "reference_id": "polar-bear",
+      "search_query": "Remember November 2026 polar bear original",
+      "source_page": "https://knowyourmeme.com/memes/remember-november-2026-is-coming",
+      "direct_image_url": null,
+      "source_status": "meme documented; select original bear image",
+      "license_status": "not cleared; check before public use"
+    },
+    "mbappe": {
+      "reference_id": "mbappe",
+      "search_query": "Dictator Mbappe Stalin face swap meme",
+      "source_page": "https://knowyourmeme.com/memes/dictator-mbappe",
+      "direct_image_url": null,
+      "source_status": "meme documented; select Stalin-specific variant",
+      "license_status": "not cleared; check before public use"
+    },
+    "pirate": {
+      "reference_id": "pirate",
+      "search_query": "Fortnite pirate shop token coin original game screenshot",
+      "source_page": "https://knowyourmeme.com/photos/3342284-fortnite-pirate-shop-token-pirate-coin",
+      "direct_image_url": null,
+      "source_status": "specific photo page found; verify coin crop",
+      "license_status": "not cleared; check before public use"
+    },
+    "extra-cheese": {
+      "reference_id": "extra-cheese",
+      "search_query": "extra cheese extra please burger shamone original Instagram Reels meme",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "butcher": {
+      "reference_id": "butcher",
+      "search_query": "Vice City Butcher Special irredeemable meme original GTA reels",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "ebk": {
+      "reference_id": "ebk",
+      "search_query": "EBK everybody Stockton elite ball knowledge meme original reference",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "carti": {
+      "reference_id": "carti",
+      "search_query": "Playboi Carti red cup ALL RED meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "lucia": {
+      "reference_id": "lucia",
+      "search_query": "Lucia will appreciate these groceries GTA VI meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "tempura": {
+      "reference_id": "tempura",
+      "search_query": "about to lose my tempura shrimp meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "john-dog": {
+      "reference_id": "john-dog",
+      "search_query": "Talking John Dog meme original December 2026",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "chud": {
+      "reference_id": "chud",
+      "search_query": "chud fatigue meme original Instagram Reels",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "code-rot": {
+      "reference_id": "code-rot",
+      "search_query": "code rot yams meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "mad": {
+      "reference_id": "mad",
+      "search_query": "I got so mad toothpaste Oreos meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "nickeh": {
+      "reference_id": "nickeh",
+      "search_query": "NickEh30 family friendly butcher meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "osamason": {
+      "reference_id": "osamason",
+      "search_query": "OsamaSon Gucci Man Nocturnal meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "theo": {
+      "reference_id": "theo",
+      "search_query": "Theo Von it's fucking over meme original reaction",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "early-life": {
+      "reference_id": "early-life",
+      "search_query": "early life crisis lean meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "washington": {
+      "reference_id": "washington",
+      "search_query": "Washington comment spam meme December 2026 original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "shamone": {
+      "reference_id": "shamone",
+      "search_query": "shamone extra cheese extra please meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "nxo": {
+      "reference_id": "nxo",
+      "search_query": "NXO double cup underground meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    },
+    "huss-dec3": {
+      "reference_id": "huss-dec3",
+      "search_query": "December 3rd Huss sweater basketball meme original",
+      "source_page": null,
+      "direct_image_url": null,
+      "source_status": "unverified; research required",
+      "license_status": "not cleared; check before public use"
+    }
+  }
+}

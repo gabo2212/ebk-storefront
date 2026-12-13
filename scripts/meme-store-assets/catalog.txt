@@ -1,0 +1,133 @@
+[Food]
+Chester Hot Fries (Possessed Edition)|chester|composite|Real yellow Chester bag with the actual possession meme frame printed as a warning; no random monster.
+Extra Cheese Extra Please Burger|extra-cheese|composite|Cheeseburger in branded wrapper; original extra cheese extra please frame or wording.
+Stalin Mbappé Dictator Wrap|mbappe|composite|Wrapped kebab with the documented satirical Stalin-Mbappé meme on the wrapper.
+Vice City Butcher Special|butcher|composite|Sealed fictional Vice City butcher-shop tray; exact meme reference on label; no gore.
+Slut Truck Meal|slut-truck|composite|Takeout box matching the actual bright blue SLUTTRUCK van and dot-matrix lettering.
+EBK Everybody Plate|ebk|composite|Takeout plate with EBK Everybody branding grounded in the intended reference.
+Carti Red Cup Wings|carti|composite|Chicken wing tray with a red cup and relevant Carti-era visual reference.
+Huss Huss Huss Locked-In Nuggets|huss|composite|Nugget carton with the actual basketball-dribbling Huss character frame.
+Third Option Pord Sandwich|pord|composite|Sandwich wrapper with red HOT, blue COLD, and green PORD diagram copied from meme.
+Sicnorp Button Tenders|sicnorp|composite|Three tenders in a call-screen-shaped carton with original accept/decline/sicnorp layout.
+Pleccative Number Fries|pleccative|composite|Fries sleeve printed with exact pleccative mathematical symbols from original post.
+Mini Producer W Chews|w-chews|composite|Snack bag featuring a recognizable Mini Producer W Chews frame and approval mark.
+L Nibbles|w-chews|composite|Competing snack bag with the actual disapproving L Nibbles reaction; visually related to W Chews.
+Frutiger Aero Yams|yams|composite|Yam packaging with glossy aqua design and original CallMeCarson yams-to-your-right reference.
+2Slimey Side Profile Sub|2slimey|generate|Sub sandwich silhouette matching the actual microphone side-profile photograph, use image conditioning.
+Yanito932 Deep Fried 808s|yanito|composite|Takeout carton of crispy stylized waveform-shaped snacks, original Yanito visual identity.
+Blow Your Shit Smoove Off Fiber Plate|smoove|composite|Fiber-heavy meal box styled after the exact Theo Von Smoove Off meme.
+Jason Duval's Two Apples|jason|original|Actual frame of Jason holding two apples, not unrelated GTA art; use crop if permission allows.
+Lucia Will Appreciate These Groceries|lucia,jason|composite|Grocery bag with apples and the actual Lucia reference or verified game frame.
+About to Lose My Tempura Shrimp|tempura|composite|Tempura shrimp tray with original meme caption; no random reaction face.
+Talking John Dog Mystery Meat|john-dog|composite|Sealed parody mystery meat tray featuring the exact Talking John Dog visual, no graphic imagery.
+Trian Breakfast Sandwich|trian|composite|Breakfast sandwich in green time-of-day-themed Trian packaging, based on original diagram.
+Chud Fatigue Microwave Dinner|chud|composite|Microwave dinner carton with the actual Chud Fatigue meme visual.
+O Algo Key-Shaped Nuggets|o-algo|generate|Golden nuggets shaped like the actual alien keys in O Algo meme, with reference-conditioned generation.
+Odyssey 9 Emergency Rations|jupiter|composite|Silver space ration pack with Odyssey 9 markings matching existing project lore.
+Code Rot Yams|code-rot,yams|composite|Yam carton with corrupted code graphics, exact code rot reference if verified.
+Polar Bear Expired Potato Chips|polar-bear|composite|Chip bag with the original eerie November 2026 polar bear image and expiry date joke.
+I Got So Mad Toothpaste Oreos|mad|composite|Parody cookie package with toothpaste filling and original reaction meme reference.
+NickEh30 Family Friendly Butcher Plate|nickeh,butcher|composite|Family-friendly labeled fictional butcher-shop tray with recognizable NickEh30 reference; no gore.
+OsamaSon Gucci Man Meal|osamason|composite|Takeout meal packaging using the exact Gucci Man reference, not arbitrary portrait.
+[Drinks]
+Slut Truck Fountain Drink|slut-truck|composite|Blue fountain cup, white dot-matrix SLUTTRUCK and badassfuckingkid lettering matching actual van.
+Carti Red Cup|carti|composite|Single red party cup, accurate visual reference to Carti meme; no claim of real contents.
+Huss Huss Huss Energy|huss|composite|Energy can with the original Huss basketball character and repeated HUSS lettering.
+Pord Temperature Water|pord|composite|Water bottle label with original red-blue-green Pord diagram.
+It's Fucking Over Smoothie (Theo Von)|theo|composite|Smoothie cup with actual Theo Von reaction frame and exact phrase.
+EBK Elite Ball Knowledge Juice|ebk|composite|Juice carton with EBK Certified ball knowledge design based on intended meme.
+Ice Cold Cola Extra Please|extra-cheese|composite|Cola cup with exact extra please reference and ice.
+Early Life Crisis Lean|early-life|composite|Fictional purple soft drink cup with original early life crisis meme; no real drug product.
+Washington Water|washington|composite|Water bottle with actual Washington spam meme, not unrelated Washington portrait.
+Mini Producer W Juice|w-chews|composite|Juice box matching W Chews snack label and recognizable Mini Producer reaction.
+Yanito932 Distorted Baja Blast|yanito|composite|Turquoise soft drink cup featuring clipped waveform graphics and verified Yanito reference.
+Frutiger Aero Aquarium Water|yams|generate|Glossy translucent aqua bottle with bubbles and small illustrated fish, original yams reference on label.
+2Slimey Slush|2slimey|composite|Slush cup label using exact side-profile silhouette.
+Trian Afternoon Coffee|trian|composite|Coffee cup printed with original green Trian time diagram.
+Chud Fatigue Relief Drink|chud|composite|Parody energy drink with original Chud Fatigue visual; no medical claims.
+O Algo Mystery Fanta|o-algo|composite|Fictional orange soda bottle with exact alien key imagery.
+Europa Moon Water|jupiter|generate|Space mission water pouch with Europa moon motif, use established Odyssey 9 design language.
+General Grant Room Temperature Cola|grant,pord|composite|Cola can with actual Grant thermostat scene on label; green Pord accent optional.
+OsamaSon Nocturnal Energy|osamason|composite|Dark energy can with exact verified Nocturnal visual reference.
+All Red Gatorade|carti|composite|Red sports drink with ALL RED-inspired typography; parody product.
+[Combos / Chaos]
+Full Possession Pack (Chester Hot Fries + Slut Truck Fountain Drink)|chester,slut-truck|bundle|Combine the completed possessed Chester bag and blue fountain cup assets on white.
+Vice City Irredeemable Bundle|butcher|bundle|Combine existing Vice City fictional butcher and evidence assets, no gore.
+Dictator + Red Cup Combo|mbappe,carti|bundle|Place completed Dictator Wrap and Red Cup side by side.
+Locked-In Huss Pack|huss|bundle|Combine completed Huss nuggets and energy drink, include basketball if available.
+Third Option Special (Pord Drink + Sicnorp Tenders + Chester Fries)|pord,sicnorp,chester|bundle|Use completed water, tenders and Chester bag assets.
+Shamone Extra Cheese Extra Please Meal|shamone,extra-cheese|bundle|Burger and cola with exact Shamone meme frame on a tray liner.
+W Chews & L Nibbles Meal|w-chews|bundle|Place finished W Chews and L Nibbles packs together.
+Blow Your Shit Smoove Off Special|smoove|bundle|Finished fiber plate plus matching snack packet, actual meme on label.
+Jupiter Incident Last Supper|jupiter,o-algo|bundle|Odyssey 9 ration tray and key nuggets with mission document.
+Frutiger Aero Yams & Aquarium Water|yams|bundle|Place completed yam packaging and aquarium bottle together.
+Lucia Will Appreciate This Combo|lucia,jason|bundle|Groceries and two apples; use actual GTA reference imagery.
+NXO Double Cup Bundle|nxo|bundle|Two stacked cups with verified NXO graphic; no invented logo.
+General Grant Pord Temperature Meal|grant,pord|bundle|Grant cola and Pord sandwich together with thermostat joke on box.
+Keis Number of Nuggets|o-algo,jupiter|composite|Nugget box printed KEIS; use original alien key art and project lore rather than invented count.
+I Got So Mad I Ordered Everything|mad|bundle|Finished cookies and assorted products; original reaction meme on tray liner.
+Slut Truck Special|slut-truck|bundle|Blue Slut Truck meal and cup, actual white dot-matrix van branding.
+EBK Stockton Family Meal|ebk|bundle|Family-size fictional takeout carton with exact Stockton/EBK reference.
+[Limited / Collector's Edition]
+Nettspend Slut Truck Signature Cup|slut-truck|composite|Collectible blue reusable cup with white dot-matrix lettering matching original truck.
+Carti All Red Cup|carti|composite|Red collector cup with ALL RED visual identity from verified source.
+Theo Von It's Fucking Over Meal|theo|composite|Takeout box printed with exact reaction still and quote.
+December 3rd Huss Meal|huss,huss-dec3|composite|Huss box with December 3 date and original date-specific Huss meme if verified.
+Pleccative Number Mystery Box|pleccative|composite|Mystery box covered in verified third-number notation, not invented symbols.
+Mini Producer Certified W Chews|w-chews|composite|Premium W Chews pack with exact Mini Producer approval frame.
+Yanito932 808 Distortion Special|yanito|composite|Limited snack bag with audio clipping graphic and actual Yanito visual reference.
+Fortnite Pirate Shop Token (1 in 137,600)|pirate|original|Actual in-game pirate shop token image, crop to coin where permitted; odds are catalog joke unless verified.
+November 2026 Polar Bear Collector's Edition|polar-bear|composite|Collector box with original creepy polar bear image and November 2026 date.
+Odyssey 9 Recovered Black Box Lunch|jupiter|generate|Lunchbox designed like a recovered orange flight recorder; match project lore.
+Case Baker Survivor Meal (Last One Left)|jupiter|composite|Single sealed ration pack marked CASE BAKER, fictional survivor roll from existing project.
+Talking John Dog Virus Edition|john-dog|composite|Collector mystery box with verified Talking John Dog face and fictional warning sticker.
+Trian Exclusive Breakfast Box|trian|composite|Green-tinted breakfast carton with original three-time diagram.
+Chester Hot Fries (Unpossessed Edition)|chester|composite|Real Chester bag design with clearly fictional UNPOSSESSED sticker and comparison to possessed edition.
+Sicnorp Third Option Mystery Box|sicnorp|composite|Box with exact third-option call-screen graphic.
+[Electronics & Accessories]
+Sicnorp Emergency Button|sicnorp|generate|Physical emergency button matching original third option icon/color and SICNORP label, render lettering afterward.
+Pord Thermometer (Hot / Cold / Pord)|pord|generate|Realistic three-way thermometer preserving original red HOT, blue COLD, green PORD branches.
+General Grant Smart Thermostat|grant|generate|Thermostat with exact Grant film scene as reference; small Grant figure on top.
+Yanito932 Bass Boosted Headphones|yanito|generate|Studio headphones with fictional verified Yanito-themed packaging and clipping meter.
+Talking John Dog USB Drive|john-dog|generate|USB stick shaped like exact Talking John Dog character, condition on verified reference.
+Pleccative Number Scientific Calculator|pleccative|generate|Calculator with extra key displaying exact pleccative sign from original meme.
+Frutiger Aero Gaming Mouse|yams|generate|Glossy transparent aqua-green mouse with bubbles, yams meme reference on box.
+O Algo Haunted Keychain|o-algo|generate|Keychain shaped like exact alien keys from original meme; no invented silhouette.
+Odyssey 9 Flight Recorder (Recovered)|jupiter|generate|Recovered orange recorder labeled Odyssey 9, consistent with existing project lore.
+O Algo Containment Box|o-algo,jupiter|generate|Sealed fictional containment case with key-shaped specimen and project lore labels.
+Huss Huss Huss Training Basketball|huss|composite|Basketball with HUSS typography and original basketball character printed on packaging.
+2Slimey Side Profile Cardboard Cutout|2slimey|composite|Exact side-profile silhouette cut out on a small cardboard stand; respect photo rights.
+Mini Producer W Chews Figurine|w-chews|generate|Collectible based on exact Mini Producer meme frame, with W CHEWS on box.
+Jason Duval Two Apple Display Stand|jason|generate|Acrylic stand holding two apples, actual meme reference printed on insert.
+Slut Truck Diecast 1:64|slut-truck|generate|Miniature of the real bright blue step van, exact body shape and white dot-matrix SLUTTRUCK graphics.
+EBK Certified Ball Knowledge Test|ebk|composite|Fictional test booklet with verified EBK reference and exam typography.
+Chud Fatigue Alarm Clock|chud|generate|Alarm clock displaying verified Chud Fatigue reaction on screen or box.
+Vice City Butcher VHS Tape|butcher|composite|Fictional VHS package with exact Vice City reference; no real-world harm imagery.
+Washington Comment Section Bot|washington|composite|Fictional software package with original comment-spam screenshot on cover.
+Stalin Mbappé Campaign Poster|mbappe|original|Exact documented satirical Stalin-Mbappé edit where permitted, not unrelated dictator imagery.
+[Clothing]
+Slut Truck Trucker Hat|slut-truck|composite|Blue trucker hat with white pixel-style SLUTTRUCK embroidery matching actual van.
+December 3rd Huss Sweater|huss,huss-dec3|composite|Sweater with verified December 3 Huss graphic.
+EBK Everybody Hoodie|ebk|composite|Hoodie with exact intended EBK Everybody graphic.
+Pord Temperature Reactive T-Shirt|pord|composite|Shirt printed with original three-temperature diagram, no claim of actual reactive material.
+Sicnorp Third Option Tee|sicnorp|composite|Tee with exact three-button incoming-call interface from original post.
+Frutiger Aero Yams Jersey|yams|composite|Glossy aqua sports jersey with original yams-to-your-right graphic.
+Extra Cheese Extra Please Apron|extra-cheese|composite|Apron with exact catchphrase and verified meme visual.
+2Slimey Side Profile Balaclava|2slimey|composite|Balaclava packaging printed with original profile silhouette, not arbitrary portrait.
+Odyssey 9 Crew Uniform (Recovered)|jupiter|generate|Fictional mission uniform, Odyssey 9 patch and wear consistent with project.
+It's Fucking Over Compression Shirt|theo|composite|Compression shirt with exact phrase and verified Theo Von reaction.
+W Chews Racing Jacket|w-chews|composite|Racing jacket with W Chews branding and small original Mini Producer patch.
+L Nibbles Boxer Shorts|w-chews|composite|Boxer shorts with repeating L Nibbles typography and small verified meme icon.
+[Mystery Boxes]
+EBK Elite Ball Knowledge Mystery Box|ebk|composite|Box with EBK certified seal and exact intended visual reference.
+Underground Rotation Starter Pack|slut-truck,carti,2slimey,yanito,osamason|bundle|Assortment of previously completed underground products; no invented group affiliations.
+Third Option Mystery Box|pord,sicnorp,pleccative,trian|composite|Box decorated with all four verified third-option formats.
+Possessed Amazon Return Pallet|chester|generate|Shipping pallet with fictional warning labels and recognizable possessed Chester box, no fake endorsement.
+W Chews or L Nibbles (50/50)|w-chews|composite|Two-tone blind box with verified W/L reaction frames on opposite sides.
+Unclaimed Odyssey 9 Luggage|jupiter|generate|Scuffed mission luggage with Odyssey 9 tag based on project lore.
+Vice City Evidence Box|butcher|composite|Fictional evidence carton with verified GTA meme imagery, no gore.
+Pleccative Number Blind Bag|pleccative|composite|Foil blind bag printed with exact third-number symbols.
+Slut Truck Glovebox Contents|slut-truck|generate|Fictional blue collector box resembling the truck glovebox, include blue van reference, no claims about real contents.
+Frutiger Aero Lost Media Bundle|yams|bundle|Combine glossy aero items and original yams-themed insert.
+Sicnorp Unmarked Package|sicnorp|composite|Plain shipping box with exact third-option icon as single marking.
+Irredeemable Purchase Bundle|butcher,chester,slut-truck|bundle|Assortment of finished fictional chaotic items in a carton, no gore.
