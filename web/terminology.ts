@@ -3,8 +3,6 @@
 export const terms = {
   amazonsChoice: "EBK Certified",
   bestSeller: "Currently in Rotation",
-  customerRating: "4.8/5 W Chews",
-  ratingScore: "4.8",
   ratingLabel: "W Chews",
   negativeReviews: "L Nibbles",
   verifiedPurchase: "Verified Ball Knower",

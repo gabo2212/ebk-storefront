@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
 import type { CatalogProduct } from "../catalog";
 import { formatMoney } from "../store/format";
+import { formatWChewsRating } from "../ratings";
 import { terms } from "../terminology";
 import { ProductBadges } from "./ProductBadges";
 import { ProductImage } from "./ProductImage";
+import { StarRating } from "./StarRating";
 
 export function ProductCard({ product }: { product: CatalogProduct }) {
   const stockLabel = product.outOfStock
@@ -23,8 +25,8 @@ export function ProductCard({ product }: { product: CatalogProduct }) {
           <p className="product-card-cat">{product.category}</p>
           <h2 className="product-card-title">{product.title}</h2>
           <p className="product-card-tagline">{product.tagline}</p>
-          <p className="product-card-rating" aria-label={terms.customerRating}>
-            <span className="product-stars">★★★★★</span> {terms.customerRating}
+          <p className="product-card-rating" aria-label={formatWChewsRating(product.wChewsRating)}>
+            <StarRating rating={product.wChewsRating} /> {formatWChewsRating(product.wChewsRating)}
           </p>
           {stockLabel ? <p className="product-card-stock">{stockLabel}</p> : null}
           <p className="product-card-price">{formatMoney(product.priceCents)}</p>

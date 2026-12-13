@@ -1373,8 +1373,30 @@ body.deck-mode .store-footer {
 }
 
 .product-stars {
-  color: #e8a020;
   letter-spacing: 0.05em;
+  display: inline-flex;
+  gap: 0.05em;
+  vertical-align: middle;
+}
+
+.product-star {
+  position: relative;
+  display: inline-block;
+  width: 0.95em;
+  line-height: 1;
+}
+
+.product-star-base {
+  color: #d4cfc4;
+}
+
+.product-star-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: hidden;
+  color: #e8a020;
+  white-space: nowrap;
 }
 
 .product-card-stock,

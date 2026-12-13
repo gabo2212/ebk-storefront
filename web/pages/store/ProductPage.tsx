@@ -6,6 +6,7 @@ import { ProductCard } from "../../components/ProductCard";
 import { ProductImage } from "../../components/ProductImage";
 import { useStore } from "../../store/StoreProvider";
 import { formatMoney } from "../../store/format";
+import { formatWChewsRating } from "../../ratings";
 import {
   conditionLabels,
   deliveryLabels,
@@ -13,6 +14,7 @@ import {
   terms,
   type DeliveryWindow,
 } from "../../terminology";
+import { StarRating } from "../../components/StarRating";
 
 const RECENT_KEY = "amagoon-recent";
 
@@ -96,7 +98,7 @@ export function ProductPage() {
           <h1>{product.title}</h1>
           <p className="product-detail-tagline">{product.tagline}</p>
           <p className="product-detail-rating">
-            <span className="product-stars">★★★★★</span> {terms.customerRating}
+            <StarRating rating={product.wChewsRating} /> {formatWChewsRating(product.wChewsRating)}
             <span className="product-rating-meta">
               · {terms.negativeReviews} available · {terms.verifiedPurchase}
             </span>

@@ -1,6 +1,7 @@
 /** Product catalog — ids match order line productId values. Images: see product-image-map.json (kit manifest). */
 import { catalogProductDefs } from "./catalogProducts";
 import productImageMap from "./product-image-map.json";
+import { computeWChewsRating } from "./ratings";
 import type { DeliveryWindow, ProductCondition, ProductTemperature } from "./terminology";
 
 export type CatalogCategory =
@@ -34,6 +35,8 @@ export type CatalogProductDef = {
 
 export type CatalogProduct = CatalogProductDef & {
   imageSrc: string;
+  /** Customer W Chews score out of 5 (distinct per SKU). */
+  wChewsRating: number;
 };
 
 const CATEGORY_ORDER: readonly CatalogCategory[] = [
@@ -80,13 +83,19 @@ const FLAG_OVERRIDES: Partial<
 
 const imageSrcById = productImageMap as Record<string, string>;
 
-function withImage(def: CatalogProductDef): CatalogProduct {
-  const imageSrc = imageSrcById[def.id] ?? `/products/${def.id}.webp`;
-  return { ...def, imageSrc };
+const CATALOG_SIZE = catalogProductDefs.length;
+
+function withImage(merged: CatalogProductDef, catalogIndex: number): CatalogProduct {
+  const imageSrc = imageSrcById[merged.id] ?? `/products/${merged.id}.webp`;
+  return {
+    ...merged,
+    imageSrc,
+    wChewsRating: computeWChewsRating(merged, catalogIndex, CATALOG_SIZE),
+  };
 }
 
-export const catalog: readonly CatalogProduct[] = catalogProductDefs.map((def) =>
-  withImage({ ...def, ...FLAG_OVERRIDES[def.id] }),
+export const catalog: readonly CatalogProduct[] = catalogProductDefs.map((def, index) =>
+  withImage({ ...def, ...FLAG_OVERRIDES[def.id] }, index),
 );
 
 export const categories = ["All", ...CATEGORY_ORDER] as const;
