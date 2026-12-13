@@ -1262,8 +1262,9 @@ body.deck-mode .store-footer {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
-  gap: clamp(16px, 1.25vw, 28px);
+  --product-grid-gap: clamp(16px, 1.25vw, 28px);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: var(--product-grid-gap);
   padding-bottom: 32px;
 }
 
@@ -1481,17 +1482,24 @@ body.deck-mode .store-footer {
   margin-bottom: 16px;
 }
 
+/* Recent / footprint row uses same column rhythm as the main catalog (no extra-narrow tiles). */
 .product-grid-compact {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+  padding-bottom: 0;
 }
 
 @media (min-width: 1280px) {
   .product-grid {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   }
+}
 
-  .product-grid-compact {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr));
+@media (min-width: 1520px) {
+  /* Large / 4K: cap near 5 columns — extra width goes to card size, not postage-stamp density */
+  .product-grid {
+    grid-template-columns: repeat(
+      auto-fill,
+      minmax(max(280px, calc((100% - 4 * var(--product-grid-gap)) / 5)), 1fr)
+    );
   }
 }
 
@@ -1499,21 +1507,9 @@ body.deck-mode .store-footer {
   body:not(.deck-mode) {
     font-size: clamp(17px, 0.35vw + 12px, 20px);
   }
-
-  .product-grid {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
-  }
-
-  .product-grid-compact {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
-  }
 }
 
 @media (min-width: 2200px) {
-  .product-grid {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 165px), 1fr));
-  }
-
   .product-image-lg {
     min-height: clamp(420px, 24vw, 580px);
   }
