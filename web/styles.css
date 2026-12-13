@@ -9,6 +9,9 @@
   --serif: "Literata", Georgia, serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
   --pad: clamp(20px, 5vw, 72px);
+  /* Storefront: Amazon-style fluid width — uses viewport on 4K instead of a narrow column */
+  --store-gutter: clamp(16px, 1.25vw + 10px, 72px);
+  --store-inner-max: min(2560px, calc(100vw - 2 * var(--store-gutter)));
   color-scheme: light;
 }
 
@@ -910,6 +913,7 @@ body.deck-mode .store-footer {
 }
 
 .store-main {
+  width: 100%;
   min-height: calc(100dvh - 140px);
   padding-bottom: 48px;
 }
@@ -934,6 +938,7 @@ body.deck-mode .store-footer {
   position: sticky;
   top: 0;
   z-index: 12;
+  width: 100%;
   background: rgba(228, 234, 238, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
@@ -942,24 +947,25 @@ body.deck-mode .store-footer {
 .store-header-bar {
   display: grid;
   grid-template-columns: auto 1fr auto;
-  gap: 16px;
+  gap: clamp(12px, 1.5vw, 24px);
   align-items: center;
-  max-width: 1280px;
+  width: 100%;
+  max-width: var(--store-inner-max);
   margin: 0 auto;
-  padding: 14px var(--pad);
+  padding: clamp(12px, 1.2vw, 16px) var(--store-gutter);
 }
 
 .store-logo {
   font-family: var(--display);
   font-weight: 800;
-  font-size: 1.35rem;
+  font-size: clamp(1.2rem, 1rem + 0.6vw, 1.85rem);
   letter-spacing: -0.04em;
   text-decoration: none;
 }
 
 .store-search-wrap {
   position: relative;
-  max-width: 640px;
+  max-width: min(720px, 42vw);
   width: 100%;
   margin: 0 auto;
   z-index: 2;
@@ -1105,10 +1111,10 @@ body.deck-mode .store-footer {
 
 .store-nav {
   display: flex;
-  gap: 20px;
+  gap: clamp(14px, 1.5vw, 28px);
   align-items: center;
   font-family: var(--display);
-  font-size: 0.92rem;
+  font-size: clamp(0.88rem, 0.8rem + 0.2vw, 1.05rem);
   font-weight: 600;
 }
 
@@ -1153,11 +1159,12 @@ body.deck-mode .store-footer {
 
 .store-header-sub {
   border-top: 1px solid var(--line);
-  padding: 6px var(--pad) 10px;
-  max-width: 1280px;
+  width: 100%;
+  max-width: var(--store-inner-max);
   margin: 0 auto;
+  padding: 6px var(--store-gutter) 10px;
   font-family: var(--mono);
-  font-size: 0.72rem;
+  font-size: clamp(0.68rem, 0.62rem + 0.12vw, 0.8rem);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -1165,10 +1172,11 @@ body.deck-mode .store-footer {
 
 .store-footer {
   border-top: 1px solid var(--line);
-  padding: 28px var(--pad) 40px;
-  max-width: 1280px;
+  width: 100%;
+  max-width: var(--store-inner-max);
   margin: 0 auto;
-  font-size: 0.92rem;
+  padding: clamp(24px, 2vw, 36px) var(--store-gutter) 40px;
+  font-size: clamp(0.9rem, 0.85rem + 0.15vw, 1.05rem);
   color: var(--ink-soft);
 }
 
@@ -1185,9 +1193,10 @@ body.deck-mode .store-footer {
 }
 
 .store-page {
-  max-width: 1280px;
+  width: 100%;
+  max-width: var(--store-inner-max);
   margin: 0 auto;
-  padding: 24px var(--pad) 0;
+  padding: clamp(20px, 2vw, 32px) var(--store-gutter) 0;
 }
 
 .store-narrow {
@@ -1208,7 +1217,7 @@ body.deck-mode .store-footer {
 
 .store-hero h1 {
   font-family: var(--display);
-  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-size: clamp(2rem, 3vw + 1rem, 4rem);
   line-height: 1.05;
   letter-spacing: -0.03em;
   margin: 8px 0 12px;
@@ -1253,8 +1262,8 @@ body.deck-mode .store-footer {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: clamp(16px, 1.25vw, 28px);
   padding-bottom: 32px;
 }
 
@@ -1473,7 +1482,41 @@ body.deck-mode .store-footer {
 }
 
 .product-grid-compact {
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+}
+
+@media (min-width: 1280px) {
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  }
+
+  .product-grid-compact {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr));
+  }
+}
+
+@media (min-width: 1600px) {
+  body:not(.deck-mode) {
+    font-size: clamp(17px, 0.35vw + 12px, 20px);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+  }
+
+  .product-grid-compact {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  }
+}
+
+@media (min-width: 2200px) {
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 165px), 1fr));
+  }
+
+  .product-image-lg {
+    min-height: clamp(420px, 24vw, 580px);
+  }
 }
 
 .store-recent {
@@ -1504,7 +1547,7 @@ body.deck-mode .store-footer {
 
 .product-card-title {
   font-family: var(--display);
-  font-size: 1.1rem;
+  font-size: clamp(1.05rem, 0.95rem + 0.25vw, 1.35rem);
   margin: 0 0 6px;
   line-height: 1.2;
 }
@@ -1530,13 +1573,13 @@ body.deck-mode .store-footer {
 
 .product-detail-info h1 {
   font-family: var(--display);
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-size: clamp(1.8rem, 2vw + 1rem, 3.25rem);
   margin: 4px 0;
 }
 
 .product-detail-price {
   font-family: var(--display);
-  font-size: 1.5rem;
+  font-size: clamp(1.35rem, 1rem + 0.8vw, 2rem);
   font-weight: 700;
 }
 
