@@ -339,17 +339,34 @@ export default function VelvetHaze({
 
     let cssW = 1
     let cssH = 1
+    let sized = false
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, Math.max(maxDpr, 0.5))
-      cssW = Math.max(canvas.clientWidth, 1)
-      cssH = Math.max(canvas.clientHeight, 1)
-      const w = Math.floor(cssW * dpr)
-      const h = Math.floor(cssH * dpr)
-      if (canvas.width !== w || canvas.height !== h) {
+      const nextW = Math.max(canvas.clientWidth, 1)
+      const nextH = Math.max(canvas.clientHeight, 1)
+      const w = Math.max(1, Math.round(nextW * dpr))
+      const h = Math.max(1, Math.round(nextH * dpr))
+      // Mobile URL-bar show/hide changes visual viewport height. Keep the backing
+      // store unless width changed or height moved by more than chrome-sized jitter.
+      const coarse = window.matchMedia("(pointer: coarse)").matches || window.innerWidth <= 820
+      const jitterLimit = coarse ? 120 : 2
+      const widthStable = sized && Math.abs(nextW - cssW) < 1
+      const heightJitter = sized && widthStable && Math.abs(nextH - cssH) > 0 && Math.abs(nextH - cssH) <= jitterLimit
+      if (heightJitter) return
+      cssW = nextW
+      cssH = nextH
+      let changed = false
+      // Assigning canvas.width/height always clears the WebGL buffer, even to the same value.
+      if (canvas.width !== w) {
         canvas.width = w
-        canvas.height = h
+        changed = true
       }
-      if (reduced) paint()
+      if (canvas.height !== h) {
+        canvas.height = h
+        changed = true
+      }
+      sized = true
+      if (changed || reduced) paint()
     }
 
     const FROZEN = 9
@@ -478,6 +495,7 @@ export default function VelvetHaze({
     resize()
     const observer = new ResizeObserver(resize)
     observer.observe(canvas)
+    window.addEventListener("orientationchange", resize)
 
     paint()
     if (!reduced) wake()
@@ -486,6 +504,7 @@ export default function VelvetHaze({
       cancelAnimationFrame(raf)
       observer.disconnect()
       io.disconnect()
+      window.removeEventListener("orientationchange", resize)
       document.removeEventListener("visibilitychange", wake)
       root.removeEventListener("pointermove", onMove)
       root.removeEventListener("pointerdown", onDown)
