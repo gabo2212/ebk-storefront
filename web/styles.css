@@ -2557,3 +2557,254 @@ body.deck-mode .store-footer {
     padding: 6px 14px;
   }
 }
+
+/* —— Velvet Haze store backdrop —— */
+.store-haze-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100svh;
+  min-width: 100vw;
+  min-height: 100dvh;
+  pointer-events: none;
+}
+
+.store-haze-backdrop .store-haze-fill,
+.store-haze-backdrop > section {
+  width: 100%;
+  height: 100% !important;
+  min-height: 100%;
+}
+
+.store-haze-backdrop canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+body.store-mode {
+  color: #eceaee;
+  color-scheme: dark;
+  background-color: #111112;
+  background-image: none;
+}
+
+body.store-mode::before,
+body.store-mode::after {
+  opacity: 0;
+}
+
+body.store-mode :focus-visible {
+  outline-color: #d2d1d6;
+}
+
+body.store-mode .store-header,
+body.store-mode .store-main,
+body.store-mode .store-footer {
+  position: relative;
+  z-index: 1;
+}
+
+body.store-mode .store-header {
+  z-index: 12;
+  background: rgba(17, 17, 18, 0.78);
+  border-bottom-color: rgba(210, 209, 214, 0.18);
+  color: #eceaee;
+  backdrop-filter: blur(16px);
+}
+
+body.store-mode .store-logo,
+body.store-mode .store-nav a {
+  color: #f4f2f6;
+}
+
+body.store-mode .store-header-sub {
+  color: #c8c4d0;
+  border-top-color: rgba(210, 209, 214, 0.14);
+}
+
+body.store-mode .store-search {
+  background: rgba(247, 250, 251, 0.96);
+  border-color: rgba(210, 209, 214, 0.28);
+  color: #141c22;
+}
+
+body.store-mode .store-search input {
+  color: #141c22;
+}
+
+body.store-mode .store-search input::placeholder {
+  color: #5a6d78;
+}
+
+body.store-mode .store-search-panel {
+  background: #f7fafb;
+  color: #141c22;
+}
+
+body.store-mode .store-cart-count {
+  background: #d2d1d6;
+  color: #111112;
+}
+
+body.store-mode .store-hero h1,
+body.store-mode .store-page h1,
+body.store-mode .product-detail-info h1,
+body.store-mode .known-pipeline h2,
+body.store-mode .store-recent h2 {
+  color: #f4f2f6;
+}
+
+body.store-mode .store-hero-eyebrow {
+  color: #d2b4de;
+}
+
+body.store-mode .store-hero-lede,
+body.store-mode .store-results,
+body.store-mode .store-empty,
+body.store-mode .breadcrumb,
+body.store-mode .product-card-cat,
+body.store-mode .product-detail-tagline,
+body.store-mode .product-detail-rating,
+body.store-mode .product-detail-desc,
+body.store-mode .product-ship-note,
+body.store-mode .product-subscribe,
+body.store-mode .checkout-lede,
+body.store-mode .checkout-total,
+body.store-mode .store-footer,
+body.store-mode .lede {
+  color: #d5d1da;
+}
+
+body.store-mode .store-cats button {
+  background: rgba(244, 242, 246, 0.12);
+  border-color: rgba(210, 209, 214, 0.28);
+  color: #eceaee;
+}
+
+body.store-mode .store-cats button.is-active,
+body.store-mode .store-cats button[aria-selected="true"] {
+  background: #d2d1d6;
+  color: #111112;
+  border-color: #d2d1d6;
+}
+
+body.store-mode .product-card {
+  background: rgba(247, 246, 248, 0.94);
+  border-color: rgba(210, 209, 214, 0.22);
+  color: #141c22;
+}
+
+body.store-mode .product-card .product-card-title,
+body.store-mode .product-card .product-card-price {
+  color: #141c22;
+}
+
+body.store-mode .product-card .product-card-cat,
+body.store-mode .product-card .product-card-tagline,
+body.store-mode .product-card .product-card-rating {
+  color: #3d4650;
+}
+
+body.store-mode .product-detail-info,
+body.store-mode .store-page.store-narrow,
+body.store-mode .cart-summary,
+body.store-mode .checkout-form,
+body.store-mode .order-detail-head {
+  color: #eceaee;
+}
+
+body.store-mode .product-detail-info {
+  padding: clamp(16px, 2vw, 24px);
+  border-radius: 16px;
+  background: rgba(17, 17, 18, 0.62);
+  border: 1px solid rgba(210, 209, 214, 0.16);
+  backdrop-filter: blur(14px);
+}
+
+body.store-mode .store-page.store-narrow {
+  padding: clamp(20px, 2vw, 32px);
+  border-radius: 16px;
+  background: rgba(17, 17, 18, 0.62);
+  border: 1px solid rgba(210, 209, 214, 0.16);
+  backdrop-filter: blur(14px);
+}
+
+body.store-mode .product-specs dt,
+body.store-mode .order-items caption,
+body.store-mode .order-payment dt {
+  color: #c8c4d0;
+}
+
+body.store-mode .breadcrumb a,
+body.store-mode .store-footer a,
+body.store-mode .link-button,
+body.store-mode .cart-remove {
+  color: #d2b4de;
+}
+
+body.store-mode .delivery-pills button,
+body.store-mode .qty-row input[type="number"],
+body.store-mode .cart-line input[type="number"],
+body.store-mode .checkout-form input,
+body.store-mode .orders-filter select,
+body.store-mode .product-buy,
+body.store-mode .qty-row,
+body.store-mode .checkout-form label,
+body.store-mode .orders-filter {
+  color: #eceaee;
+}
+
+body.store-mode .delivery-pills button,
+body.store-mode .qty-row input[type="number"],
+body.store-mode .cart-line input[type="number"],
+body.store-mode .checkout-form input,
+body.store-mode .orders-filter select {
+  background: rgba(247, 250, 251, 0.96);
+  color: #141c22;
+  border-color: rgba(210, 209, 214, 0.28);
+}
+
+body.store-mode .delivery-pills button.is-active {
+  background: #d2d1d6;
+  color: #111112;
+  border-color: #d2d1d6;
+}
+
+body.store-mode .btn-store-secondary,
+body.store-mode .btn-store-ghost {
+  color: #eceaee;
+  border-color: rgba(210, 209, 214, 0.4);
+}
+
+body.store-mode .cart-line,
+body.store-mode .cart-lines,
+body.store-mode .order-items th,
+body.store-mode .order-items td {
+  border-color: rgba(210, 209, 214, 0.18);
+}
+
+body.store-mode .order-list {
+  background: rgba(247, 246, 248, 0.94);
+  color: #141c22;
+}
+
+body.store-mode .store-toast {
+  background: rgba(154, 79, 176, 0.18);
+  border-color: rgba(182, 172, 214, 0.35);
+  color: #f4f2f6;
+}
+
+body.store-mode .domain-alert {
+  background: rgba(196, 92, 74, 0.18);
+  color: #f4f2f6;
+}
+
+body.store-mode .status-created,
+body.store-mode .status-paid,
+body.store-mode .status-cancelled,
+body.store-mode .status-shipped,
+body.store-mode .status-delivered {
+  color: #141c22;
+}
