@@ -6,11 +6,11 @@ export type SearchFieldWeights = {
   includes: number;
 };
 
-const TITLE_WEIGHTS: SearchFieldWeights = { prefix: 1_000, wordStart: 500, includes: 200 };
-const SECONDARY_WEIGHTS: SearchFieldWeights = { prefix: 300, wordStart: 150, includes: 60 };
+export const TITLE_WEIGHTS: SearchFieldWeights = { prefix: 1_000, wordStart: 500, includes: 200 };
+export const SECONDARY_WEIGHTS: SearchFieldWeights = { prefix: 300, wordStart: 150, includes: 60 };
 const DESCRIPTION_WEIGHTS: SearchFieldWeights = { prefix: 0, wordStart: 0, includes: 40 };
 
-function scoreField(text: string, query: string, weights: SearchFieldWeights): number {
+export function scoreField(text: string, query: string, weights: SearchFieldWeights): number {
   const hay = text.toLowerCase();
   const needle = query.toLowerCase();
   if (!needle || !hay) return 0;

@@ -1,9 +1,10 @@
 import { FormEvent, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { getProduct, knownPipeline } from "../../catalog";
+import { catalog, getProduct, knownPipeline } from "../../catalog";
 import { ProductBadges } from "../../components/ProductBadges";
 import { ProductCard } from "../../components/ProductCard";
 import { ProductImage } from "../../components/ProductImage";
+import { recommendProducts } from "../../recommendCatalog";
 import { useStore } from "../../store/StoreProvider";
 import { formatMoney } from "../../store/format";
 import { formatWChewsRating } from "../../ratings";
@@ -39,6 +40,12 @@ export function ProductPage() {
   const [delivery, setDelivery] = useState<DeliveryWindow>("Afternoon");
 
   const pipeline = useMemo(() => (product ? knownPipeline(product) : []), [product]);
+  const recos = useMemo(() => {
+    if (!product) return [];
+    return recommendProducts(product.id, catalog, 6)
+      .filter((item) => item.id !== product.id)
+      .slice(0, 6);
+  }, [product]);
 
   useEffect(() => {
     document.title = product ? `${product.title} — AMAGOON` : "Product — AMAGOON";
@@ -189,6 +196,16 @@ export function ProductPage() {
           <div className="product-grid product-grid-compact">
             {pipeline.map((p) => (
               <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        </section>
+      ) : null}
+      {recos.length > 0 ? (
+        <section className="you-may-also-like" aria-labelledby="you-may-also-like-title">
+          <h2 id="you-may-also-like-title">{terms.youMayAlsoLike}</h2>
+          <div className="product-grid product-grid-compact product-grid-recos">
+            {recos.map((reco) => (
+              <ProductCard key={reco.id} product={reco} />
             ))}
           </div>
         </section>

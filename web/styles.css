@@ -1494,14 +1494,36 @@ body.deck-mode .store-footer {
   cursor: not-allowed;
 }
 
-.known-pipeline {
+.known-pipeline,
+.you-may-also-like {
   margin-top: 48px;
 }
 
-.known-pipeline h2 {
+.known-pipeline h2,
+.you-may-also-like h2 {
   font-family: var(--display);
   font-size: 1.35rem;
   margin-bottom: 16px;
+}
+
+.product-grid.product-grid-recos {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+}
+
+@media (min-width: 1280px) {
+  .product-grid.product-grid-recos {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .you-may-also-like {
+    margin-top: 36px;
+  }
+
+  .product-grid.product-grid-recos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* Recent / footprint row uses same column rhythm as the main catalog (no extra-narrow tiles). */
@@ -1522,6 +1544,10 @@ body.deck-mode .store-footer {
       auto-fill,
       minmax(max(280px, calc((100% - 4 * var(--product-grid-gap)) / 5)), 1fr)
     );
+  }
+
+  .product-grid.product-grid-recos {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 

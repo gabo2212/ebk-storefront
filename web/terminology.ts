@@ -16,6 +16,7 @@ export const terms = {
   deliveryWindow: "Delivery window",
   orderLostInTransit: "O Algo Incident",
   frequentlyBoughtTogether: "Known Pipeline",
+  youMayAlsoLike: "Vous aimerez aussi",
   sponsored: "Paid for by the Slut Truck",
   recentlyViewed: "Permanent Digital Footprint",
   accept: "Accept",
