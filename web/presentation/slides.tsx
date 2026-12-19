@@ -233,17 +233,15 @@ export const slides: DeckSlide[] = [
     ),
   },
   {
-    kicker: "Les tests · livrable 6",
-    title: "Les tests : 21 vérifications",
-    lede: "On tape « npm test ». Sans navigateur ni base de données, en moins d'une seconde.",
+    kicker: "La boutique · recherche",
+    title: "La recherche en direct",
+    lede: "À chaque lettre tapée, la boutique trie le catalogue par pertinence et affiche les meilleurs résultats.",
     body: (
-      <Bullets
+      <Numbered
         items={[
-          "Règles : commande vide, quantité à 0 ou négative, état inventé : refusés.",
-          "Paiement : commande annulée ou déjà payée : refusé. Même clé deux fois : un seul débit.",
-          "Pannes : un faux stockage plante exprès, et le moteur répond proprement.",
-          "Frontières : le code des règles et des actions ne cite jamais le site, Postgres ou Stripe.",
-          "Base réelle plus tard : ces 21 tests restent, on ajoute des tests d'intégration.",
+          "Saisie : dès qu'on tape dans la barre, StoreSearch lance la recherche en direct sans recharger la page.",
+          "Filtrage et tri : searchCatalog note chaque produit (titre d'abord, puis catégorie, slogan et description) et écarte les zéros.",
+          "Affichage : le menu déroulant propose jusqu'à 8 produits cliquables ; Entrée ouvre la grille complète sur /?q=… filtrée par catégorie.",
         ]}
       />
     ),

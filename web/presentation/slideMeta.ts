@@ -10,7 +10,9 @@ export const livrableSlideIndex = {
   contrats: 9,
   module: 9,
   remplacement: 10,
-  tests: 11,
+  recherche: 11,
+  /** Redirige vers la démo en direct (qui exécute `npm test`). */
+  tests: 12,
   presentation: 12,
 } as const;
 
