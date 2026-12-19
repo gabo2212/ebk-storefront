@@ -1,6 +1,6 @@
 %%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '20px', 'fontFamily': 'sans-serif', 'primaryColor': '#ffffff', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e' }, 'flowchart': { 'nodeSpacing': 45, 'rankSpacing': 55, 'padding': 20 }}}%%
 flowchart TB
-  subgraph CERVEAU["🧠 Même cerveau — on ne touche pas au code métier"]
+  subgraph CERVEAU["Même cerveau — on ne touche pas au code métier"]
     direction TB
     D["Règles commande"]
     U["Cas d'usage payer, annuler…"]
@@ -18,7 +18,7 @@ flowchart TB
     ST["Stripe<br/><i>vrai argent</i>"]
   end
 
-  ENV["⚙️ Variables d'environnement<br/><i>ORDER_REPOSITORY · PAYMENT_GATEWAY</i>"]
+  ENV["Variables d'environnement<br/><i>ORDER_REPOSITORY · PAYMENT_GATEWAY</i>"]
   ENV --> STOCKAGE
   ENV --> PAIEMENT
   P --> M & PG

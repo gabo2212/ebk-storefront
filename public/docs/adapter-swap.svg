@@ -17,7 +17,7 @@
 
   <!-- brain center -->
   <rect x="480" y="140" width="640" height="280" rx="20" fill="#e8f0ec" stroke="#2d4a3e" stroke-width="6"/>
-  <text x="800" y="210" text-anchor="middle" class="brain">🧠 Même cerveau</text>
+  <text x="800" y="210" text-anchor="middle" class="brain">Même cerveau</text>
   <text x="800" y="265" text-anchor="middle" class="brain-sub">Règles · actions · promesses de stockage et paiement</text>
   <text x="800" y="310" text-anchor="middle" class="brain-sub">Ce code ne change pas quand on change d'outil</text>
   <text x="800" y="375" text-anchor="middle" style="font-size:22px;fill:#2d6a3e;font-weight:600">On ne modifie pas le métier</text>

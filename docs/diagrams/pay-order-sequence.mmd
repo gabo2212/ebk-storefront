@@ -6,8 +6,8 @@ flowchart TB
   S3["③ Débiter via le service de paiement"]
   S4["④ Marquer la commande PAYÉE"]
   S5["⑤ Enregistrer en stockage"]
-  OK["✅ Terminé : commande payée"]
-  ROLL["↩️ Si l'enregistrement échoue :<br/>rembourser, commande reste en attente"]
+  OK["Terminé : commande payée"]
+  ROLL["Si l'enregistrement échoue :<br/>rembourser, commande reste en attente"]
 
   START --> S1 --> S2 --> S3 --> S4 --> S5 --> OK
   S5 -.->|échec| ROLL

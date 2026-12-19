@@ -29,7 +29,9 @@ function DeckFigure({
 }) {
   return (
     <figure className="deck-figure">
-      <img src={src} alt={alt} loading="lazy" decoding="async" />
+      <div className="deck-figure-frame">
+        <img src={src} alt={alt} loading="lazy" decoding="async" />
+      </div>
       {caption ? <figcaption className="deck-figure-caption">{caption}</figcaption> : null}
     </figure>
   );

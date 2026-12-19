@@ -1953,8 +1953,11 @@ body.deck-mode .store-footer {
 }
 
 .deck-slide {
-  overflow: auto;
-  padding: clamp(12px, 3vh, 28px) clamp(8px, 4vw, 48px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: clamp(12px, 2.5vh, 24px) clamp(8px, 4vw, 48px);
   max-width: 1100px;
   margin: 0 auto;
   width: 100%;
@@ -1981,14 +1984,17 @@ body.deck-mode .store-footer {
 }
 
 .deck-body {
-  margin-top: 20px;
+  margin-top: 16px;
   font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
 }
 
 .deck-body:has(.deck-figure) {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.45rem;
   min-height: 0;
 }
 
@@ -2117,18 +2123,28 @@ body.deck-mode .store-footer {
 }
 
 .deck-figure {
-  margin: 0.35rem 0 0;
+  margin: 0.25rem 0 0;
   padding: 0;
   flex: 1 1 auto;
   width: 100%;
   max-width: min(100%, 1060px);
   margin-inline: auto;
-  aspect-ratio: 16 / 9;
-  max-height: min(58vh, 620px);
-  min-height: min(32vh, 280px);
+  min-height: 0;
   display: flex;
   flex-direction: column;
   align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.deck-figure-frame {
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  max-height: min(50vh, 540px);
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
   justify-content: center;
   overflow: hidden;
   border-radius: 8px;
@@ -2140,7 +2156,6 @@ body.deck-mode .store-footer {
   display: block;
   width: 100%;
   height: 100%;
-  flex: 1;
   min-height: 0;
   object-fit: contain;
   object-position: center;

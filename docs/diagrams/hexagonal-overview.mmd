@@ -1,10 +1,10 @@
 %%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '22px', 'fontFamily': 'sans-serif', 'primaryColor': '#ffffff', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e', 'secondaryColor': '#e8f0ec', 'tertiaryColor': '#fff8ef' }, 'flowchart': { 'nodeSpacing': 60, 'rankSpacing': 70, 'padding': 24, 'htmlLabels': true }}}%%
 flowchart TB
-  BOUTIQUE["🛒 Boutique<br/><i>pages web, panier, checkout</i>"]
-  CAS["⚙️ Cas d'usage<br/><i>créer · lister · payer · annuler</i>"]
-  REGLES["📋 Règles métier<br/><i>statut OK ? montant OK ?</i>"]
-  STOCK["💾 Stockage des commandes<br/><i>mémoire ou Postgres</i>"]
-  PAY["💳 Paiement<br/><i>faux (démo) ou Stripe</i>"]
+  BOUTIQUE["Boutique<br/><i>pages web, panier, checkout</i>"]
+  CAS["Cas d'usage<br/><i>créer · lister · payer · annuler</i>"]
+  REGLES["Règles métier<br/><i>statut OK ? montant OK ?</i>"]
+  STOCK["Stockage des commandes<br/><i>mémoire ou Postgres</i>"]
+  PAY["Paiement<br/><i>faux (démo) ou Stripe</i>"]
 
   BOUTIQUE --> CAS
   CAS --> REGLES
