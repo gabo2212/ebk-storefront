@@ -2,21 +2,17 @@
 
 ## Architecture backend
 
-Index principal : **[architecture.md](./architecture.md)**.
+Index principal : **[architecture.md](./architecture.md)** (légende code + scripts oraux).
 
-### Diagrammes (Mermaid source)
+### Diagrammes (sources Mermaid → SVG présentation)
 
-1. **Vue hexagonale** — [`diagrams/hexagonal-overview.mmd`](./diagrams/hexagonal-overview.mmd)  
-   *Couches domaine · application · adaptateurs · composition ; dépendances vers le centre.*
-
-2. **Flux de requête** — [`diagrams/request-flow.mmd`](./diagrams/request-flow.mmd)  
-   *Vitrine (`StoreProvider`) ou HTTP → cas d’usage → ports → mémoire/fake ou Postgres/Stripe.*
-
-3. **Séquence « payer »** — [`diagrams/pay-order-sequence.mmd`](./diagrams/pay-order-sequence.mmd)  
-   *`payOrder` : get → règles domaine → `charge` → `markPaid` → `save` ; compensation `refund` si save échoue.*
-
-4. **Changement d’adaptateur** — [`diagrams/adapter-swap.mmd`](./diagrams/adapter-swap.mmd)  
-   *Variables d’environnement → `bootstrapFromEnv` ; signatures `OrderRepository` / `PaymentGateway` inchangées.*
+| Diagramme | Fichier | Script oral court |
+|-----------|---------|-------------------|
+| Les 5 boîtes | [`cinq-boites.mmd`](./diagrams/cinq-boites.mmd) | Règles → actions → contrats → technique → câblage. |
+| Qui parle à qui | [`hexagonal-overview.mmd`](./diagrams/hexagonal-overview.mmd) | Boutique → moteur → règles + stockage + paiement. |
+| Payer une commande | [`pay-order-sequence.mmd`](./diagrams/pay-order-sequence.mmd) | Lire, vérifier, débiter, marquer, sauver (rembourser si sauvegarde KO). |
+| Boutique → module | [`request-flow.mmd`](./diagrams/request-flow.mmd) | Vitrine branchée au même moteur que les tests. |
+| Changer la technique | [`adapter-swap.mmd`](./diagrams/adapter-swap.mmd) | Même métier ; mémoire/Postgres et faux/Stripe au choix. |
 
 ### Assets présentation
 
@@ -26,5 +22,5 @@ Régénérer après modification d’un `.mmd` :
 
 ```bash
 PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium npx -y @mermaid-js/mermaid-cli@11 \
-  -i docs/diagrams/<nom>.mmd -o public/docs/<nom>.svg -b transparent
+  -i docs/diagrams/<nom>.mmd -o public/docs/<nom>.svg -b transparent -w 1400 -H 900
 ```

@@ -1,36 +1,32 @@
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#f4f0e8', 'lineColor': '#2d4a3e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '20px', 'fontFamily': 'sans-serif', 'primaryColor': '#ffffff', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e' }, 'flowchart': { 'nodeSpacing': 45, 'rankSpacing': 55, 'padding': 20 }}}%%
 flowchart TB
-  ENV["Variables d'environnement<br/>ORDER_REPOSITORY · PAYMENT_GATEWAY<br/>DATABASE_URL · STRIPE_SECRET_KEY"]
-
-  ENV --> BFE["bootstrapFromEnv(env)"]
-
-  subgraph choice_repo["OrderRepository"]
-    R1["(défaut) memory"]
-    R2["postgres → PostgresOrderRepository"]
+  subgraph CERVEAU["🧠 Même cerveau — on ne touche pas au code métier"]
+    direction TB
+    D["Règles commande"]
+    U["Cas d'usage payer, annuler…"]
+    P["Contrats stockage + paiement"]
+    D --- U --- P
   end
 
-  subgraph choice_pay["PaymentGateway"]
-    P1["(défaut) fake → FakePaymentGateway"]
-    P2["stripe → StripePaymentGateway"]
+  subgraph STOCKAGE["Brancher le stockage"]
+    M["Mémoire<br/><i>démo, tests</i>"]
+    PG["Postgres<br/><i>production</i>"]
   end
 
-  BFE --> choice_repo
-  BFE --> choice_pay
-  choice_repo --> BOOT["bootstrap({ repository, payments })"]
-  choice_pay --> BOOT
-
-  subgraph stable["Inchangé"]
-    PORTS["ports.ts — interfaces"]
-    UC["create · pay · cancel · …"]
-    DOM["domain/order.ts"]
+  subgraph PAIEMENT["Brancher le paiement"]
+    F["Faux paiement<br/><i>démo, tests</i>"]
+    ST["Stripe<br/><i>vrai argent</i>"]
   end
 
-  BOOT --> UC
-  UC --> PORTS
-  UC --> DOM
+  ENV["⚙️ Variables d'environnement<br/><i>ORDER_REPOSITORY · PAYMENT_GATEWAY</i>"]
+  ENV --> STOCKAGE
+  ENV --> PAIEMENT
+  P --> M & PG
+  P --> F & ST
 
-  NOTE["Tests : behavior.spec.ts<br/>même contrats · autres constructeurs"]
-
-  style stable fill:#e8f0ec,stroke:#2d4a3e,stroke-width:2px
-  style ENV fill:#fff8ef,stroke:#8b6914
-  style NOTE fill:#fde8e8,stroke:#7c3d3d
+  classDef stable fill:#e8f0ec,stroke:#2d4a3e,stroke-width:3px
+  classDef plug fill:#eef2ff,stroke:#3d4f7c,stroke-width:2px
+  classDef env fill:#fff8ef,stroke:#8b6914,stroke-width:2px
+  class D,U,P stable
+  class M,PG,F,ST plug
+  class ENV env

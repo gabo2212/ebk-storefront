@@ -1,0 +1,32 @@
+%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '18px', 'fontFamily': 'sans-serif', 'primaryColor': '#ffffff', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e' }, 'flowchart': { 'nodeSpacing': 35, 'rankSpacing': 40, 'padding': 16 }}}%%
+flowchart TB
+  subgraph L1[" "]
+    DOM["1 · Domaine<br/><b>Les règles</b><br/>Payer ? Annuler ?"]
+  end
+  subgraph L2[" "]
+    UC["2 · Cas d'usage<br/><b>Une action complète</b><br/>Créer, payer, annuler"]
+  end
+  subgraph L3[" "]
+    PORT["3 · Ports<br/><b>Les promesses</b><br/>Je stocke · Je débite"]
+  end
+  subgraph L4[" "]
+    ADP["4 · Adaptateurs<br/><b>La technique</b><br/>Mémoire, HTTP, Stripe…"]
+  end
+  subgraph L5[" "]
+    COMP["5 · Composition<br/><b>Le câblage</b><br/>Au démarrage : on branche"]
+  end
+
+  DOM --> UC --> PORT --> ADP
+  COMP -.->|relie tout| ADP
+  COMP -.-> UC
+
+  classDef b1 fill:#f4f0e8,stroke:#5c4d3c,stroke-width:3px
+  classDef b2 fill:#e8f0ec,stroke:#2d4a3e,stroke-width:3px
+  classDef b3 fill:#fff8ef,stroke:#8b6914,stroke-width:2px
+  classDef b4 fill:#eef2ff,stroke:#3d4f7c,stroke-width:2px
+  classDef b5 fill:#fde8e8,stroke:#7c3d3d,stroke-width:2px
+  class DOM b1
+  class UC b2
+  class PORT b3
+  class ADP b4
+  class COMP b5

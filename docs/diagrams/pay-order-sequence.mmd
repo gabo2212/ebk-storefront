@@ -1,40 +1,20 @@
-%%{init: {'theme': 'base', 'themeVariables': { 'actorBkg': '#e8f0ec', 'actorBorder': '#2d4a3e', 'actorTextColor': '#1a1a1a', 'signalColor': '#2d4a3e', 'noteBkgColor': '#fff8ef'}}}%%
-sequenceDiagram
-  autonumber
-  participant Client as Client<br/>(checkout / API)
-  participant Pay as payOrder
-  participant Dom as domain/order
-  participant Repo as OrderRepository
-  participant PayGW as PaymentGateway
+%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '20px', 'fontFamily': 'sans-serif', 'primaryColor': '#ffffff', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e' }, 'flowchart': { 'nodeSpacing': 40, 'rankSpacing': 50, 'padding': 20 }}}%%
+flowchart TB
+  START(["Exemple : payer ORD-1042<br/>89,90 $ · 8 990 centimes"])
+  S1["① Charger la commande"]
+  S2["② Vérifier : on peut payer ?<br/><i>règles du domaine</i>"]
+  S3["③ Débiter via le service de paiement"]
+  S4["④ Marquer la commande PAYÉE"]
+  S5["⑤ Enregistrer en stockage"]
+  OK["✅ Terminé : commande payée"]
+  ROLL["↩️ Si l'enregistrement échoue :<br/>rembourser, commande reste en attente"]
 
-  Client->>Pay: PayOrderInput<br/>ORD-1042 · 8990 ¢ · idempotencyKey
+  START --> S1 --> S2 --> S3 --> S4 --> S5 --> OK
+  S5 -.->|échec| ROLL
 
-  Pay->>Repo: get(ORD-1042)
-  Repo-->>Pay: Order CREATED
-
-  alt même clé · déjà payé
-    Pay-->>Client: ok(existing) idempotent
-  else montant / statut invalide
-    Pay->>Dom: assertPayable
-    Dom-->>Pay: DomainError
-    Pay-->>Client: fail NOT_FOUND / …
-  end
-
-  Pay->>Dom: assertPayable(order, 8990, key)
-  Dom-->>Pay: OK
-
-  Pay->>PayGW: charge(ORD-1042, 8990, key)
-  PayGW-->>Pay: ChargeReceipt providerRef
-
-  Pay->>Dom: markPaid(order, payment)
-  Dom-->>Pay: Order PAID
-
-  Pay->>Repo: save(paid)
-  alt save OK
-    Repo-->>Pay: void
-    Pay-->>Client: ok(PAID)
-  else save échoue
-    Repo-->>Pay: throw
-    Pay->>PayGW: refund(ORD-1042, key)
-    Pay-->>Client: fail PERSISTENCE_FAILED<br/>reste CREATED si refund OK
-  end
+  classDef step fill:#e8f0ec,stroke:#2d4a3e,stroke-width:2px
+  classDef done fill:#d4edda,stroke:#2d6a3e,stroke-width:3px
+  classDef warn fill:#fff3cd,stroke:#8b6914,stroke-width:2px
+  class S1,S2,S3,S4,S5 step
+  class OK done
+  class ROLL warn

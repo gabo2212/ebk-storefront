@@ -1,56 +1,21 @@
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#f4f0e8', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e', 'secondaryColor': '#e8f0ec', 'tertiaryColor': '#fff8ef'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '22px', 'fontFamily': 'sans-serif', 'primaryColor': '#ffffff', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e', 'secondaryColor': '#e8f0ec', 'tertiaryColor': '#fff8ef' }, 'flowchart': { 'nodeSpacing': 60, 'rankSpacing': 70, 'padding': 24, 'htmlLabels': true }}}%%
 flowchart TB
-  subgraph driving["Entrées (adaptateurs entrants)"]
-    UI["Vitrine React<br/>StoreProvider · web/store/client.ts"]
-    HTTP["orderHttp.createHttp<br/>POST/GET … /orders"]
-    TEST["Vitest behavior.spec<br/>appel direct bootstrap()"]
-  end
+  BOUTIQUE["🛒 Boutique<br/><i>pages web, panier, checkout</i>"]
+  CAS["⚙️ Cas d'usage<br/><i>créer · lister · payer · annuler</i>"]
+  REGLES["📋 Règles métier<br/><i>statut OK ? montant OK ?</i>"]
+  STOCK["💾 Stockage des commandes<br/><i>mémoire ou Postgres</i>"]
+  PAY["💳 Paiement<br/><i>faux (démo) ou Stripe</i>"]
 
-  subgraph app["Application — src/application/"]
-    UC["Cas d'usage<br/>create · get · list · pay · cancel"]
-    PORTS["Ports — ports.ts<br/>OrderRepository · PaymentGateway · OrderIds"]
-    UC --> PORTS
-  end
+  BOUTIQUE --> CAS
+  CAS --> REGLES
+  CAS --> STOCK
+  CAS --> PAY
 
-  subgraph domain["Domaine — src/domain/"]
-    RULES["order.ts · errors.ts<br/>statuts · assertPayable · markPaid"]
-  end
-
-  subgraph adapters["Adaptateurs sortants — src/adapters/"]
-    MEM["MemoryOrderRepository"]
-    PG["PostgresOrderRepository"]
-    FAKE["FakePaymentGateway"]
-    STRIPE["StripePaymentGateway"]
-    IDS["SystemOrderIds"]
-  end
-
-  subgraph comp["Composition — src/composition/"]
-    BOOT["bootstrap() · bootstrapFromEnv()"]
-  end
-
-  UI --> BOOT
-  HTTP --> BOOT
-  TEST --> BOOT
-  BOOT --> UC
-  UC --> RULES
-  PORTS -.-> MEM
-  PORTS -.-> PG
-  PORTS -.-> FAKE
-  PORTS -.-> STRIPE
-  PORTS -.-> IDS
-  BOOT --> MEM
-  BOOT --> PG
-  BOOT --> FAKE
-  BOOT --> STRIPE
-  BOOT --> IDS
-
-  classDef driving fill:#fff8ef,stroke:#8b6914
-  classDef app fill:#e8f0ec,stroke:#2d4a3e
-  classDef domain fill:#f4f0e8,stroke:#5c4d3c,stroke-width:2px
-  classDef adapters fill:#eef2ff,stroke:#3d4f7c
-  classDef comp fill:#fde8e8,stroke:#7c3d3d
-  class UI,HTTP,TEST driving
-  class UC,PORTS app
-  class RULES domain
-  class MEM,PG,FAKE,STRIPE,IDS adapters
-  class BOOT comp
+  classDef big fill:#fff8ef,stroke:#8b6914,stroke-width:3px
+  classDef core fill:#e8f0ec,stroke:#2d4a3e,stroke-width:3px
+  classDef rule fill:#f4f0e8,stroke:#5c4d3c,stroke-width:3px
+  classDef out fill:#eef2ff,stroke:#3d4f7c,stroke-width:3px
+  class BOUTIQUE big
+  class CAS core
+  class REGLES rule
+  class STOCK,PAY out

@@ -1,19 +1,21 @@
 # AMAGOON — Architecture backend (`src/`)
 
-Diagrammes alignés sur le dépôt : couche **domaine**, **application** (cas d’usage + ports), **adaptateurs**, **composition**. La vitrine React appelle le même `bootstrap()` que les tests.
+Diagrammes **version présentation** : gros libellés en français, peu de boîtes, une idée par dessin. Le code réel reste dans `src/domain`, `src/application`, `src/adapters`, `src/composition`.
 
-| Fichier | Contenu |
-|---------|---------|
-| [hexagonal-overview.mmd](./diagrams/hexagonal-overview.mmd) | Vue hexagonale / couches |
-| [request-flow.mmd](./diagrams/request-flow.mmd) | Boutique → cas d’usage → ports → adaptateurs |
-| [pay-order-sequence.mmd](./diagrams/pay-order-sequence.mmd) | Séquence payer (ex. ORD-1042, 8 990 ¢) |
-| [adapter-swap.mmd](./diagrams/adapter-swap.mmd) | `bootstrapFromEnv` sans toucher au domaine |
+| Fichier | À dire à l’oral (1–2 phrases) |
+|---------|-------------------------------|
+| [cinq-boites.mmd](./diagrams/cinq-boites.mmd) | « De haut en bas : d’abord les règles, puis les actions, les contrats, les outils techniques, et enfin qui branche quoi. » |
+| [hexagonal-overview.mmd](./diagrams/hexagonal-overview.mmd) | « Le site parle au moteur ; le moteur respecte les règles et utilise le stockage et le paiement comme des services branchés. » |
+| [pay-order-sequence.mmd](./diagrams/pay-order-sequence.mmd) | « On lit la commande, on vérifie, on débite, on marque payé, on sauve. Si la sauvegarde plante, on annule le débit. » |
+| [request-flow.mmd](./diagrams/request-flow.mmd) | « La vitrine se branche une fois au démarrage, puis utilise le même moteur que les tests — mémoire et faux paiement en démo. » |
+| [adapter-swap.mmd](./diagrams/adapter-swap.mmd) | « On garde le même cerveau métier ; on branche soit la mémoire soit Postgres, soit le faux paiement soit Stripe. » |
 
-Exports pour slides et déploiement statique : [`public/docs/`](../public/docs/) (SVG générés depuis les `.mmd`).
+Exports SVG : [`public/docs/`](../public/docs/) — affichés sur `/presentation`.
 
-## Légende rapide
+## Légende (correspondance code)
 
 - **Domaine** — `src/domain/` : `Order`, statuts, `assertPayable`, `markPaid` ; pas de HTTP ni SDK.
-- **Application** — `src/application/` : `createOrder`, `getOrder`, `listOrders`, `payOrder`, `cancelOrder` + `ports.ts` + `Result<T>`.
-- **Adaptateurs** — `src/adapters/` : dépôts, paiements, `orderHttp`, `SystemOrderIds`.
+- **Cas d’usage** — `src/application/` : `createOrder`, `getOrder`, `listOrders`, `payOrder`, `cancelOrder`.
+- **Ports** — `src/application/ports.ts` : `OrderRepository`, `PaymentGateway`, `OrderIds` + `Result<T>`.
+- **Adaptateurs** — `src/adapters/` : mémoire, Postgres, faux paiement, Stripe, `orderHttp`.
 - **Composition** — `src/composition/bootstrap.ts` : câble les implémentations ; `bootstrapFromEnv` lit `ORDER_REPOSITORY` / `PAYMENT_GATEWAY`.

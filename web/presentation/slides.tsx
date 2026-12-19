@@ -18,19 +18,34 @@ function Bullets({ items }: { items: string[] }) {
   );
 }
 
-function DeckFigure({ src, alt }: { src: string; alt: string }) {
+function DeckFigure({
+  src,
+  alt,
+  caption,
+}: {
+  src: string;
+  alt: string;
+  caption?: string;
+}) {
   return (
     <figure className="deck-figure">
       <img src={src} alt={alt} loading="lazy" decoding="async" />
+      {caption ? <figcaption className="deck-figure-caption">{caption}</figcaption> : null}
     </figure>
   );
 }
 
-function SlideBody({ bullets, figure }: { bullets: string[]; figure?: { src: string; alt: string } }) {
+function SlideBody({
+  bullets,
+  figure,
+}: {
+  bullets: string[];
+  figure?: { src: string; alt: string; caption?: string };
+}) {
   return (
-  <>
+    <>
       <Bullets items={bullets} />
-      {figure ? <DeckFigure src={figure.src} alt={figure.alt} /> : null}
+      {figure ? <DeckFigure src={figure.src} alt={figure.alt} caption={figure.caption} /> : null}
     </>
   );
 }
@@ -55,35 +70,41 @@ export const slides: DeckSlide[] = [
   {
     kicker: "Livrable 01",
     title: "Qui fait quoi",
-    lede: "Cinq couches — un rôle chacune.",
+    lede: "Cinq boîtes — un rôle chacune.",
     body: (
-      <Bullets
-        items={[
-          "Domaine — règles commande (payer ? annuler ?). Pas de site ni de DB.",
-          "Cas d’usage — une action complète : créer, voir, lister, payer, annuler.",
-          "Port — contrat (« je stocke » / « je débite ») sans dire comment.",
-          "Adaptateur — mémoire, faux paiement, HTTP : la technique.",
-          "Composition — au démarrage : on branche les bons adaptateurs.",
+      <SlideBody
+        bullets={[
+          "Domaine — les règles (peut-on payer ?).",
+          "Cas d’usage — une action du bout en bout.",
+          "Ports — promesses sans dire « Postgres » ou « Stripe ».",
+          "Adaptateurs — la technique concrète.",
+          "Composition — on branche tout au démarrage.",
         ]}
+        figure={{
+          src: "/docs/cinq-boites.svg",
+          alt: "Cinq couches : domaine, cas d’usage, ports, adaptateurs, composition",
+          caption:
+            "« De haut en bas : d’abord les règles, puis les actions, les contrats, les outils techniques, et enfin qui branche quoi. »",
+        }}
       />
     ),
   },
   {
     kicker: "Livrable 02",
     title: "Le dessin du système",
-    lede: "Requête ↓ · dépendances → règles.",
+    lede: "Qui parle à qui — en une phrase par flèche.",
     body: (
       <SlideBody
         bullets={[
-          "Client — « payer » → id, centimes, clé anti-doublon.",
-          "Cas d’usage — lire, vérifier, débiter, sauver.",
-          "Domaine — statut et montant OK ? (pas que dans le HTML).",
-          "Contrats — stockage + paiement, pas Postgres/Stripe nommés.",
-          "Adaptateurs — mémoire + faux paiement en démo.",
+          "La boutique demande une action au moteur.",
+          "Le moteur vérifie les règles avant d’agir.",
+          "Il passe par le stockage et le paiement — sans les nommer dans le code métier.",
         ]}
         figure={{
           src: "/docs/hexagonal-overview.svg",
-          alt: "Vue hexagonale : vitrine, cas d’usage, domaine, adaptateurs, bootstrap",
+          alt: "Flux simplifié : boutique, cas d’usage, règles, stockage, paiement",
+          caption:
+            "« Le site parle au moteur ; le moteur respecte les règles et utilise le stockage et le paiement comme des services branchés. »",
         }}
       />
     ),
@@ -91,18 +112,19 @@ export const slides: DeckSlide[] = [
   {
     kicker: "Livrable 03",
     title: "Payer ORD-1042, 89,90 $",
-    lede: "Scénario PDF — 89,90 $ = 8 990 centimes.",
+    lede: "Cinq étapes — exemple du PDF (8 990 centimes).",
     body: (
       <SlideBody
         bullets={[
-          "Entrée — checkout ou API : ORD-1042, 89,90 $ (8 990 ¢).",
-          "Cas payOrder — get → assertPayable → charge → markPaid → save.",
-          "Ports — OrderRepository · PaymentGateway (pas Stripe dans l’app).",
-          "Sortie — PAID ou Result d’erreur ; refund si save échoue.",
+          "Charger la commande, vérifier qu’on peut payer.",
+          "Débiter, marquer payée, sauvegarder.",
+          "Si la sauvegarde échoue : rembourser et garder la commande en attente.",
         ]}
         figure={{
           src: "/docs/pay-order-sequence.svg",
-          alt: "Séquence payer ORD-1042 : payOrder, domaine, repository, gateway",
+          alt: "Étapes du paiement : charger, vérifier, débiter, marquer, sauver",
+          caption:
+            "« On lit la commande, on vérifie, on débite, on marque payé, on sauve. Si la sauvegarde plante, on annule le débit. »",
         }}
       />
     ),
@@ -110,7 +132,7 @@ export const slides: DeckSlide[] = [
   {
     kicker: "Livrable 04",
     title: "Les contrats",
-    lede: "Trois interfaces · « payer » ne voit pas Stripe.",
+    lede: "Trois promesses — le métier ne dit pas « Stripe ».",
     body: (
       <Bullets
         items={[
@@ -142,18 +164,18 @@ export const slides: DeckSlide[] = [
   {
     kicker: "Livrable 05 · vitrine",
     title: "De la boutique au module",
-    lede: "Même moteur que les tests.",
+    lede: "Même moteur que les tests Vitest.",
     body: (
       <SlideBody
         bullets={[
-          "Checkout — crée la commande depuis le panier.",
-          "Payer — montant + clé anti-doublon.",
-          "Mes commandes — lister / détail par statut.",
-          "Catalogue & recherche — vitrine seule (hors module).",
+          "Checkout et « mes commandes » appellent le même bootstrap.",
+          "Le catalogue et la recherche restent côté vitrine seule.",
         ]}
         figure={{
           src: "/docs/request-flow.svg",
-          alt: "Flux vitrine React vers bootstrap et adaptateurs mémoire ou Postgres",
+          alt: "De la vitrine React au moteur métier et aux adaptateurs",
+          caption:
+            "« La vitrine se branche une fois au démarrage, puis utilise le même moteur que les tests — mémoire et faux paiement en démo. »",
         }}
       />
     ),
@@ -178,18 +200,18 @@ export const slides: DeckSlide[] = [
   {
     kicker: "Livrable 07",
     title: "Changer sans tout casser",
-    lede: "Mémoire → Postgres · faux → vrai paiement.",
+    lede: "Même cerveau — on change seulement les branchements.",
     body: (
       <SlideBody
         bullets={[
-          "bootstrapFromEnv — ORDER_REPOSITORY · PAYMENT_GATEWAY.",
-          "Contrats identiques — signatures inchangées.",
-          "Domaine intact — pas de marque Postgres/Stripe.",
-          "behavior.spec inchangé — nouveaux constructeurs seulement.",
+          "Variables d’environnement choisissent mémoire ou Postgres, faux ou Stripe.",
+          "Le code des règles et des cas d’usage ne bouge pas.",
         ]}
         figure={{
           src: "/docs/adapter-swap.svg",
-          alt: "Changement d’adaptateur via variables d’environnement et bootstrap",
+          alt: "Même métier avec adaptateurs mémoire, Postgres, faux paiement ou Stripe",
+          caption:
+            "« On garde le même cerveau métier ; on branche soit la mémoire soit Postgres, soit le faux paiement soit Stripe. »",
         }}
       />
     ),

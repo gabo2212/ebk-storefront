@@ -1,48 +1,20 @@
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#f4f0e8', 'lineColor': '#2d4a3e'}}}%%
+%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '22px', 'fontFamily': 'sans-serif', 'primaryColor': '#ffffff', 'primaryTextColor': '#1a1a1a', 'primaryBorderColor': '#2d4a3e', 'lineColor': '#2d4a3e' }, 'flowchart': { 'nodeSpacing': 55, 'rankSpacing': 65, 'padding': 24 }}}%%
 flowchart LR
-  subgraph storefront["Vitrine — web/"]
-    CHK["CheckoutPage"]
-    ORD["OrdersPage · OrderDetailPage"]
-    SP["StoreProvider"]
-    CHK --> SP
-    ORD --> SP
-    SP --> CLIENT["getStoreApp()<br/>bootstrap()"]
-  end
+  VIT["🛒 Vitrine React<br/><i>checkout · mes commandes</i>"]
+  BR["🔌 Branchement<br/><i>bootstrap au démarrage</i>"]
+  MOTEUR["⚙️ Moteur métier<br/><i>mêmes actions que les tests</i>"]
+  CONTRAT["📝 Contrats<br/><i>je stocke · je débite</i>"]
+  TECH["🔧 Technique au choix<br/><i>mémoire + faux paiement en démo</i>"]
 
-  subgraph bootstrap["composition/bootstrap.ts"]
-    FN["create · get · list · pay · cancel"]
-    CLIENT --> FN
-  end
+  VIT --> BR --> MOTEUR --> CONTRAT --> TECH
 
-  subgraph usecases["Cas d'usage"]
-    C["createOrder"]
-    G["getOrder"]
-    L["listOrders"]
-    P["payOrder"]
-    X["cancelOrder"]
-    FN --> C & G & L & P & X
-  end
-
-  subgraph ports["ports.ts"]
-    OR["OrderRepository"]
-    PGW["PaymentGateway"]
-    OID["OrderIds"]
-  end
-
-  C --> OID & OR
-  G & L & X --> OR
-  P --> OR & PGW
-
-  subgraph impl["Implémentations (au choix)"]
-    direction TB
-    MEM["MemoryOrderRepository"]
-    POST["PostgresOrderRepository"]
-    FAKE["FakePaymentGateway"]
-    STR["StripePaymentGateway"]
-  end
-
-  OR --> MEM & POST
-  PGW --> FAKE & STR
-
-  NOTE["Démo navigateur : mémoire + fake · Env : postgres / stripe"]
-  impl -.-> NOTE
+  classDef a fill:#fff8ef,stroke:#8b6914,stroke-width:3px
+  classDef b fill:#fde8e8,stroke:#7c3d3d,stroke-width:2px
+  classDef c fill:#e8f0ec,stroke:#2d4a3e,stroke-width:3px
+  classDef d fill:#f4f0e8,stroke:#5c4d3c,stroke-width:2px
+  classDef e fill:#eef2ff,stroke:#3d4f7c,stroke-width:3px
+  class VIT a
+  class BR b
+  class MOTEUR c
+  class CONTRAT d
+  class TECH e
