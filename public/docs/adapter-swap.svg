@@ -1,54 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="swap-title">
-  <title id="swap-title">Même cerveau, deux branchements interchangeables</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="swap-title">
+  <title id="swap-title">Changer d'outil : seul le tableau de branchement change, les règles ne bougent pas</title>
   <defs>
+    <marker id="arrow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <path d="M0,0 L5,2.5 L0,5 Z" fill="#3d4f7c"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <path d="M0,0 L5,2.5 L0,5 Z" fill="#7c3d3d"/>
+    </marker>
     <style>
-      text { font-family: "Trebuchet MS", Verdana, Arial, sans-serif; fill: #1a1a1a; }
-      .title { font-size: 42px; font-weight: 700; }
-      .brain { font-size: 36px; font-weight: 700; }
-      .brain-sub { font-size: 24px; fill: #333; }
-      .switch-title { font-size: 30px; font-weight: 700; }
-      .opt { font-size: 26px; font-weight: 600; }
-      .opt-sub { font-size: 20px; fill: #555; }
+      text { font-family: "Trebuchet MS", Verdana, Arial, sans-serif; fill: #1a1a1a; text-anchor: middle; }
+      .big { font-size: 40px; font-weight: 700; }
+      .ok { font-size: 34px; font-weight: 700; fill: #2d6a3e; }
+      .mid { font-size: 30px; fill: #333; }
+      .grp { font-size: 36px; font-weight: 700; fill: #3d4f7c; }
+      .opt { font-size: 36px; font-weight: 700; }
+      .opt-sub { font-size: 30px; fill: #444; }
+      .todo { font-size: 28px; fill: #8a5a00; }
     </style>
   </defs>
   <rect width="1600" height="900" fill="#faf9f6"/>
-  <text x="800" y="72" text-anchor="middle" class="title">Changer la technique sans toucher au métier</text>
 
-  <!-- brain center -->
-  <rect x="480" y="140" width="640" height="280" rx="20" fill="#e8f0ec" stroke="#2d4a3e" stroke-width="6"/>
-  <text x="800" y="210" text-anchor="middle" class="brain">Même cerveau</text>
-  <text x="800" y="265" text-anchor="middle" class="brain-sub">Règles · actions · promesses de stockage et paiement</text>
-  <text x="800" y="310" text-anchor="middle" class="brain-sub">Ce code ne change pas quand on change d'outil</text>
-  <text x="800" y="375" text-anchor="middle" style="font-size:22px;fill:#2d6a3e;font-weight:600">On ne modifie pas le métier</text>
+  <!-- unchanged core -->
+  <rect x="400" y="24" width="800" height="190" rx="20" fill="#d4edda" stroke="#2d6a3e" stroke-width="8"/>
+  <text x="800" y="104" class="big">Règles + actions + promesses</text>
+  <text x="800" y="168" class="ok">ne changent pas</text>
 
-  <!-- connectors -->
-  <path d="M520 420 L520 480 L400 480 L400 520" fill="none" stroke="#3d4f7c" stroke-width="4"/>
-  <path d="M1080 420 L1080 480 L1200 480 L1200 520" fill="none" stroke="#3d4f7c" stroke-width="4"/>
-  <polygon points="395,520 405,512 405,528" fill="#3d4f7c"/>
-  <polygon points="1195,520 1205,512 1205,528" fill="#3d4f7c"/>
+  <!-- composition -->
+  <line x1="800" y1="290" x2="800" y2="236" stroke="#7c3d3d" stroke-width="9" marker-end="url(#arrow-red)"/>
+  <rect x="440" y="296" width="720" height="150" rx="18" fill="#fde8e8" stroke="#7c3d3d" stroke-width="6"/>
+  <text x="800" y="360" class="big" style="font-size:38px">Le tableau de branchement</text>
+  <text x="800" y="414" class="mid">bootstrap.ts : le seul fichier qui change</text>
 
-  <!-- Stockage switch -->
-  <rect x="80" y="520" width="640" height="300" rx="16" fill="#eef2ff" stroke="#3d4f7c" stroke-width="5"/>
-  <text x="400" y="580" text-anchor="middle" class="switch-title">Interrupteur · Stockage</text>
-  <rect x="120" y="620" width="260" height="150" rx="12" fill="#fff" stroke="#3d4f7c" stroke-width="3"/>
-  <text x="250" y="680" text-anchor="middle" class="opt">Mémoire</text>
-  <text x="250" y="720" text-anchor="middle" class="opt-sub">démo · tests</text>
-  <text x="400" y="700" text-anchor="middle" style="font-size:40px;fill:#3d4f7c">⇄</text>
-  <rect x="420" y="620" width="260" height="150" rx="12" fill="#fff" stroke="#3d4f7c" stroke-width="3"/>
-  <text x="550" y="680" text-anchor="middle" class="opt">Postgres</text>
-  <text x="550" y="720" text-anchor="middle" class="opt-sub">production</text>
+  <path d="M560 452 L560 486 L400 486 L400 506" fill="none" stroke="#7c3d3d" stroke-width="8" marker-end="url(#arrow-red)"/>
+  <path d="M1040 452 L1040 486 L1200 486 L1200 506" fill="none" stroke="#7c3d3d" stroke-width="8" marker-end="url(#arrow-red)"/>
 
-  <!-- Paiement switch -->
-  <rect x="880" y="520" width="640" height="300" rx="16" fill="#eef2ff" stroke="#3d4f7c" stroke-width="5"/>
-  <text x="1200" y="580" text-anchor="middle" class="switch-title">Interrupteur · Paiement</text>
-  <rect x="920" y="620" width="260" height="150" rx="12" fill="#fff" stroke="#3d4f7c" stroke-width="3"/>
-  <text x="1050" y="680" text-anchor="middle" class="opt">Faux paiement</text>
-  <text x="1050" y="720" text-anchor="middle" class="opt-sub">démo · tests</text>
-  <text x="1200" y="700" text-anchor="middle" style="font-size:40px;fill:#3d4f7c">⇄</text>
-  <rect x="1220" y="620" width="260" height="150" rx="12" fill="#fff" stroke="#3d4f7c" stroke-width="3"/>
-  <text x="1350" y="680" text-anchor="middle" class="opt">Stripe</text>
-  <text x="1350" y="720" text-anchor="middle" class="opt-sub">vrai argent</text>
+  <!-- stockage -->
+  <rect x="30" y="530" width="740" height="350" rx="18" fill="#eef2ff" stroke="#3d4f7c" stroke-width="6"/>
+  <text x="400" y="586" class="grp">Interrupteur : stockage</text>
+  <rect x="60" y="620" width="290" height="230" rx="14" fill="#fff" stroke="#3d4f7c" stroke-width="4"/>
+  <text x="205" y="700" class="opt">Mémoire</text>
+  <text x="205" y="750" class="opt-sub">démo, tests</text>
+  <line x1="358" y1="712" x2="418" y2="712" stroke="#3d4f7c" stroke-width="7" marker-end="url(#arrow)"/>
+  <line x1="442" y1="762" x2="382" y2="762" stroke="#3d4f7c" stroke-width="7" marker-end="url(#arrow)"/>
+  <rect x="450" y="620" width="290" height="230" rx="14" fill="#fff" stroke="#3d4f7c" stroke-width="4" stroke-dasharray="14 8"/>
+  <text x="595" y="690" class="opt">Postgres</text>
+  <text x="595" y="736" class="opt-sub">vraie base</text>
+  <text x="595" y="786" class="todo">prête, pas</text>
+  <text x="595" y="822" class="todo">encore branchée</text>
 
-  <text x="800" y="870" text-anchor="middle" style="font-size:24px;fill:#666">On choisit l'outil au branchement — pas dans les règles métier</text>
+  <!-- paiement -->
+  <rect x="830" y="530" width="740" height="350" rx="18" fill="#eef2ff" stroke="#3d4f7c" stroke-width="6"/>
+  <text x="1200" y="586" class="grp">Interrupteur : paiement</text>
+  <rect x="860" y="620" width="290" height="230" rx="14" fill="#fff" stroke="#3d4f7c" stroke-width="4"/>
+  <text x="1005" y="700" class="opt">Faux</text>
+  <text x="1005" y="750" class="opt-sub">démo, tests</text>
+  <line x1="1158" y1="712" x2="1218" y2="712" stroke="#3d4f7c" stroke-width="7" marker-end="url(#arrow)"/>
+  <line x1="1242" y1="762" x2="1182" y2="762" stroke="#3d4f7c" stroke-width="7" marker-end="url(#arrow)"/>
+  <rect x="1250" y="620" width="290" height="230" rx="14" fill="#fff" stroke="#3d4f7c" stroke-width="4" stroke-dasharray="14 8"/>
+  <text x="1395" y="690" class="opt">Stripe</text>
+  <text x="1395" y="736" class="opt-sub">vrai paiement</text>
+  <text x="1395" y="786" class="todo">prêt, pas</text>
+  <text x="1395" y="822" class="todo">encore branché</text>
 </svg>

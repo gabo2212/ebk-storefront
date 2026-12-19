@@ -8,13 +8,16 @@ Index principal : **[architecture.md](./architecture.md)** (légende code + scri
 
 **Source de vérité :** les SVG sous `public/docs/` (affiche 16:9, typographie large, maintenus à la main pour `/presentation`). Les fichiers `docs/diagrams/*.mmd` restent des brouillons / notes ; ne pas les régénérer par-dessus les SVG sans refaire le layout paysage.
 
-| Diagramme | Fichier | Script oral court |
-|-----------|---------|-------------------|
-| Les 5 boîtes | [`cinq-boites.mmd`](./diagrams/cinq-boites.mmd) | Règles → actions → contrats → technique → câblage. |
-| Qui parle à qui | [`hexagonal-overview.mmd`](./diagrams/hexagonal-overview.mmd) | Boutique → moteur → règles + stockage + paiement. |
-| Payer une commande | [`pay-order-sequence.mmd`](./diagrams/pay-order-sequence.mmd) | Lire, vérifier, débiter, marquer, sauver (rembourser si sauvegarde KO). |
-| Boutique → module | [`request-flow.mmd`](./diagrams/request-flow.mmd) | Vitrine branchée au même moteur que les tests. |
-| Changer la technique | [`adapter-swap.mmd`](./diagrams/adapter-swap.mmd) | Même métier ; mémoire/Postgres et faux/Stripe au choix. |
+| Diapo | SVG (`public/docs/`) | Script oral court |
+|-------|----------------------|-------------------|
+| 3 · Cinq rôles | `cinq-boites.svg` | Règles, actions, promesses, outils, tableau de branchement : un travail chacun. |
+| 4 · Qui a besoin de qui | `hexagonal-overview.svg` | Les outils pointent vers les promesses ; les règles n'ont besoin de personne. |
+| 6 · La vie d'une commande | `cycle-de-vie.svg` | On ne paie et on n'annule qu'une commande Créée ; annulée = figée ; état inventé refusé. |
+| 7 · Créer une commande | `request-flow.svg` | Page, action, règles, promesse de stockage, mémoire ; si une règle dit non, rien n'est sauvé. |
+| 9 · Payer ORD-1042 | `pay-order-sequence.svg` | Traduire, lire, vérifier, débiter, marquer payée, sauver. |
+| 14 · Changer d'outil | `adapter-swap.svg` | Seul `bootstrap.ts` change : mémoire/Postgres, faux paiement/Stripe. |
+
+Les fichiers `docs/diagrams/*.mmd` sont d'anciens brouillons ; les SVG font foi.
 
 ### Assets présentation
 

@@ -2,13 +2,14 @@
 
 Diagrammes **version présentation** : gros libellés en français, peu de boîtes, une idée par dessin. Le code réel reste dans `src/domain`, `src/application`, `src/adapters`, `src/composition`.
 
-| Fichier | À dire à l’oral (1–2 phrases) |
-|---------|-------------------------------|
-| [cinq-boites.mmd](./diagrams/cinq-boites.mmd) | « De haut en bas : d’abord les règles, puis les actions, les contrats, les outils techniques, et enfin qui branche quoi. » |
-| [hexagonal-overview.mmd](./diagrams/hexagonal-overview.mmd) | « Le site parle au moteur ; le moteur respecte les règles et utilise le stockage et le paiement comme des services branchés. » |
-| [pay-order-sequence.mmd](./diagrams/pay-order-sequence.mmd) | « On lit la commande, on vérifie, on débite, on marque payé, on sauve. Si la sauvegarde plante, on annule le débit. » |
-| [request-flow.mmd](./diagrams/request-flow.mmd) | « La vitrine se branche une fois au démarrage, puis utilise le même moteur que les tests — mémoire et faux paiement en démo. » |
-| [adapter-swap.mmd](./diagrams/adapter-swap.mmd) | « On garde le même cerveau métier ; on branche soit la mémoire soit Postgres, soit le faux paiement soit Stripe. » |
+| Diagramme | À dire à l’oral |
+|-----------|-----------------|
+| `cinq-boites.svg` | « Les règles disent oui ou non. Les actions déroulent une demande. Les promesses disent ce qu'il faut. Les outils le font. Le tableau de branchement choisit les outils. » |
+| `hexagonal-overview.svg` | « Les outils pointent vers les promesses, jamais l'inverse. On peut donc changer un outil sans toucher aux règles. » |
+| `cycle-de-vie.svg` | « On ne paie et on n'annule qu'une commande Créée. Une fois annulée, elle est figée. Un état inventé est refusé. » |
+| `request-flow.svg` | « La page prépare, l'action déroule, les règles vérifient, la mémoire range. » |
+| `pay-order-sequence.svg` | « On traduit le montant, on lit la commande, on vérifie, on débite, on marque payée, on sauve. » |
+| `adapter-swap.svg` | « On bascule deux interrupteurs. Les promesses restent les mêmes, donc les règles ne bougent pas. » |
 
 Exports SVG : [`public/docs/`](../public/docs/) — affichés sur `/presentation`.
 

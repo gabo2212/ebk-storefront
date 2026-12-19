@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="life-title">
+  <title id="life-title">La vie d'une commande : Créée, Payée, Expédiée, Livrée, ou Annulée</title>
+  <defs>
+    <marker id="arrow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <path d="M0,0 L5,2.5 L0,5 Z" fill="#2d4a3e"/>
+    </marker>
+    <marker id="arrow-grey" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <path d="M0,0 L5,2.5 L0,5 Z" fill="#8a8a8a"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <path d="M0,0 L5,2.5 L0,5 Z" fill="#8a2a2a"/>
+    </marker>
+    <style>
+      text { font-family: "Trebuchet MS", Verdana, Arial, sans-serif; fill: #1a1a1a; text-anchor: middle; }
+      .state { font-size: 50px; font-weight: 700; }
+      .code { font-size: 32px; fill: #555; font-family: "IBM Plex Mono", "DejaVu Sans Mono", monospace; }
+      .lbl { font-size: 38px; font-weight: 700; fill: #2d4a3e; }
+      .note { font-size: 36px; fill: #8a2a2a; }
+      .grey { font-size: 32px; fill: #666; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#faf9f6"/>
+
+  <!-- Créée -->
+  <rect x="30" y="140" width="310" height="200" rx="20" fill="#fff8ef" stroke="#8b6914" stroke-width="7"/>
+  <text x="185" y="232" class="state">Créée</text>
+  <text x="185" y="286" class="code">CREATED</text>
+
+  <line x1="346" y1="240" x2="414" y2="240" stroke="#2d4a3e" stroke-width="10" marker-end="url(#arrow)"/>
+  <text x="385" y="122" class="lbl">payer</text>
+
+  <!-- Payée -->
+  <rect x="430" y="140" width="310" height="200" rx="20" fill="#d4edda" stroke="#2d6a3e" stroke-width="7"/>
+  <text x="585" y="232" class="state">Payée</text>
+  <text x="585" y="286" class="code">PAID</text>
+
+  <line x1="746" y1="240" x2="814" y2="240" stroke="#8a8a8a" stroke-width="8" stroke-dasharray="14 10" marker-end="url(#arrow-grey)"/>
+
+  <!-- Expédiée -->
+  <rect x="830" y="140" width="310" height="200" rx="20" fill="#f2f2f2" stroke="#8a8a8a" stroke-width="5" stroke-dasharray="16 10"/>
+  <text x="985" y="232" class="state" style="fill:#555">Expédiée</text>
+  <text x="985" y="286" class="code">SHIPPED</text>
+
+  <line x1="1146" y1="240" x2="1214" y2="240" stroke="#8a8a8a" stroke-width="8" stroke-dasharray="14 10" marker-end="url(#arrow-grey)"/>
+
+  <!-- Livrée -->
+  <rect x="1230" y="140" width="340" height="200" rx="20" fill="#f2f2f2" stroke="#8a8a8a" stroke-width="5" stroke-dasharray="16 10"/>
+  <text x="1400" y="232" class="state" style="fill:#555">Livrée</text>
+  <text x="1400" y="286" class="code">DELIVERED</text>
+
+  <text x="1200" y="110" class="grey">prévus dans les règles, pas encore de bouton</text>
+
+  <!-- Payée : plus d'annulation -->
+  <text x="585" y="404" class="note">ne peut plus</text>
+  <text x="585" y="448" class="note">être annulée</text>
+
+  <!-- Créée -> Annulée -->
+  <line x1="185" y1="346" x2="185" y2="570" stroke="#8a2a2a" stroke-width="10" marker-end="url(#arrow-red)"/>
+  <text x="300" y="470" class="lbl" style="fill:#8a2a2a">annuler</text>
+
+  <!-- Annulée -->
+  <rect x="30" y="590" width="310" height="200" rx="20" fill="#fde8e8" stroke="#7c3d3d" stroke-width="7"/>
+  <text x="185" y="682" class="state">Annulée</text>
+  <text x="185" y="736" class="code">CANCELLED</text>
+
+  <text x="380" y="650" class="note" style="text-anchor:start;font-weight:700">figée :</text>
+  <text x="380" y="698" class="note" style="text-anchor:start">ni payer,</text>
+  <text x="380" y="746" class="note" style="text-anchor:start">ni modifier</text>
+
+  <!-- État inventé -->
+  <rect x="890" y="560" width="680" height="240" rx="20" fill="#ffffff" stroke="#8a2a2a" stroke-width="5" stroke-dasharray="12 8"/>
+  <text x="1230" y="650" class="state" style="font-size:46px">« EXPRESS » ?</text>
+  <text x="1230" y="710" class="note">Un état inventé</text>
+  <text x="1230" y="752" class="note">est refusé</text>
+</svg>

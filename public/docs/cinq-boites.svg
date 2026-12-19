@@ -1,72 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="cinq-title">
-  <title id="cinq-title">Les cinq boîtes de l'architecture</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="cinq-title">
+  <title id="cinq-title">Les cinq rôles du moteur : règles, actions, promesses, outils, tableau de branchement</title>
   <defs>
-    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
-      <path d="M0,0 L10,5 L0,10 Z" fill="#5c4d3c"/>
-    </marker>
     <style>
       text { font-family: "Trebuchet MS", Verdana, Arial, sans-serif; fill: #1a1a1a; }
-      .title { font-size: 42px; font-weight: 700; }
-      .num { font-size: 36px; font-weight: 700; }
-      .name { font-size: 30px; font-weight: 700; }
-      .hint { font-size: 22px; fill: #444; }
+      .head { font-size: 32px; font-weight: 700; fill: #666; letter-spacing: 1px; }
+      .name { font-size: 46px; font-weight: 700; }
+      .tech { font-size: 30px; font-style: italic; fill: #555; }
+      .job { font-size: 38px; }
+      .ban { font-size: 34px; fill: #8a2a2a; }
     </style>
   </defs>
   <rect width="1600" height="900" fill="#faf9f6"/>
-  <text x="800" y="76" text-anchor="middle" class="title">Cinq boîtes — un rôle chacune</text>
-  <text x="800" y="124" text-anchor="middle" class="hint">De haut en bas dans le code · de gauche à droite pour la diapo</text>
 
-  <g transform="translate(56, 200)">
-    <!-- 1 Domaine -->
-    <rect x="0" y="0" width="272" height="420" rx="14" fill="#f4f0e8" stroke="#5c4d3c" stroke-width="5"/>
-    <text x="136" y="56" text-anchor="middle" class="num">1</text>
-    <text x="136" y="108" text-anchor="middle" class="name">Domaine</text>
-    <text x="136" y="168" text-anchor="middle" class="hint">Les règles</text>
-    <text x="136" y="220" text-anchor="middle" class="hint">Payer ?</text>
-    <text x="136" y="264" text-anchor="middle" class="hint">Annuler ?</text>
+  <text x="50" y="66" class="head">RÔLE</text>
+  <text x="620" y="66" class="head">SON TRAVAIL</text>
+  <text x="1180" y="66" class="head">NE CONNAÎT PAS</text>
 
-    <line x1="280" y1="210" x2="300" y2="210" stroke="#5c4d3c" stroke-width="4" marker-end="url(#arrow)"/>
-
-    <!-- 2 Cas d'usage -->
-    <rect x="304" y="0" width="272" height="420" rx="14" fill="#e8f0ec" stroke="#2d4a3e" stroke-width="5"/>
-    <text x="440" y="56" text-anchor="middle" class="num">2</text>
-    <text x="440" y="108" text-anchor="middle" class="name">Cas d'usage</text>
-    <text x="440" y="168" text-anchor="middle" class="hint">Une action</text>
-    <text x="440" y="212" text-anchor="middle" class="hint">complète</text>
-    <text x="440" y="264" text-anchor="middle" class="hint">Créer · payer</text>
-
-    <line x1="584" y1="210" x2="604" y2="210" stroke="#5c4d3c" stroke-width="4" marker-end="url(#arrow)"/>
-
-    <!-- 3 Ports -->
-    <rect x="608" y="0" width="272" height="420" rx="14" fill="#fff8ef" stroke="#8b6914" stroke-width="4"/>
-    <text x="744" y="56" text-anchor="middle" class="num">3</text>
-    <text x="744" y="108" text-anchor="middle" class="name">Ports</text>
-    <text x="744" y="160" text-anchor="middle" class="hint">Les promesses</text>
-    <text x="744" y="212" text-anchor="middle" class="hint">Je stocke</text>
-    <text x="744" y="256" text-anchor="middle" class="hint">Je débite</text>
-    <text x="744" y="320" text-anchor="middle" style="font-size:18px;fill:#666">(sans dire Postgres)</text>
-
-    <line x1="888" y1="210" x2="908" y2="210" stroke="#5c4d3c" stroke-width="4" marker-end="url(#arrow)"/>
-
-    <!-- 4 Adaptateurs -->
-    <rect x="912" y="0" width="272" height="420" rx="14" fill="#eef2ff" stroke="#3d4f7c" stroke-width="4"/>
-    <text x="1048" y="56" text-anchor="middle" class="num">4</text>
-    <text x="1048" y="108" text-anchor="middle" class="name">Adaptateurs</text>
-    <text x="1048" y="168" text-anchor="middle" class="hint">La technique</text>
-    <text x="1048" y="220" text-anchor="middle" class="hint">Mémoire · HTTP</text>
-    <text x="1048" y="264" text-anchor="middle" class="hint">Stripe…</text>
-
-    <line x1="1192" y1="210" x2="1212" y2="210" stroke="#5c4d3c" stroke-width="4" marker-end="url(#arrow)"/>
-
-    <!-- 5 Composition -->
-    <rect x="1216" y="0" width="272" height="420" rx="14" fill="#fde8e8" stroke="#7c3d3d" stroke-width="4"/>
-    <text x="1352" y="56" text-anchor="middle" class="num">5</text>
-    <text x="1352" y="108" text-anchor="middle" class="name">Composition</text>
-    <text x="1352" y="168" text-anchor="middle" class="hint">Le câblage</text>
-    <text x="1352" y="220" text-anchor="middle" class="hint">On branche</text>
-    <text x="1352" y="264" text-anchor="middle" class="hint">au démarrage</text>
+  <g transform="translate(20, 100)">
+    <rect x="0" y="0" width="1560" height="148" rx="16" fill="#f4f0e8" stroke="#5c4d3c" stroke-width="6"/>
+    <text x="30" y="70" class="name">Les règles</text>
+    <text x="30" y="116" class="tech">(domaine)</text>
+    <text x="600" y="66" class="job">Dire oui ou non :</text>
+    <text x="600" y="114" class="job">payer ? annuler ?</text>
+    <text x="1160" y="90" class="ban">le site, la base</text>
   </g>
 
-  <text x="800" y="780" text-anchor="middle" style="font-size:26px;fill:#555">Le métier au centre ne connaît pas les outils concrets</text>
+  <g transform="translate(20, 258)">
+    <rect x="0" y="0" width="1560" height="148" rx="16" fill="#e8f0ec" stroke="#2d4a3e" stroke-width="6"/>
+    <text x="30" y="70" class="name">Les actions</text>
+    <text x="30" y="116" class="tech">(cas d'usage)</text>
+    <text x="600" y="66" class="job">Dérouler une demande</text>
+    <text x="600" y="114" class="job">du début à la fin</text>
+    <text x="1160" y="90" class="ban">l'outil réel derrière</text>
+  </g>
+
+  <g transform="translate(20, 416)">
+    <rect x="0" y="0" width="1560" height="148" rx="16" fill="#fff8ef" stroke="#8b6914" stroke-width="6"/>
+    <text x="30" y="70" class="name">Les promesses</text>
+    <text x="30" y="116" class="tech">(ports)</text>
+    <text x="600" y="66" class="job">Dire ce qu'il faut :</text>
+    <text x="600" y="114" class="job">stocker, débiter</text>
+    <text x="1160" y="90" class="ban">quel outil sera utilisé</text>
+  </g>
+
+  <g transform="translate(20, 574)">
+    <rect x="0" y="0" width="1560" height="148" rx="16" fill="#eef2ff" stroke="#3d4f7c" stroke-width="6"/>
+    <text x="30" y="70" class="name">Les outils</text>
+    <text x="30" y="116" class="tech">(adaptateurs)</text>
+    <text x="600" y="66" class="job">Faire le vrai travail :</text>
+    <text x="600" y="114" class="job">mémoire, faux paiement</text>
+    <text x="1160" y="90" class="ban">qui a le droit de payer</text>
+  </g>
+
+  <g transform="translate(20, 732)">
+    <rect x="0" y="0" width="1560" height="148" rx="16" fill="#fde8e8" stroke="#7c3d3d" stroke-width="6"/>
+    <text x="30" y="56" class="name" style="font-size:42px">Le tableau de</text>
+    <text x="30" y="102" class="name" style="font-size:42px">branchement</text>
+    <text x="300" y="102" class="tech">(composition)</text>
+    <text x="600" y="66" class="job">Choisir les outils</text>
+    <text x="600" y="114" class="job">au démarrage</text>
+    <text x="1160" y="90" class="ban">le détail des règles</text>
+  </g>
 </svg>
