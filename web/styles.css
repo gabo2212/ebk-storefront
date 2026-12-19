@@ -1494,13 +1494,11 @@ body.deck-mode .store-footer {
   cursor: not-allowed;
 }
 
-.known-pipeline,
-.you-may-also-like {
+.known-pipeline {
   margin-top: 48px;
 }
 
-.known-pipeline h2,
-.you-may-also-like h2 {
+.known-pipeline h2 {
   font-family: var(--display);
   font-size: 1.35rem;
   margin-bottom: 16px;
@@ -1517,7 +1515,7 @@ body.deck-mode .store-footer {
 }
 
 @media (max-width: 768px) {
-  .you-may-also-like {
+  .known-pipeline {
     margin-top: 36px;
   }
 
