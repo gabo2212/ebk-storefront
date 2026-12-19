@@ -62,46 +62,31 @@ export const slides: DeckSlide[] = [
   {
     kicker: "Présentation du TP",
     title: "AMAGOON",
-    lede: "Une fausse boutique en ligne, façon Amazon pour rire. Derrière, un vrai petit moteur qui gère les commandes.",
+    lede: "Une fausse boutique en ligne, façon Amazon pour rire. La vitrine, c'est ce qu'on voit\u00A0; le moteur, c'est ce qui décide.",
     body: (
       <>
-        <Bullets
-          items={[
-            "Le client choisit des produits, remplit son panier et paie.",
-            "Le sujet du TP : comment ce moteur est rangé à l'intérieur.",
-            "Le but : des règles bien protégées, et une technique qu'on peut changer sans tout casser.",
-          ]}
+        <Split
+          left={{
+            title: "La vitrine",
+            items: [
+              `Le catalogue : ${catalog.length} produits.`,
+              "La recherche et les fiches produit.",
+              "Le panier, gardé dans l'onglet du navigateur.",
+            ],
+          }}
+          right={{
+            title: "Le moteur",
+            items: [
+              "Créer, consulter, lister par état, payer et annuler une commande.",
+              "Le sujet du TP : comment ce moteur est rangé à l'intérieur.",
+              "Des règles bien protégées, et une technique qu'on peut changer sans tout casser.",
+            ],
+          }}
         />
         <p className="deck-foot">
           En ligne : <span className="deck-url">ebk-storefront.vercel.app</span>
         </p>
       </>
-    ),
-  },
-  {
-    kicker: "Le système",
-    title: "Deux parties : la vitrine et le moteur",
-    lede: "La vitrine, c'est ce qu'on voit. Le moteur, c'est ce qui décide.",
-    body: (
-      <Split
-        left={{
-          title: "La vitrine",
-          items: [
-            `Le catalogue : ${catalog.length} produits.`,
-            "La recherche et les fiches produit.",
-            "Le panier, gardé dans l'onglet du navigateur.",
-          ],
-        }}
-        right={{
-          title: "Le moteur",
-          items: [
-            "Créer une commande.",
-            "La consulter, ou lister par état.",
-            "La payer.",
-            "L'annuler.",
-          ],
-        }}
-      />
     ),
   },
   {
@@ -130,24 +115,8 @@ export const slides: DeckSlide[] = [
   },
   {
     kicker: "Les commandes",
-    title: "Une commande, c'est quoi ?",
-    lede: "Une fiche avec un numéro, des produits et un état.",
-    body: (
-      <Bullets
-        items={[
-          "Un numéro donné automatiquement : ORD-1001, ORD-1002…",
-          "Des produits : lequel, combien, à quel prix.",
-          "Les prix sont gardés en centimes : 89,90 $ devient 8 990. Aucune erreur d'arrondi.",
-          "Un état, qui dit où elle en est.",
-          "Une fois payée : un reçu, avec la référence du paiement et sa clé.",
-        ]}
-      />
-    ),
-  },
-  {
-    kicker: "Les commandes",
-    title: "La vie d'une commande",
-    lede: "Cinq états possibles. Les règles décident qui a le droit de passer où.",
+    title: "Une commande et sa vie",
+    lede: "Un numéro auto (ORD-1001…), des prix en centimes (89,90 $ → 8 990, sans arrondi), un reçu, et cinq états contrôlés par les règles.",
     body: (
       <DeckFigure
         src="/docs/cycle-de-vie.svg"
@@ -157,45 +126,15 @@ export const slides: DeckSlide[] = [
     ),
   },
   {
-    kicker: "Le trajet d'une demande · livrable 2",
-    title: "Créer une commande, étape par étape",
-    lede: "Le client clique sur « payer ». Voici le chemin de sa demande.",
+    kicker: "Le trajet d'une demande · livrables 2 & 3",
+    title: "Créer une commande et traduire entrée / sortie",
+    lede: "À l'entrée, orderHttp.ts traduit (« 89,90 $ » → 8 990 centimes, « 1 » → 1) ; à la sortie : état, introuvable ou refus. La boutique appelle les actions directement.",
     body: (
       <DeckFigure
         src="/docs/request-flow.svg"
         alt="Page Paiement, action créer, règles, promesse de stockage, mémoire ; si une règle dit non, rien n'est sauvé"
         caption="« La page prépare, l'action déroule, les règles vérifient, la mémoire range. »"
       />
-    ),
-  },
-  {
-    kicker: "Le trajet d'une demande · livrable 3",
-    title: "Traduire à l'entrée et à la sortie",
-    lede: "Une porte d'entrée web met la demande au bon format, puis traduit la réponse.",
-    body: (
-      <>
-        <Split
-          left={{
-            title: "À l'entrée",
-            items: [
-              "« 89,90 $ » devient 8 990 centimes.",
-              "Le texte « 1 » devient le nombre 1.",
-              "Demande illisible : refusée tout de suite.",
-            ],
-          }}
-          right={{
-            title: "À la sortie",
-            items: [
-              "Tout va bien : la commande, avec son nouvel état.",
-              "Introuvable : « la commande est introuvable ».",
-              "Règle non respectée : un refus, avec la raison.",
-            ],
-          }}
-        />
-        <p className="deck-foot">
-          Cette porte, c'est le fichier orderHttp.ts. La boutique, elle, appelle les actions directement.
-        </p>
-      </>
     ),
   },
   {
@@ -211,63 +150,54 @@ export const slides: DeckSlide[] = [
     ),
   },
   {
-    kicker: "Le paiement",
-    title: "Jamais deux débits",
-    lede: "Chaque paiement porte une clé unique, comme un numéro de ticket (la « clé d'idempotence »).",
-    body: (
-      <Bullets
-        items={[
-          "La boutique crée une clé neuve à chaque clic sur « payer ».",
-          "Même clé, commande déjà payée : on renvoie la commande telle quelle. Pas de second débit.",
-          "Le faux service de paiement reconnaît aussi la clé : un seul débit enregistré.",
-          "Avec un vrai service comme Stripe, on lui passera la même clé : il refusera de débiter deux fois.",
-        ]}
-      />
-    ),
-  },
-  {
     kicker: "Le paiement · livrable 3",
-    title: "Quand quelque chose tombe en panne",
-    lede: "Le client reçoit toujours un message clair. Une commande n'est jamais à moitié payée.",
+    title: "Jamais deux débits, même en cas de panne",
+    lede: "Une clé unique (idempotence) évite les doubles débits, et une commande n'est jamais à moitié payée.",
     body: (
-      <Bullets
-        items={[
-          "Le paiement ne répond pas : rien n'est débité, la commande reste Créée.",
-          "Le débit passe mais la sauvegarde plante : on rembourse tout de suite, la commande reste Créée.",
-          "Le remboursement plante aussi : message « vérifier avant de réessayer », pour ne pas débiter deux fois.",
-          "Le stockage ne répond pas : le client reçoit une erreur propre, rien ne casse.",
-        ]}
+      <Split
+        left={{
+          title: "Jamais deux débits",
+          items: [
+            "La boutique crée une clé neuve à chaque clic sur « payer ».",
+            "Même clé, commande déjà payée : on renvoie la commande telle quelle, sans second débit.",
+            "Le faux service de paiement (et un vrai comme Stripe) reconnaît la clé : un seul débit.",
+          ],
+        }}
+        right={{
+          title: "En cas de panne",
+          items: [
+            "Paiement ne répond pas : rien n'est débité, la commande reste Créée.",
+            "Débit OK mais sauvegarde plante : on rembourse tout de suite, elle reste Créée.",
+            "Remboursement plante aussi : « vérifier avant de réessayer ». Stockage HS : erreur propre.",
+          ],
+        }}
       />
     ),
   },
   {
-    kicker: "Le site et le moteur · livrable 5",
-    title: "Comment le site parle au moteur",
-    lede: "Le moteur est branché une seule fois, au démarrage. Ensuite, chaque page appelle une action.",
+    kicker: "Le site et les promesses · livrables 4 & 5",
+    title: "Le site, le moteur et ses promesses",
+    lede: "Branché une seule fois au démarrage. Le moteur dit de quoi il a besoin (les «\u00A0ports\u00A0»), jamais avec quel outil.",
     body: (
-      <Bullets
-        items={[
-          "Page Paiement : « créer », puis tout de suite « payer ».",
-          "Mes commandes : « lister », avec un filtre par état.",
-          "Détail d'une commande : « consulter ». Les boutons payer et annuler n'apparaissent que si elle est encore Créée.",
-          "C'est exactement le même moteur que dans les tests.",
-          "En démo, tout vit dans le navigateur : recharger la page efface les commandes.",
-        ]}
-      />
-    ),
-  },
-  {
-    kicker: "Les promesses · livrable 4",
-    title: "Les promesses du moteur",
-    lede: "Le moteur dit de quoi il a besoin, jamais avec quel outil. Dans le TP, une promesse s'appelle un « port ».",
-    body: (
-      <Bullets
-        items={[
-          "Stockage : lire, sauver, lister des commandes. (OrderRepository)",
-          "Paiement : débiter, rembourser. (PaymentGateway)",
-          "Numéros : donner le prochain numéro. (OrderIds)",
-          "L'action « payer » demande « un service de paiement », pas « Stripe ». C'est pour ça qu'on peut changer d'outil.",
-        ]}
+      <Split
+        left={{
+          title: "Le site parle au moteur",
+          items: [
+            "Paiement : « créer », puis tout de suite « payer ».",
+            "Mes commandes : « lister », avec un filtre par état.",
+            "Détail : « consulter » ; payer et annuler seulement si Créée.",
+            "Même moteur que les tests (en mémoire dans le navigateur).",
+          ],
+        }}
+        right={{
+          title: "Les promesses (ports)",
+          items: [
+            "Stockage : lire, sauver, lister. (OrderRepository)",
+            "Paiement : débiter, rembourser. (PaymentGateway)",
+            "Numéros : donner le prochain numéro. (OrderIds)",
+            "« Payer » demande un service de paiement, pas « Stripe ».",
+          ],
+        }}
       />
     ),
   },
