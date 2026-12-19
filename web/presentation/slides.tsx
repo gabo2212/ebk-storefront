@@ -5,7 +5,8 @@ export type DeckSlide = {
   kicker?: string;
   title: string;
   lede?: string;
-  body: ReactNode;
+  variant?: "cover";
+  body?: ReactNode;
 };
 
 function Bullets({ items }: { items: ReactNode[] }) {
@@ -62,31 +63,49 @@ export const slides: DeckSlide[] = [
   {
     kicker: "Présentation du TP",
     title: "AMAGOON",
-    lede: "Une fausse boutique en ligne, façon Amazon pour rire. La vitrine, c'est ce qu'on voit\u00A0; le moteur, c'est ce qui décide.",
+    lede: "Une boutique en ligne de démo et son moteur de commandes en architecture hexagonale.",
+    variant: "cover",
     body: (
-      <>
-        <Split
-          left={{
-            title: "La vitrine",
-            items: [
-              `Le catalogue : ${catalog.length} produits.`,
-              "La recherche et les fiches produit.",
-              "Le panier, gardé dans l'onglet du navigateur.",
-            ],
-          }}
-          right={{
-            title: "Le moteur",
-            items: [
-              "Créer, consulter, lister par état, payer et annuler une commande.",
-              "Le sujet du TP : comment ce moteur est rangé à l'intérieur.",
-              "Des règles bien protégées, et une technique qu'on peut changer sans tout casser.",
-            ],
-          }}
-        />
-        <p className="deck-foot">
-          En ligne : <span className="deck-url">ebk-storefront.vercel.app</span>
-        </p>
-      </>
+      <p className="deck-foot">
+        En ligne : <span className="deck-url">ebk-storefront.vercel.app</span>
+      </p>
+    ),
+  },
+  {
+    kicker: "Le système",
+    title: "La vitrine et le moteur",
+    lede: "La vitrine, c'est ce qu'on voit\u00A0; le moteur, c'est ce qui décide.",
+    body: (
+      <Split
+        left={{
+          title: "La vitrine",
+          items: [
+            `Le catalogue : ${catalog.length} produits.`,
+            "La recherche et les fiches produit.",
+            "Le panier, gardé dans l'onglet du navigateur.",
+          ],
+        }}
+        right={{
+          title: "Le moteur",
+          items: [
+            "Créer, consulter, lister par état, payer et annuler une commande.",
+            "Le sujet du TP : comment ce moteur est rangé à l'intérieur.",
+            "Des règles bien protégées, et une technique qu'on peut changer sans tout casser.",
+          ],
+        }}
+      />
+    ),
+  },
+  {
+    kicker: "La stack",
+    title: "Stack technique",
+    lede: "Cinq briques : React + Vite, moteur TypeScript pur, adaptateurs mémoire/simulés, Vercel.",
+    body: (
+      <DeckFigure
+        src="/docs/tech-stack.svg"
+        alt="Stack technique : Vercel sert React 19 et Vite 6 avec React Router 7 ; la vitrine appelle le moteur TypeScript 5 pur testé avec Vitest 3 ; adaptateurs MemoryOrderRepository (PostgresOrderRepository en stub) et FakePaymentGateway (StripePaymentGateway en stub)"
+        caption="« En démo : stockage mémoire et faux paiement. Postgres et Stripe ont déjà leur adaptateur prêt, mais pas encore branché. »"
+      />
     ),
   },
   {
@@ -160,7 +179,7 @@ export const slides: DeckSlide[] = [
           items: [
             "La boutique crée une clé neuve à chaque clic sur « payer ».",
             "Même clé, commande déjà payée : on renvoie la commande telle quelle, sans second débit.",
-            "Le faux service de paiement (et un vrai comme Stripe) reconnaît la clé : un seul débit.",
+            "Le service de paiement reconnaît la clé : un seul débit.",
           ],
         }}
         right={{
@@ -186,7 +205,7 @@ export const slides: DeckSlide[] = [
             "Paiement : « créer », puis tout de suite « payer ».",
             "Mes commandes : « lister », avec un filtre par état.",
             "Détail : « consulter » ; payer et annuler seulement si Créée.",
-            "Même moteur que les tests (en mémoire dans le navigateur).",
+            "Même moteur partagé entre la boutique et les tests.",
           ],
         }}
         right={{
@@ -224,7 +243,7 @@ export const slides: DeckSlide[] = [
           "Paiement : commande annulée ou déjà payée : refusé. Même clé deux fois : un seul débit.",
           "Pannes : un faux stockage plante exprès, et le moteur répond proprement.",
           "Frontières : le code des règles et des actions ne cite jamais le site, Postgres ou Stripe.",
-          "Vrai Postgres plus tard : on garde ces tests, on en ajoute sur une vraie base.",
+          "Base réelle plus tard : ces 21 tests restent, on ajoute des tests d'intégration.",
         ]}
       />
     ),

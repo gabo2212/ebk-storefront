@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="stack-title">
+  <title id="stack-title">Stack technique AMAGOON : Vercel, React et Vite, moteur TypeScript, mémoire ou Postgres stub, faux paiement ou Stripe stub</title>
+  <defs>
+    <marker id="arrow-dark" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#3d4f7c"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#2d4a3e"/>
+    </marker>
+    <style>
+      text { font-family: "Trebuchet MS", Verdana, Arial, sans-serif; fill: #1a1a1a; }
+      .kicker { font-size: 22px; font-weight: 700; letter-spacing: 1.5px; fill: #475569; }
+      .title { font-size: 36px; font-weight: 700; }
+      .pkg { font-size: 28px; font-weight: 700; fill: #1e293b; }
+      .sub { font-size: 24px; fill: #444; }
+      .edge { font-size: 22px; font-weight: 700; fill: #2d4a3e; text-anchor: middle; }
+      .pill-live { font-size: 24px; font-weight: 700; fill: #1f4d36; }
+      .pill-stub { font-size: 24px; font-weight: 700; fill: #8a5a00; }
+      .pill-sub { font-size: 22px; fill: #444; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#faf9f6"/>
+
+  <!-- 1. Déploiement (Vercel) -->
+  <rect x="60" y="30" width="1480" height="130" rx="18" fill="#eef2f6" stroke="#334155" stroke-width="6"/>
+  <text x="96" y="74" class="kicker">DÉPLOIEMENT</text>
+  <text x="96" y="126" class="title">Vercel</text>
+  <text x="340" y="92" class="pkg">Build statique Vite (npm run build → dist/)</text>
+  <text x="340" y="132" class="sub">vercel.json · réécriture SPA /(.*) → /index.html · aucun serveur backend hébergé</text>
+
+  <!-- Arrow: Vercel -> Frontend -->
+  <line x1="395" y1="162" x2="395" y2="214" stroke="#334155" stroke-width="8" marker-end="url(#arrow-dark)"/>
+  <text x="530" y="198" class="edge" style="fill:#334155">sert l'app</text>
+
+  <!-- 2. Frontend (Vitrine) -->
+  <rect x="60" y="226" width="670" height="236" rx="18" fill="#eef2ff" stroke="#3d4f7c" stroke-width="6"/>
+  <text x="96" y="272" class="kicker" style="fill:#3d4f7c">FRONTEND · VITRINE</text>
+  <text x="96" y="324" class="title">React 19 + Vite 6</text>
+  <text x="96" y="374" class="pkg">react · react-dom · react-router-dom 7</text>
+  <text x="96" y="422" class="sub">Boutique, panier et présentation (web/)</text>
+
+  <!-- Arrow: Frontend -> Moteur -->
+  <line x1="734" y1="344" x2="854" y2="344" stroke="#3d4f7c" stroke-width="9" marker-end="url(#arrow-blue)"/>
+  <text x="794" y="314" class="edge" style="fill:#3d4f7c">appelle</text>
+
+  <!-- 3. Moteur (Backend / Cœur) -->
+  <rect x="870" y="226" width="670" height="236" rx="18" fill="#e8f0ec" stroke="#2d4a3e" stroke-width="6"/>
+  <text x="906" y="272" class="kicker" style="fill:#2d4a3e">MOTEUR · LOGIQUE MÉTIER</text>
+  <text x="906" y="324" class="title">TypeScript 5 pur</text>
+  <text x="906" y="374" class="pkg">src/ · bootstrap.ts · zéro framework</text>
+  <text x="906" y="422" class="sub">Règles, actions, ports · tests Vitest 3</text>
+
+  <!-- Arrows: Moteur -> Database & Payment -->
+  <path d="M1050 464 L1050 518 L415 518 L415 562" fill="none" stroke="#2d4a3e" stroke-width="8" marker-end="url(#arrow-green)"/>
+  <rect x="570" y="496" width="280" height="38" rx="8" fill="#faf9f6"/>
+  <text x="710" y="523" class="edge">port OrderRepository</text>
+
+  <line x1="1205" y1="464" x2="1205" y2="562" stroke="#2d4a3e" stroke-width="8" marker-end="url(#arrow-green)"/>
+  <rect x="1220" y="496" width="280" height="38" rx="8" fill="#faf9f6"/>
+  <text x="1360" y="523" class="edge">port PaymentGateway</text>
+
+  <!-- 4. Base de données -->
+  <rect x="60" y="576" width="710" height="292" rx="18" fill="#fff8ef" stroke="#8b6914" stroke-width="6"/>
+  <text x="96" y="622" class="kicker" style="fill:#8b6914">BASE DE DONNÉES</text>
+  <text x="96" y="666" class="title">Adaptateur de stockage</text>
+
+  <rect x="96" y="688" width="638" height="72" rx="12" fill="#e8f5e9" stroke="#2d6a3e" stroke-width="4"/>
+  <text x="120" y="732" class="pill-live">Démo : MemoryOrderRepository</text>
+  <text x="530" y="732" class="pill-sub">(mémoire)</text>
+
+  <rect x="96" y="776" width="638" height="72" rx="12" fill="#fff" stroke="#8b6914" stroke-width="4" stroke-dasharray="12 8"/>
+  <text x="120" y="820" class="pill-stub">Stub : PostgresOrderRepository</text>
+  <text x="512" y="820" class="pill-sub">(pas branché)</text>
+
+  <!-- 5. Adaptateur paiement -->
+  <rect x="830" y="576" width="710" height="292" rx="18" fill="#fde8e8" stroke="#7c3d3d" stroke-width="6"/>
+  <text x="866" y="622" class="kicker" style="fill:#7c3d3d">PAIEMENT</text>
+  <text x="866" y="666" class="title">Adaptateur de paiement</text>
+
+  <rect x="866" y="688" width="638" height="72" rx="12" fill="#e8f5e9" stroke="#2d6a3e" stroke-width="4"/>
+  <text x="890" y="732" class="pill-live">Démo : FakePaymentGateway</text>
+  <text x="1285" y="732" class="pill-sub">(simulé)</text>
+
+  <rect x="866" y="776" width="638" height="72" rx="12" fill="#fff" stroke="#7c3d3d" stroke-width="4" stroke-dasharray="12 8"/>
+  <text x="890" y="820" class="pill-stub">Stub : StripePaymentGateway</text>
+  <text x="1272" y="820" class="pill-sub">(pas branché)</text>
+</svg>

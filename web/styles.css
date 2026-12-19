@@ -1963,6 +1963,34 @@ body.deck-mode .store-footer {
   width: 100%;
 }
 
+.deck-slide-cover {
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(12px, 2.2vh, 28px);
+}
+
+.deck-slide-cover .deck-title {
+  font-size: clamp(3.4rem, min(9vw, 15vh), 7.8rem);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.deck-slide-cover .deck-lede {
+  font-size: clamp(1.35rem, min(2.6vw, 4.2vh), 2.5rem);
+  max-width: 44ch;
+  margin: 0;
+}
+
+.deck-slide-cover .deck-body {
+  flex: 0 0 auto;
+  margin-top: clamp(12px, 2.4vh, 28px);
+}
+
+.deck-slide-cover .deck-foot {
+  margin: 0;
+  font-size: clamp(1rem, min(1.5vw, 2.4vh), 1.35rem);
+}
+
 .deck-kicker {
   font-family: var(--mono);
   text-transform: uppercase;

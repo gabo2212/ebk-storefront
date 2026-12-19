@@ -65,7 +65,11 @@ export function PresentationDeck() {
           {String(index + 1).padStart(2, "0")} / {String(slideCount).padStart(2, "0")}
         </p>
       </header>
-      <article className="deck-slide" aria-labelledby="deck-title" aria-describedby="deck-lede">
+      <article
+        className={slide.variant === "cover" ? "deck-slide deck-slide-cover" : "deck-slide"}
+        aria-labelledby="deck-title"
+        aria-describedby={slide.lede ? "deck-lede" : undefined}
+      >
         {slide.kicker ? <p className="deck-kicker">{slide.kicker}</p> : null}
         <h1 id="deck-title" className="deck-title">
           {slide.title}
@@ -75,7 +79,7 @@ export function PresentationDeck() {
             {slide.lede}
           </p>
         ) : null}
-        <div className="deck-body">{slide.body}</div>
+        {slide.body ? <div className="deck-body">{slide.body}</div> : null}
       </article>
       <footer className="deck-footer">
         <div

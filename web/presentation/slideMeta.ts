@@ -3,14 +3,15 @@ import { slides } from "./slides";
 /** Index pour les redirections /carte, /diagramme, … vers `/presentation?slide=`. */
 export const livrableSlideIndex = {
   cover: 0,
-  carte: 1,
-  diagramme: 2,
-  parcours: 5,
-  contrats: 7,
-  module: 7,
-  remplacement: 8,
-  tests: 9,
-  presentation: 10,
+  stack: 2,
+  carte: 3,
+  diagramme: 4,
+  parcours: 7,
+  contrats: 9,
+  module: 9,
+  remplacement: 10,
+  tests: 11,
+  presentation: 12,
 } as const;
 
 export const slideCount = slides.length;
