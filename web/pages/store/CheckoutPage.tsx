@@ -14,7 +14,7 @@ export function CheckoutPage() {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    document.title = "Checkout — AMAGOON";
+    document.title = "Checkout — EBKZONE";
   }, []);
 
   if (lines.length === 0) {

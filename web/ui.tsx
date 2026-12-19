@@ -19,7 +19,7 @@ export function Page({
   children: ReactNode;
 }) {
   useEffect(() => {
-    document.title = `${title} — AMAGOON`;
+    document.title = `${title} — EBKZONE`;
   }, [title]);
 
   return (
@@ -28,7 +28,7 @@ export function Page({
         <SommaireButton />
       </div>
       <p className="brand-lockup">
-        <Link to="/">AMAGOON</Link>
+        <Link to="/">EBKZONE</Link>
       </p>
       <p className="kicker">{kicker}</p>
       <h1>{title}</h1>

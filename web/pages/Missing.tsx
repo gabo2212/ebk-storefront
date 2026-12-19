@@ -4,7 +4,7 @@ import { ledes } from "../placeholders";
 
 export function Missing() {
   useEffect(() => {
-    document.title = "Not found — AMAGOON";
+    document.title = "Not found — EBKZONE";
   }, []);
 
   return (

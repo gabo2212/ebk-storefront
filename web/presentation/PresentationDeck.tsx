@@ -12,7 +12,7 @@ export function PresentationDeck() {
 
   useEffect(() => {
     document.title =
-      slide.title === "AMAGOON" ? "AMAGOON — boutique" : `${slide.title} — AMAGOON`;
+      slide.title === "EBKZONE" ? "EBKZONE — boutique" : `${slide.title} — EBKZONE`;
     document.body.classList.add("deck-mode");
     return () => document.body.classList.remove("deck-mode");
   }, [slide.title]);

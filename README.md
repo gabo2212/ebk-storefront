@@ -1,8 +1,8 @@
-# AMAGOON / EBK Storefront
+# EBKZONE / EBK Storefront
 
 **Live demo:** [https://ebk-storefront.vercel.app](https://ebk-storefront.vercel.app)
 
-AMAGOON is an Amazon-style meme storefront paired with a **hexagonal order module**—the boutique slice of a school TP on software architecture. Browse absurd EBK catalog items, secure the yams in a cart, and run orders through create → pay → cancel flows while the domain stays ignorant of React, HTTP, and payment SDKs.
+EBKZONE is an Amazon-style meme storefront paired with a **hexagonal order module**—the boutique slice of a school TP on software architecture. Browse absurd EBK catalog items, secure the yams in a cart, and run orders through create → pay → cancel flows while the domain stays ignorant of React, HTTP, and payment SDKs.
 
 ## Features
 

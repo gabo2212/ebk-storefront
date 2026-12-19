@@ -23,7 +23,7 @@ export function StoreHome() {
   const category = params.get("cat") ?? "All";
 
   useEffect(() => {
-    document.title = "AMAGOON — Shop";
+    document.title = "EBKZONE — Shop";
   }, []);
 
   const products = useMemo(() => {

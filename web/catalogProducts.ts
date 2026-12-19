@@ -932,7 +932,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "sicnorp-emergency-button",
     title: "Sicnorp Emergency Button",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Sicnorp Emergency Button ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 2099,
     category: "Electronics & Accessories",
@@ -942,7 +942,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "pord-thermometer-hot-cold-pord",
     title: "Pord Thermometer (Hot / Cold / Pord)",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Pord Thermometer (Hot / Cold / Pord) ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 2299,
     category: "Electronics & Accessories",
@@ -954,7 +954,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "general-grant-smart-thermostat",
     title: "General Grant Smart Thermostat",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "General Grant Smart Thermostat ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 2399,
     category: "Electronics & Accessories",
@@ -964,7 +964,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "yanito932-bass-boosted-headphones",
     title: "Yanito932 Bass Boosted Headphones",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Yanito932 Bass Boosted Headphones ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 2499,
     category: "Electronics & Accessories",
@@ -974,7 +974,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "talking-john-dog-usb-drive",
     title: "Talking John Dog USB Drive",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Talking John Dog USB Drive ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 2699,
     category: "Electronics & Accessories",
@@ -984,7 +984,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "pleccative-number-scientific-calculator",
     title: "Pleccative Number Scientific Calculator",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Pleccative Number Scientific Calculator ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 2799,
     category: "Electronics & Accessories",
@@ -995,7 +995,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "frutiger-aero-gaming-mouse",
     title: "Frutiger Aero Gaming Mouse",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Frutiger Aero Gaming Mouse ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 2899,
     category: "Electronics & Accessories",
@@ -1005,7 +1005,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "o-algo-haunted-keychain",
     title: "O Algo Haunted Keychain",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "O Algo Haunted Keychain listed with open-box Possessed condition per intake protocol. Exterior may show ambient phenomena; functionality not guaranteed past dusk.",
     priceCents: 3099,
     category: "Electronics & Accessories",
@@ -1015,7 +1015,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "odyssey-9-flight-recorder-recovered",
     title: "Odyssey 9 Flight Recorder (Recovered)",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Odyssey 9 Flight Recorder (Recovered) ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 3199,
     category: "Electronics & Accessories",
@@ -1026,7 +1026,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "o-algo-containment-box",
     title: "O Algo Containment Box",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "O Algo Containment Box ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 3399,
     category: "Electronics & Accessories",
@@ -1036,7 +1036,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "huss-huss-huss-training-basketball",
     title: "Huss Huss Huss Training Basketball",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Huss Huss Huss Training Basketball ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 3499,
     category: "Electronics & Accessories",
@@ -1046,7 +1046,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "2slimey-side-profile-cardboard-cutout",
     title: "2Slimey Side Profile Cardboard Cutout",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "2Slimey Side Profile Cardboard Cutout ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 3599,
     category: "Electronics & Accessories",
@@ -1056,7 +1056,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "mini-producer-w-chews-figurine",
     title: "Mini Producer W Chews Figurine",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Mini Producer W Chews Figurine ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 3799,
     category: "Electronics & Accessories",
@@ -1066,7 +1066,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "jason-duval-two-apple-display-stand",
     title: "Jason Duval Two Apple Display Stand",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Jason Duval Two Apple Display Stand ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 3899,
     category: "Electronics & Accessories",
@@ -1076,7 +1076,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "slut-truck-diecast-1-64",
     title: "Slut Truck Diecast 1:64",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Slut Truck Diecast 1:64 ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 3999,
     category: "Electronics & Accessories",
@@ -1086,7 +1086,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "ebk-certified-ball-knowledge-test",
     title: "EBK Certified Ball Knowledge Test",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "EBK Certified Ball Knowledge Test ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 4199,
     category: "Electronics & Accessories",
@@ -1098,7 +1098,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "chud-fatigue-alarm-clock",
     title: "Chud Fatigue Alarm Clock",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Chud Fatigue Alarm Clock ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 4299,
     category: "Electronics & Accessories",
@@ -1109,7 +1109,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "vice-city-butcher-vhs-tape",
     title: "Vice City Butcher VHS Tape",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Vice City Butcher VHS Tape ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 4399,
     category: "Electronics & Accessories",
@@ -1119,7 +1119,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "washington-comment-section-bot",
     title: "Washington Comment Section Bot",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Washington Comment Section Bot ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 4599,
     category: "Electronics & Accessories",
@@ -1129,7 +1129,7 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   {
     id: "stalin-mbapp-campaign-poster",
     title: "Stalin Mbappé Campaign Poster",
-    tagline: "Factory spec · AMAGOON warranty void",
+    tagline: "Factory spec · EBKZONE warranty void",
     description: "Stalin Mbappé Campaign Poster ships as described in the listing copy. Specifications reflect supplier paperwork, not folklore. Inspect on delivery; initiate return flow if condition diverges.",
     priceCents: 4699,
     category: "Electronics & Accessories",

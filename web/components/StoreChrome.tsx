@@ -31,8 +31,8 @@ export function StoreHeader() {
   return (
     <header className="store-header">
       <div className="store-header-bar">
-        <Link to="/" className="store-logo" aria-label="AMAGOON home">
-          AMAGOON
+        <Link to="/" className="store-logo" aria-label="EBKZONE home">
+          EBKZONE
         </Link>
         <StoreSearch query={query} onQueryChange={setQuery} />
         <nav className="store-nav" aria-label="Shop">
@@ -59,7 +59,7 @@ export function StoreHeader() {
 export function StoreFooter() {
   return (
     <footer className="store-footer">
-      <p>AMAGOON — wired to hexagonal order module (create · pay · cancel · list · get).</p>
+      <p>EBKZONE — wired to hexagonal order module (create · pay · cancel · list · get).</p>
       <p className="store-footer-links">
         <Link to={`/presentation?slide=${livrableSlideIndex.cover}`}>Architecture / Present</Link>
       </p>

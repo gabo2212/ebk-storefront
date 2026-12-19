@@ -1,4 +1,4 @@
-/** AMAGOON storefront copy — Amazon-parody terminology wired through shop UI. */
+/** EBKZONE storefront copy — Amazon-parody terminology wired through shop UI. */
 
 export const terms = {
   amazonsChoice: "EBK Certified",

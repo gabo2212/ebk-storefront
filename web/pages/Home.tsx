@@ -6,7 +6,7 @@ import { SommaireButton } from "../shell";
 
 export function Home() {
   useEffect(() => {
-    document.title = "AMAGOON";
+    document.title = "EBKZONE";
   }, []);
 
   return (
@@ -21,7 +21,7 @@ export function Home() {
             <SommaireButton />
           </div>
           <h1 id="marque" className="brand">
-            AMAGOON
+            EBKZONE
           </h1>
           <div className="hero-bottom">
             <p className="headline">{cover.headline}</p>

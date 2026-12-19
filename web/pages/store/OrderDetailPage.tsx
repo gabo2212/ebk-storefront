@@ -19,7 +19,7 @@ export function OrderDetailPage() {
   const justPaid = Boolean((location.state as { justPaid?: boolean } | null)?.justPaid);
 
   useEffect(() => {
-    document.title = orderId ? `Order ${orderId} — AMAGOON` : "Order — AMAGOON";
+    document.title = orderId ? `Order ${orderId} — EBKZONE` : "Order — EBKZONE";
     let cancelled = false;
     (async () => {
       if (!orderId) return;

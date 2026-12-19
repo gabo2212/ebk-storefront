@@ -47,7 +47,7 @@ export function ProductPage() {
   }, [product]);
 
   useEffect(() => {
-    document.title = product ? `${product.title} — AMAGOON` : "Product — AMAGOON";
+    document.title = product ? `${product.title} — EBKZONE` : "Product — EBKZONE";
     setAdded(false);
     if (product) {
       pushRecent(product.id);

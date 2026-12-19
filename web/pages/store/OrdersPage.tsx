@@ -16,7 +16,7 @@ export function OrdersPage() {
   const [filter, setFilter] = useState<string>("");
 
   useEffect(() => {
-    document.title = "Your orders — AMAGOON";
+    document.title = "Your orders — EBKZONE";
     let cancelled = false;
     (async () => {
       const result = await listOrders(filter || undefined);

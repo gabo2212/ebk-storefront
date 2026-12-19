@@ -9,7 +9,7 @@ export function CartPage() {
   const { lines, setQuantity, remove, subtotalCents, itemCount } = useStore();
 
   useEffect(() => {
-    document.title = `Cart (${itemCount}) — AMAGOON`;
+    document.title = `Cart (${itemCount}) — EBKZONE`;
   }, [itemCount]);
 
   if (lines.length === 0) {

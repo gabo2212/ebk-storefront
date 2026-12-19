@@ -18,7 +18,7 @@ export const ledes = {
   remplacement: "Changer `bootstrap.ts` / `bootstrapFromEnv` : mémoire → Postgres, faux → Stripe.",
   presentation: "5–10 min : diagramme, parcours, règles, dépendances, tests, swap adaptateur, démo `/`.",
   missing: "Cette route n'existe plus — la boutique est à `/`, les livrables au deck `/presentation`.",
-  footer: "TP Architecture boutique — AMAGOON.",
+  footer: "TP Architecture boutique — EBKZONE.",
 } as const;
 
 export const carte = {

@@ -62,7 +62,7 @@ function DeckFigure({ src, alt, caption }: { src: string; alt: string; caption: 
 export const slides: DeckSlide[] = [
   {
     kicker: "Présentation du TP",
-    title: "AMAGOON",
+    title: "EBKZONE",
     lede: "Une boutique en ligne de démo et son moteur de commandes en architecture hexagonale.",
     variant: "cover",
     body: (

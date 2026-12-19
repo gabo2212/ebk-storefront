@@ -1,4 +1,4 @@
-# AMAGOON — Architecture backend (`src/`)
+# EBKZONE — Architecture backend (`src/`)
 
 Diagrammes **version présentation** : gros libellés en français, peu de boîtes, une idée par dessin. Le code réel reste dans `src/domain`, `src/application`, `src/adapters`, `src/composition`.
 
