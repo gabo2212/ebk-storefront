@@ -168,7 +168,7 @@ export const slides: DeckSlide[] = [
     body: (
       <SlideBody
         bullets={[
-          "Checkout et « mes commandes » appellent le même bootstrap.",
+          "Checkout et « mes commandes » passent par le même branchement.",
           "Le catalogue et la recherche restent côté vitrine seule.",
         ]}
         figure={{
@@ -204,7 +204,7 @@ export const slides: DeckSlide[] = [
     body: (
       <SlideBody
         bullets={[
-          "Variables d’environnement choisissent mémoire ou Postgres, faux ou Stripe.",
+          "Au branchement : mémoire ou Postgres, faux paiement ou Stripe.",
           "Le code des règles et des cas d’usage ne bouge pas.",
         ]}
         figure={{

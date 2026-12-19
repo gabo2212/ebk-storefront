@@ -4,7 +4,9 @@
 
 Index principal : **[architecture.md](./architecture.md)** (légende code + scripts oraux).
 
-### Diagrammes (sources Mermaid → SVG présentation)
+### Diagrammes présentation
+
+**Source de vérité :** les SVG sous `public/docs/` (affiche 16:9, typographie large, maintenus à la main pour `/presentation`). Les fichiers `docs/diagrams/*.mmd` restent des brouillons / notes ; ne pas les régénérer par-dessus les SVG sans refaire le layout paysage.
 
 | Diagramme | Fichier | Script oral court |
 |-----------|---------|-------------------|
@@ -18,9 +20,4 @@ Index principal : **[architecture.md](./architecture.md)** (légende code + scri
 
 SVG servis par Vite : `/docs/*.svg` (fichiers sous `public/docs/`).
 
-Régénérer après modification d’un `.mmd` :
-
-```bash
-PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium npx -y @mermaid-js/mermaid-cli@11 \
-  -i docs/diagrams/<nom>.mmd -o public/docs/<nom>.svg -b transparent -w 1400 -H 900
-```
+Pour modifier une diapo : éditer le SVG correspondant dans `public/docs/` (viewBox `0 0 1600 900`).

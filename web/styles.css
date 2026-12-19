@@ -1985,6 +1985,13 @@ body.deck-mode .store-footer {
   font-size: clamp(0.95rem, 1.8vw, 1.05rem);
 }
 
+.deck-body:has(.deck-figure) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 0;
+}
+
 .deck-progress {
   height: 4px;
   background: var(--line);
@@ -2110,12 +2117,18 @@ body.deck-mode .store-footer {
 }
 
 .deck-figure {
-  margin: 0.75rem 0 0;
+  margin: 0.35rem 0 0;
   padding: 0;
-  max-height: min(48vh, 440px);
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: min(100%, 1060px);
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  max-height: min(58vh, 620px);
+  min-height: min(32vh, 280px);
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   overflow: hidden;
   border-radius: 8px;
@@ -2126,9 +2139,11 @@ body.deck-mode .store-footer {
 .deck-figure img {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: min(44vh, 400px);
+  height: 100%;
+  flex: 1;
+  min-height: 0;
   object-fit: contain;
+  object-position: center;
 }
 
 .deck-figure-caption {
