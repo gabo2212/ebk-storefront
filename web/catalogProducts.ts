@@ -905,9 +905,9 @@ export const catalogProductDefs: readonly CatalogProductDef[] = [
   },
   {
     id: "musty-hennen-green-aura-cologne",
-    title: "Musty Hennen Green Aura Cologne",
+    title: "Hennen eau de toilette",
     tagline: "Serial tracked · final sale",
-    description: "Musty Hennen Green Aura Cologne ships as a 50ml bottle of the basement-adjacent scent visible in listing photography. Top notes: cigar ash, closed-room humidity, and a green halo that may linger on cotton. Apply sparingly; the shush is not included.",
+    description: "Hennen eau de toilette ships as a 50ml bottle of the basement-adjacent scent visible in listing photography. Top notes: cigar ash, closed-room humidity, and a green halo that may linger on cotton. Apply sparingly; the shush is not included.",
     priceCents: 4299,
     category: "Limited / Collector's Edition",
     imageHue: 118,
